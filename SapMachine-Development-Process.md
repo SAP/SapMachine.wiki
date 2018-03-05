@@ -25,7 +25,7 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 * Clone the repository and checkout the branch you want to add your changes.
 
 ```
-    git clone http:\\github.com\SAP\SapMachine
+    git clone http://github.com/SAP/SapMachine
     cd SapMachine
     git checkout sapmachine10
 ```
