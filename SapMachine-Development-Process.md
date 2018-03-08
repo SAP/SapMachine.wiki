@@ -1,7 +1,7 @@
 # Repository and Branches
 
 ## jdk/jdk and jdk/jdk10
-All changes in the mercurial repositories [jdk/jdk](http://hg.openjdk.java.net/jdk/jdk/) and [jdk/jdk10]( http://hg.openjdk.java.net/jdk/jdk/) are imported using the tool [git-hg-again](https://github.com/abourget/git-hg-again).
+All changes in the mercurial repositories [jdk/jdk](http://hg.openjdk.java.net/jdk/jdk/) and [jdk/jdk10]( http://hg.openjdk.java.net/jdk/jdk10/) are imported using the tool [git-hg-again](https://github.com/abourget/git-hg-again).
 The branches jdk/jdk and jdk/jdk10 are mirrors of the mercurial repositories. We do not add changes in these branches.
 
 ## sapmachine and sapmachine10
