@@ -18,7 +18,7 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 
 * Snapshot build and test: We build the head of sapmachine and sapmachine10 branches and run gtests and jtreg tests. The gtests are run as part of the build job. Jtreg tests are run in separate jobs, one job for the test suites *hotspot*, *jdk* and *langtools*. The scope of the test is configurable for each job.
 
-* Release build and test: sapmachine and sapmachine branch are scanned for new tags. With a new tag, a release build and jtreg tests are started, one job for the test suites test suites *hotspot*, *jdk* and *langtools*. The scope of the test is configurable for each job. The build result is published as GitHub release. Additionally, new debian and apline packages are build and deployed and docker images are build and published via https://hub.docker.com/u/sapmachine/.
+* Release build and test: sapmachine and sapmachine branch are scanned for new tags. With a new tag, a release build and jtreg tests are started, one job for the test suites test suites *hotspot*, *jdk* and *langtools*. The scope of the test is configurable for each job. The build result is published as GitHub release. Additionally, new Debian and Alpine packages are build and deployed and docker images are build and published via https://hub.docker.com/u/sapmachine/.
 
 # Contributing - Step by Step
 
