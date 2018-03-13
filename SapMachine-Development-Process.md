@@ -46,5 +46,5 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 ```
     git push --set-upstream origin my-feature-branch
 ```
-Visit the [repository](https://github.com/SAP/SapMachine/) with your browser. Using the web UI, create a new PR to merge your branch into sapmachine or sapmachine10.  See also [creating a pull request](https://github.com/SAP/SapMachine/).
+Visit the [repository](https://github.com/SAP/SapMachine/) with your browser. Using the web UI, create a new PR to merge your branch into sapmachine or sapmachine10.  See also [creating a pull request](https://help.github.com/articles/creating-a-pull-request/).
 Once the PR is created an automatic test build is started. The PR can be merged if one reviewer approved the change and the test build finished successfully. 
