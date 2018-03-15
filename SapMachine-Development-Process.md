@@ -31,20 +31,34 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 ```
 
 * Create a new branch for your development.
-
 ```
     git checkout -b my-feature-branch
 ```
-
 * Make your changes - In case you have a patch file you can apply it:
 ```
      git apply --verbose --whitespace=fix --reject my-changes.changeset
 ```
-* Check your changed files using `git status`. You might need to stage untracked files using `git add`. Commit your changes with `git commit -a`.
+* Check your changed files using `git status`. 
+  You might need to stage untracked files using `git add`. Commit your changes with `git commit -a`.
 
-* push your branch to github
+* Push your branch to github.
 ```
     git push --set-upstream origin my-feature-branch
 ```
-Visit the [repository](https://github.com/SAP/SapMachine/) with your browser. Using the web UI, create a new PR to merge your branch into sapmachine or sapmachine10.  See also [creating a pull request](https://help.github.com/articles/creating-a-pull-request/).
-Once the PR is created an automatic test build is started. The PR can be merged if one reviewer approved the change and the test build finished successfully. 
+* Create a pull-request.
+  Visit the [repository](https://github.com/SAP/SapMachine/) with your browser. Using the web UI, create a new PR to merge 
+  your branch into sapmachine or sapmachine10.  See also [creating a pull request]
+  (https://help.github.com/articles/creating-a-pull-request/).
+  Once the PR is created an automatic test build is started. The PR can be merged if one reviewer approved the change and 
+  the test build finished successfully. 
+
+### Bring your changes to alpine.
+ You should bring your change to the corresponding alpine branch. This can be done by cherry-picking.
+```
+    git checkout sapmachine10-alpine
+    git checkout -b my-feature-on-alpine
+    git cherry-pick <commit-id>
+    git push --set-upstream origin my-feature-on-alpine
+```
+* Open an other pull-request to merge your new branch into sapmachine-alpine or sapmachine10-alpine, wait for a review and 
+  a successfully finished test build, and merge.
