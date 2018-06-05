@@ -59,9 +59,19 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 
 |    | since |
 | --- | --- |
+| [8189864: Provide an ascii map to visualize metaspace fragmentation](https://bugs.openjdk.java.net/browse/JDK-8) | **10** |
+
+## Retaining information in case of a crash
+
+If OpenJdk crashes, it writes a collection of basic information into a file named hs-err_<process id>.log.
+This information is very useful to analyze the crash post-mortem. We enrich this printout with information we found useful for SAP JVM support.
+
+|    | since |
+| --- | --- |
+| [8191101: Show register content in hs-err file on assert](https://bugs.openjdk.java.net/browse/JDK-8191101) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
-
-
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
 
 
 
@@ -69,7 +79,9 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 
 |    | since |
 | --- | --- |
+| [8200384: jcmd help output should be sorted](https://bugs.openjdk.java.net/browse/JDK-8200384) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
 
 
 
