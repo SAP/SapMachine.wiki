@@ -10,6 +10,19 @@ The Metaspace of hotspot is a native memory region that contains information abo
 | --- | --- |
 | [8198423: Improve metaspace chunk allocation](https://bugs.openjdk.java.net/browse/JDK-8198423) | **11** |
 
+## Stack sizes
+
+Configuring stack sizes used to depend strongly on the system page size and was optimized for 4K pages. We made stack configuration less dependent on the page size wrt. overflow detection and minimal stack sizes.
+
+|    | since |
+| --- | --- |
+| [8170655: [posix] Fix minimum stack size computations](https://bugs.openjdk.java.net/browse/JDK-8170655) | **10** |
+| [8139864: Improve handling of stack protection zones.](https://bugs.openjdk.java.net/browse/JDK-8139864) | **10** |
+
+
+
+
+
 
 ## Exception messages
 
@@ -31,6 +44,18 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 # Servicability Extensions
 
 ## Jcmd improvements
+
+|    | since |
+| --- | --- |
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
+
+## Documentation
+
+|    | since |
+| --- | --- |
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
 
 
 
