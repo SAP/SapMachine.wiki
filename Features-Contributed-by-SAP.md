@@ -80,7 +80,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 |    | since |
 | --- | --- |
 | [8200384: jcmd help output should be sorted](https://bugs.openjdk.java.net/browse/JDK-8200384) | **11** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [8189102: All tools should support -?, -h and --help](https://bugs.openjdk.java.net/browse/JDK-8189102) | **11** |
 
 
 
