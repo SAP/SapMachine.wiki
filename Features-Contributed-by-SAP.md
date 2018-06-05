@@ -63,7 +63,7 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 
 ## Retaining information in case of a crash
 
-If OpenJdk crashes, it writes a collection of basic information into a file named hs-err_ \< process id \> .log.
+If OpenJdk crashes, it writes a collection of basic information into a file named hs-err_\<process id\>.log.
 This information is very useful to analyze the crash post-mortem. We enrich this printout with information we found useful for SAP JVM support.
 
 |    | since |
