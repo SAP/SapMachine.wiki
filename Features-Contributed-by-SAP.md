@@ -45,9 +45,15 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 
 ## Jcmd improvements
 
+Jcmd allows to request information from a running Java VM. SAP JVM knows similar tools. We add the commands known in the SAP JVM tools to Jcmd.
+
 |    | since |
 | --- | --- |
+| [8198691: CodeHeap State Analytics](https://bugs.openjdk.java.net/browse/JDK-8198691) Print information about the memory containing Java methods compiled to native code. | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
+
+
 
 
 ## Documentation
