@@ -13,6 +13,20 @@ The Metaspace of hotspot is a native memory region that contains information abo
 
 ## Exception messages
 
+Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information about the underlying problem, although it's known when the exception is thrown. We improve these messages step by step.
+
+|    | since |
+| --- | --- |
+| [8197405: Improve messages of AbstractMethodErrors and IncompatibleClassChangeErrors.](https://bugs.openjdk.java.net/browse/JDK-8197405) | 10, **11** |
+| [8199852: Print more information about class loaders in LinkageErrors.](https://bugs.openjdk.java.net/browse/JDK-8199852) | **11** |
+| [8201593: Print array length in ArrayIndexOutOfBoundsException.](https://bugs.openjdk.java.net/browse/JDK-8201593) | **11** |
+| [8203881: Print erroneous size in NegativeArraySizeException](https://bugs.openjdk.java.net/browse/JDK-8203881) | **11** |
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
+
+
+
+
 
 # Servicability Extensions
 
