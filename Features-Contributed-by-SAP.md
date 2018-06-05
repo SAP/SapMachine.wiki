@@ -69,7 +69,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 |    | since |
 | --- | --- |
 | [8191101: Show register content in hs-err file on assert](https://bugs.openjdk.java.net/browse/JDK-8191101) | **11** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [8203292: Print complete set of flags in the hs_err file](https://bugs.openjdk.java.net/browse/JDK-8203292) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
 
