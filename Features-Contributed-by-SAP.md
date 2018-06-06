@@ -11,6 +11,8 @@ The Metaspace of hotspot is a native memory region that contains information abo
 |    | since |
 | --- | --- |
 | [8198423: Improve metaspace chunk allocation](https://bugs.openjdk.java.net/browse/JDK-8198423) | **11** |
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
 
 ### Stack sizes
 
@@ -20,6 +22,8 @@ Configuring stack sizes used to depend strongly on the system page size and was 
 | --- | --- |
 | [8170655: [posix] Fix minimum stack size computations](https://bugs.openjdk.java.net/browse/JDK-8170655) | **10** |
 | [8139864: Improve handling of stack protection zones.](https://bugs.openjdk.java.net/browse/JDK-8139864) | **10** |
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
 
 
 
@@ -51,8 +55,12 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 
 |    | since |
 | --- | --- |
-| [8198691: CodeHeap State Analytics](https://bugs.openjdk.java.net/browse/JDK-8198691) Print information about the memory containing Java methods compiled to native code. | **11** |
+| [8198691: CodeHeap State Analytics](https://bugs.openjdk.java.net/browse/JDK-8198691) <br> Print information about the memory containing Java methods compiled to native code. | **11** |
 | [8201572: Improve Metaspace Statistics](https://bugs.openjdk.java.net/browse/JDK-8201572) | **11** |
+| [8203219: VM.metaspace jcmd should optionally show loaded classes for loaders](https://bugs.openjdk.java.net/browse/JDK-8203219) | **11** |
+| [8203455: jcmd: VM.metaspace: print loader name for anonymous CLDs](https://bugs.openjdk.java.net/browse/JDK-8203455) | **11** |
+
+
 
 
 ## Unified logging
