@@ -59,10 +59,11 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 | --- | --- |
 | [8189864: Provide an ascii map to visualize metaspace fragmentation](https://bugs.openjdk.java.net/browse/JDK-8) | **10** |
 | [8198691: CodeHeap State Analytics](https://bugs.openjdk.java.net/browse/JDK-8198691) <br> Print information about the memory containing Java methods compiled to native code. | **11** |
+| [8198553: jcmd: separate Metaspace statistics from NMT <br> Introduces new command VM.metaspace.](https://bugs.openjdk.java.net/browse/JDK-8198553) | **11** |
 | [8201572: Improve Metaspace Statistics](https://bugs.openjdk.java.net/browse/JDK-8201572) | **11** |
 | [8203219: VM.metaspace jcmd should optionally show loaded classes for loaders](https://bugs.openjdk.java.net/browse/JDK-8203219) | **11** |
-| [8203455: jcmd: VM.metaspace: print loader name for anonymous CLDs](https://bugs.openjdk.java.net/browse/JDK-8203455) | **11** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [8203455: jcmd: VM.metaspace: print loader name for anonymous CLDs](https://bugs.openjdk.java.net/browse/JDK-8203455) | **11** || [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
 
 
 
