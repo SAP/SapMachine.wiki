@@ -52,7 +52,7 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 |    | since |
 | --- | --- |
 | [8198691: CodeHeap State Analytics](https://bugs.openjdk.java.net/browse/JDK-8198691) Print information about the memory containing Java methods compiled to native code. | **11** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [8201572: Improve Metaspace Statistics](https://bugs.openjdk.java.net/browse/JDK-8201572) | **11** |
 
 
 ## Unified logging
