@@ -17,12 +17,14 @@ The Metaspace of hotspot is a native memory region that contains information abo
 
 ### Java in Containers
 
-We saw the VM starting too many auxiliary threads for small applications, especially within containers.
+Applications run in Containers or the Cloud need to be optimizaed for small footprint.
 
 |    | since |
 | --- | --- |
-| [8198510: Enable UseDynamicNumberOfGCThreads by default](https://bugs.openjdk.java.net/browse/JDK-8198510) | **11** |
-| [8198756: Lazy allocation of compiler threads](https://bugs.openjdk.java.net/browse/JDK-8198756) | **11** |
+| [8198510: Enable UseDynamicNumberOfGCThreads by default](https://bugs.openjdk.java.net/browse/JDK-8198510) <br/>
+We saw the VM starting too many GC threads. | **11** |
+| [8198756: Lazy allocation of compiler threads](https://bugs.openjdk.java.net/browse/JDK-8198756)  <br/>
+We saw the VM starting too many compiler threads.| **11** |
 
 
 ### Stack sizes
