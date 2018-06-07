@@ -15,6 +15,15 @@ The Metaspace of hotspot is a native memory region that contains information abo
 | [8198423: Improve metaspace chunk allocation](https://bugs.openjdk.java.net/browse/JDK-8198423) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
 
+### Java in Containers
+
+We saw the VM starting too many auxiliary threads for small applications, especially within containers.
+
+|    | since |
+| --- | --- |
+| [8198510: Enable UseDynamicNumberOfGCThreads by default](https://bugs.openjdk.java.net/browse/JDK-8198510) | **11** |
+| [8198756: Lazy allocation of compiler threads](https://bugs.openjdk.java.net/browse/JDK-8198756) | **11** |
+
 
 ### Stack sizes
 
