@@ -16,7 +16,7 @@ The Metaspace of hotspot is a native memory region that contains information abo
 
 ### Java in Containers
 
-Applications run in Containers or the Cloud need to be optimizaed for small footprint.
+Applications run in Containers or the Cloud need to be optimized for small footprint.
 
 |    | since |
 | --- | --- |
@@ -36,8 +36,6 @@ Configuring stack sizes used to depend strongly on the system page size and was 
 | --- | --- |
 | [8170655: [posix] Fix minimum stack size computations](https://bugs.openjdk.java.net/browse/JDK-8170655) | **10** |
 | [8139864: Improve handling of stack protection zones.](https://bugs.openjdk.java.net/browse/JDK-8139864) | **10** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
-
 
 
 
@@ -103,6 +101,8 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 
 
 ## Documentation
+
+We improve the documentation, be it Javadoc, the tools etc.
 
 |    | since |
 | --- | --- |
