@@ -21,10 +21,8 @@ Applications run in Containers or the Cloud need to be optimizaed for small foot
 
 |    | since |
 | --- | --- |
-| [8198510: Enable UseDynamicNumberOfGCThreads by default](https://bugs.openjdk.java.net/browse/JDK-8198510) <br/>
-We saw the VM starting too many GC threads. | **11** |
-| [8198756: Lazy allocation of compiler threads](https://bugs.openjdk.java.net/browse/JDK-8198756)  <br/>
-We saw the VM starting too many compiler threads.| **11** |
+| [8198510: Enable UseDynamicNumberOfGCThreads by default](https://bugs.openjdk.java.net/browse/JDK-8198510) <br/> We saw the VM starting too many GC threads. | **11** |
+| [8198756: Lazy allocation of compiler threads](https://bugs.openjdk.java.net/browse/JDK-8198756)  <br/> We saw the VM starting too many compiler threads.| **11** |
 
 
 ### Stack sizes
