@@ -37,11 +37,6 @@ Configuring stack sizes used to depend strongly on the system page size and was 
 | [8170655: [posix] Fix minimum stack size computations](https://bugs.openjdk.java.net/browse/JDK-8170655) | **10** |
 | [8139864: Improve handling of stack protection zones.](https://bugs.openjdk.java.net/browse/JDK-8139864) | **10** |
 
-
-
-
-
-
 ## Exception messages
 
 Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information about the underlying problem, although it's known when the exception is thrown. We improve these messages step by step.
@@ -89,7 +84,7 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
 
 
-## Retaining information in case of a crash
+## Retaining information in case of a crash / hs_err file
 
 If OpenJdk crashes, it writes a collection of basic information into a file named hs-err_\<process id\>.log.
 This information is very useful to analyze the crash post-mortem. We enrich this printout with information we found useful for SAP JVM support.
