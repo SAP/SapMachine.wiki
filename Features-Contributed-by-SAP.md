@@ -8,7 +8,8 @@ This page lists features of SapMachine that were crafted by SAP to enhance the e
 
 ### Metaspace
 
-The Metaspace of hotspot is a native memory region that contains information about loaded classes. It utilizes it's own custom memory management. This management could get into situations where no more allocations were possible although there was still enough space available. A basic redesign of this memory management by SAP avoids these situations and improves memory handling of Metaspace altogether. Major work is to be found in 
+The Metaspace memory region contains meta information about loaded classes. It replaces the PermGen known from older Java versions. It can get abnormally large and is a common cause for high memory footprint and Java OOMs, especially when running programs with many class loaders (e.g. JEE), lots of reflection or lambdas. 
+SAP did major work in improving the Metaspace allocation algorithms. We greatly reduced its memory footprint and made it more predictable. Additionally, we contributed a large number of smaller fixes and improvements.
 
 |    | since |
 | --- | --- |
