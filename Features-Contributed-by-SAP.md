@@ -34,8 +34,7 @@ Applications run in Containers or the Cloud need to be optimized for small footp
 
 |    | since |
 | --- | --- |
-| [8170868: DefaultProxySelector should use system defaults on Windows, MacOS and Gnome
-](https://bugs.openjdk.java.net/browse/JDK-8170868) | **11** |
+| [8170868: DefaultProxySelector should use system defaults on Windows, MacOS and Gnome](https://bugs.openjdk.java.net/browse/JDK-8170868) | **11** |
 
 
 
