@@ -72,7 +72,7 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 
 |    | since |
 | --- | --- |
-| [8189864: Provide an ascii map to visualize metaspace fragmentation](https://bugs.openjdk.java.net/browse/JDK-8) | **10** |
+| [8189864: Provide an ascii map to visualize metaspace fragmentation](https://bugs.openjdk.java.net/browse/JDK-8189864) | **10** |
 | [8198691: CodeHeap State Analytics](https://bugs.openjdk.java.net/browse/JDK-8198691) <br> Print information about the memory containing Java methods compiled to native code. | **11** |
 | [8198553: jcmd: separate Metaspace statistics from NMT](https://bugs.openjdk.java.net/browse/JDK-8198553)  <br> Introduces new command VM.metaspace. | **11** |
 | [8201572: Improve Metaspace Statistics](https://bugs.openjdk.java.net/browse/JDK-8201572) | **11** |
