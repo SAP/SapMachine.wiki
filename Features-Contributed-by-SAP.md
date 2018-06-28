@@ -54,11 +54,15 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 |    | since |
 | --- | --- |
 | [8197405: Improve messages of AbstractMethodErrors and IncompatibleClassChangeErrors.](https://bugs.openjdk.java.net/browse/JDK-8197405) | 10, **11** |
+| [8204268: Improve some IncompatibleClassChangeError messages.](https://bugs.openjdk.java.net/browse/JDK-8204268) | **11** |
+
 | [8199852: Print more information about class loaders in LinkageErrors.](https://bugs.openjdk.java.net/browse/JDK-8199852) | **11** |
 | [8201593: Print array length in ArrayIndexOutOfBoundsException.](https://bugs.openjdk.java.net/browse/JDK-8201593) | **11** |
 | [8203881: Print erroneous size in NegativeArraySizeException](https://bugs.openjdk.java.net/browse/JDK-8203881) | **11** |
 | [8199940: Print more information about class loaders in IllegalAccessErrors](https://bugs.openjdk.java.net/browse/JDK-8199940) | **11** |
+| [8204943: Improve message of ArrayStoreException.](https://bugs.openjdk.java.net/browse/JDK-8204943) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
 
 
 
@@ -81,7 +85,9 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 | [8203219: VM.metaspace jcmd should optionally show loaded classes for loaders](https://bugs.openjdk.java.net/browse/JDK-8203219) | **11** |
 | [8203455: jcmd: VM.metaspace: print loader name for anonymous CLDs](https://bugs.openjdk.java.net/browse/JDK-8203455) | **11** |
 | [8203682: Add jcmd "VM.classloaders" command to print out class loader hierarchy, details](https://bugs.openjdk.java.net/browse/JDK-8203682) | **11** |
+| [8200720: Print additional information in thread dump (times, allocated bytes etc.)](https://bugs.openjdk.java.net/browse/JDK-8200720) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
 
 
 
