@@ -117,6 +117,8 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 
 ## Other
 
+|    | since |
+| --- | --- |
 | [8204539: improve error messages in matchJavaTZ [windows]](https://bugs.openjdk.java.net/browse/JDK-8204539) | **11** |
 
 
