@@ -85,7 +85,9 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 | [8203455: jcmd: VM.metaspace: print loader name for anonymous CLDs](https://bugs.openjdk.java.net/browse/JDK-8203455) | **11** |
 | [8203682: Add jcmd "VM.classloaders" command to print out class loader hierarchy, details](https://bugs.openjdk.java.net/browse/JDK-8203682) | **11** |
 | [8200720: Print additional information in thread dump (times, allocated bytes etc.)](https://bugs.openjdk.java.net/browse/JDK-8200720) | **11** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [8203682: Add jcmd "VM.classloaders" command to print out class loader hierarchy, details](https://bugs.openjdk.java.net/browse/JDK-8203682) | **11** |
+| [8203343: VM.{metaspace|classloaders|classhierarchy...} jcmd should show invocation targets for Generated{Method|Constructor}AccessorImpl classes](https://bugs.openjdk.java.net/browse/JDK-8203343) | **11** |
+
 
 
 
@@ -131,6 +133,8 @@ We improve the documentation, be it Javadoc, the tools etc.
 | --- | --- |
 | [8200384: jcmd help output should be sorted](https://bugs.openjdk.java.net/browse/JDK-8200384) | **11** |
 | [8189102: All tools should support -?, -h and --help](https://bugs.openjdk.java.net/browse/JDK-8189102) | **11** |
+| [8203014: jcmd should output command list if no command is given](https://bugs.openjdk.java.net/browse/JDK-8203014) | **11** |
+
 
 
 
