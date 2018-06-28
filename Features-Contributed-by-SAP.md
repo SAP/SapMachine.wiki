@@ -57,7 +57,9 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 | [8199852: Print more information about class loaders in LinkageErrors.](https://bugs.openjdk.java.net/browse/JDK-8199852) | **11** |
 | [8201593: Print array length in ArrayIndexOutOfBoundsException.](https://bugs.openjdk.java.net/browse/JDK-8201593) | **11** |
 | [8203881: Print erroneous size in NegativeArraySizeException](https://bugs.openjdk.java.net/browse/JDK-8203881) | **11** |
+| [8199940: Print more information about class loaders in IllegalAccessErrors](https://bugs.openjdk.java.net/browse/JDK-8199940) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
 
 
 
@@ -104,7 +106,10 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8191101: Show register content in hs-err file on assert](https://bugs.openjdk.java.net/browse/JDK-8191101) | **11** |
 | [8203292: Print complete set of flags in the hs_err file](https://bugs.openjdk.java.net/browse/JDK-8203292) | **11** |
 | [8202427: Enhance os::print_memory_info on Windows](https://bugs.openjdk.java.net/browse/JDK-8202427) | **11** |
+| [8204476: Add additional statistics to CodeCache::print_summary](https://bugs.openjdk.java.net/browse/JDK-8204667) | **11** |
+| [8204477:Count linkage errors and print in Exceptions::print_exception_counts_on_error ](https://bugs.openjdk.java.net/browse/JDK-8204477) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+
 
 
 
