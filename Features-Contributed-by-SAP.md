@@ -96,11 +96,13 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 
 
 
-## Unified logging
+## Java Flight Recorder (JFR)
+
+We will improve Java Flight Recorder and Mission Control as a replacement of SAP JVM Profiler.
 
 |    | since |
 | --- | --- |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [8207392: [PPC64] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8207293) | **11** |
 
 
 ## Retaining information in case of a crash / hs_err file
