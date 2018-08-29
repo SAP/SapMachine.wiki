@@ -52,6 +52,9 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
   Once the PR is created an automatic test build is started. The PR can be merged if one reviewer approved the change and 
   the test build finished successfully. 
 
+### Note: The SapMachine alpine branch is orphaned
+ You can bring your changes to the alpine branch, however there is currently no maintainer for it. For reference please find a little description how to do that in the following paragraph.
+
 ### Bring your changes to alpine.
  You should bring your change to the corresponding alpine branch. This can be done by cherry-picking.
 ```
