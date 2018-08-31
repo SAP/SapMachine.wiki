@@ -41,9 +41,9 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 * Check your changed files using `git status`. 
   You might need to stage untracked files using `git add`. 
 
-* Commit your changes with.
+* Commit your changes:
 ``` 
-git commit -a`.
+git commit -a`
 ```
 * Push your branch to github.
 ```
