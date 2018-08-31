@@ -43,7 +43,7 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 
 * Commit your changes:
 ``` 
-git commit -a`
+     git commit -a`
 ```
 * Push your branch to github.
 ```
