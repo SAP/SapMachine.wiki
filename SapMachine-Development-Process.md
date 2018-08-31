@@ -39,8 +39,12 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
      git apply --verbose --whitespace=fix --reject my-changes.changeset
 ```
 * Check your changed files using `git status`. 
-  You might need to stage untracked files using `git add`. Commit your changes with `git commit -a`.
+  You might need to stage untracked files using `git add`. 
 
+* Commit your changes with.
+``` 
+git commit -a`.
+```
 * Push your branch to github.
 ```
     git push --set-upstream origin my-feature-branch
