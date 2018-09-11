@@ -8,3 +8,4 @@ Features which require functional changes in the code may still be acceptable. H
 
 * Extended thread dumps are enabled in SapMachine (in globals.hpp)
 * Output of host information in exception messages is enabled in SapMachine (in java.security)
+* Added root certificate "SAP Global Root CA" used by the SAP Global PKI infrastructure (http://www.pki.co.sap.com/)
