@@ -25,7 +25,7 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 
 <!--
 
-## Scope of changes
+# Scope of changes
 
 Our basic development principle is to bring features we miss in SapMachine directly to OpenJDK. Currently our major focus is on improving serviceability of SapMachine.
 
@@ -33,7 +33,7 @@ As our customers will use the long term supported releases of SapMachine (curren
 
 Basically, there are two scenarios of bringing changes to an LTS SapMachine.  Either, the change is accepted in OpenJDK or not.
 
-### OpenJDK contributions
+## OpenJDK contributions
 
 
 If a new Java version is in rampdown phase, try to bring your change to the OpenJDK jdk/jdk\<version\> repository. It will be automatically merged to jdk/jdk.  Else bring it to the OpenJDK jdk/jdk repository.
@@ -49,7 +49,7 @@ No further maintenance of this very change will be necessary.
 In rare cases, e.g. urgent bug fixes, it can be necessary to first bring a change to a sapmachine\<version\> repository and then submit it to OpenJDK.
 
 
-### SapMachine-only changes.
+## SapMachine-only changes.
 
 If a change is not accepted in OpenJDK at all, think twice whether it is necessary. There should be a clear business case for it. Try to implement it in a way that is easy to merge and robust wrt. upstream changes.
 
@@ -65,7 +65,7 @@ All SapMachine-only changes will be maintained 'forever' in up to four sapmachin
 
 Once we run into many merge conflicts we might have to re-think how to handle SapMachine-only changes.
 
-### Changes affecting the Java standard.
+## Changes affecting the Java standard.
 
 Changes affecting the Java standard or breaking the jck test suite can not be downported as-is. Either refrain from downporting them, or implement a suitable replacement.
 
