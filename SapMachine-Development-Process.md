@@ -2,13 +2,13 @@
 
 ## jdk/jdk and jdk/jdk\<version\>
 All changes in the mercurial repositories [jdk/jdk](http://hg.openjdk.java.net/jdk/jdk/) and [jdk/jdk\<version\>]( http://hg.openjdk.java.net/jdk/jdk10/) are imported using the tool [git-hg-again](https://github.com/abourget/git-hg-again).
-The branches jdk/jdk and jdk/jdk<version> are mirrors of the mercurial repositories. We do not add changes in these branches. If a jdk version is in maintainance mode, we also import jdk-updates/jdk<version>u into a branch of it's own. The import to the branches is discontinued if maintanace of OpenJDK for this release ends. 
+The branches jdk/jdk and jdk/jdk\<version\> are mirrors of the mercurial repositories. We do not add changes in these branches. If a jdk version is in maintainance mode, we also import jdk-updates/jdk\<version\>u into a branch of it's own. The import to the branches is discontinued if maintanace of OpenJDK for this release ends. 
 
 Starting with jdk12, there will be active branches for several java versions. For jdk/jdk, the latest jdk version 
 in development (e.g. jdk/jdk14), the latest released jdk version (jdk-updates/jdk13u) and the "long term supported" java versions (jdk-updates/jdk11u).
 
-## sapmachine and sapmachine<version>
-We build and deliver the  branches sapmachine and sapmachine<version>. We merge the OpenJDK mirror branches into these branches on a regular basis. We make changes to these branches to add features and bug fixes that won't make it into OpenJDK, as quick as we need them. If a Java version is in maintanance mode, the jdk-updates/jdk<version>u branch is merged into sapmachine<version>.
+## sapmachine and sapmachine\<version\>
+We build and deliver the  branches sapmachine and sapmachine\<version\>. We merge the OpenJDK mirror branches into these branches on a regular basis. We make changes to these branches to add features and bug fixes that won't make it into OpenJDK, as quick as we need them. If a Java version is in maintanance mode, the jdk-updates/jdk\<version\>u branch is merged into sapmachine\<version\>.
 ### Merging of mirror branches
 For new build tags (e.g jdk-10+42) in the mirror branches, our CI creates Pull Requests to merge the corresponding branch to that tag. The Pull Request automatically triggers test builds on our CI system. In order to merge the PR, a contributor of the SapMachine repository has to review the build and test results and have a look at the changes for plausibility. Additionally, possible merge conflicts have to be resolved. After merging the PR, the CI system creates a corresponding sapmachine tag (e.g. sapmachine-10+42-0) and starts the builds for the new tags.
 If we urgently need changes from a jdk branch, before there is a new build tag, we can create manually a PR. A test run of the PR will automatically start in this case. 
