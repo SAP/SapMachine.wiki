@@ -1,7 +1,7 @@
 # Repository and Branches
 
-## jdk/jdk and jdk/jdk\<version>
-All changes in the mercurial repositories [jdk/jdk](http://hg.openjdk.java.net/jdk/jdk/) and [jdk/jdk<version>]( http://hg.openjdk.java.net/jdk/jdk10/) are imported using the tool [git-hg-again](https://github.com/abourget/git-hg-again).
+## jdk/jdk and jdk/jdk\<version\>
+All changes in the mercurial repositories [jdk/jdk](http://hg.openjdk.java.net/jdk/jdk/) and [jdk/jdk\<version\>]( http://hg.openjdk.java.net/jdk/jdk10/) are imported using the tool [git-hg-again](https://github.com/abourget/git-hg-again).
 The branches jdk/jdk and jdk/jdk<version> are mirrors of the mercurial repositories. We do not add changes in these branches. If a jdk version is in maintainance mode, we also import jdk-updates/jdk<version>u into a branch of it's own. The import to the branches is discontinued if maintanace of OpenJDK for this release ends. 
 
 Starting with jdk12, there will be active branches for several java versions. For jdk/jdk, the latest jdk version 
