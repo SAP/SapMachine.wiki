@@ -23,7 +23,7 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 
 * Release build and test: sapmachine and sapmachine branch are scanned for new tags. With a new tag, a release build and jtreg tests are started, one job for the test suites test suites *hotspot*, *jdk* and *langtools*. The scope of the test is configurable for each job. The build result is published as GitHub release. Additionally, new Debian and Alpine packages are build and deployed and docker images are build and published via https://hub.docker.com/u/sapmachine/.
 
-
+<!--
 
 ## Scope of changes
 
@@ -62,6 +62,8 @@ If a change is not accepted in OpenJDK at all, think twice whether it is necessa
 When a new sapmachine branch is set up, what will be the case every half year, the person setting up this branch will merge all our changes from branch sapmachine into this new branch.
 
 All SapMachine-only changes will be maintained 'forever' in up to four sapmachine branches. This means we will resolve conflicts in the automatic merges with upstream changes. Especially maintaining the main sapmachine repository will be tedious, as here the rate of changes is high and many changes are essential. Thus be very careful in submitting such changes. If this can not be avoided, try to replace the change with one accepted in OpenJDK in the long run.
+
+Once we run into many merge conflicts we might have to re-think how to handle SapMachine-only changes.
 
 ### Changes affecting the Java standard.
 
