@@ -52,6 +52,6 @@ The following listing shows the differences in the Java system properties betwee
 
 ## List of differences
 
-* Extended thread dumps are enabled in SapMachine (in globals.hpp)
-* Output of host information in exception messages is enabled in SapMachine (in java.security)
+* Extended thread dumps http://hg.openjdk.java.net/jdk/jdk11/file/1ddf9a99e4ad/src/hotspot/share/runtime/globals.hpp#l667[`-XX:+PrintExtendedThreadInfo`] are enabled in SapMachine.
+* Output of host information in exception messages is enabled (http://hg.openjdk.java.net/jdk/jdk11/file/1ddf9a99e4ad/src/java.base/share/conf/security/java.security#l1087[jdk.includeInExceptions=hostInfo]) in SapMachine (in https://github.com/SAP/SapMachine/blob/664acca674d3cfb3218ec1f0332127d17be5fa6a/src/java.base/share/conf/security/java.security#L1094[java.security])
 * Added root certificate "SAP Global Root CA" used by the SAP Global PKI infrastructure (http://www.pki.co.sap.com/)
