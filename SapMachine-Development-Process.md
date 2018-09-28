@@ -31,7 +31,7 @@ Our basic development principle is to bring features we miss in SapMachine direc
 
 As our customers will use the long term supported releases of SapMachine (currently SapMachine 11) for a long time, we want to improve the serviceability of this release. Therefore, we want to bring the servicability features we impelemented to the LTS SapMachine. Naturally, we want to fix bugs in this release.
 
-Basically, there are two scenarios of improvements.  Either, the change is accepted in OpenJDK or not.
+Basically, there are two scenarios of bringing changes to an LTS SapMachine.  Either, the change is accepted in OpenJDK or not.
 
 ### OpenJDK contributions
 
