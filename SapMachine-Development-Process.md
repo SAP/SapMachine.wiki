@@ -29,7 +29,7 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 
 Our basic development principle is to bring features we miss in SapMachine directly to OpenJDK. Currently our major focus is on improving serviceability of SapMachine.
 
-As our customers will use the long term supported releases of SapMachine (currently SapMachine 11) for a long time, we want to improve the serviceability of this release. Therefore, we want to bring the servicability features we impelemented to the LTS SapMachine. Naturally, we want to downport bug fixes to this release.
+As our customers will use the long term supported releases of SapMachine (currently SapMachine 11) for a long time, we want to improve the serviceability of these releases. Therefore, we want to bring the servicability features we impelemented in the OpenJDK main line to the LTS SapMachine. Naturally, we want to downport bug fixes to these releases.
 
 Basically, there are two scenarios of bringing changes to an LTS SapMachine.  Either, the change is accepted in OpenJDK or not.
 
@@ -43,6 +43,8 @@ After your change was accepted in OpenJDK bring it to SapMachine:
 1. Try to downport your change to the jdk-updates repository of the long term support release (jdk-updates/jdk11u).  Only in special cases (e.g., severe bug fixes) try to downport to non-LTS releases. If this succeeded the change will automatically be released in the corresponding SapMachine.
 
 2. If 1. failed, downport your change directly to the long term support branch of SapMachine (currently sapmachine11).  Only in special cases downport it to non-LTS releases. Upcoming merge conflicts with upstream changes by the automatic merges must be dealt with on-demand. The effort for this should be limited, as there are not that many changes in the released repositories.
+
+If the downported change is a feature listed in [Features Contributed by SAP](https://github.com/SAP/SapMachine/wiki/Features-Contributed-by-SAP) add the version of SapMachine to which you downported the feature.
 
 No further maintenance of this very change will be necessary.  
 
@@ -59,7 +61,7 @@ If a change is not accepted in OpenJDK at all, think twice whether it is necessa
 
 3. Document your change in the wiki page [Differences between SapMachine and OpenJDK](https://github.com/SAP/SapMachine/wiki/Differences-between-SapMachine-and-OpenJDK)
 
-When a new sapmachine branch is set up, what will be the case every half year, the person setting up this branch will merge all our changes from branch sapmachine into this new branch.
+When a new sapmachine branch is set up, what will be the case every half year, the person setting up this branch will merge all our SapMachine-only changes from branch sapmachine into this new branch.
 
 All SapMachine-only changes will be maintained 'forever' in up to four sapmachine branches. This means we will resolve conflicts in the automatic merges with upstream changes. Especially maintaining the main sapmachine repository will be tedious, as here the rate of changes is high and many changes are essential. Thus be very careful in submitting such changes. If this can not be avoided, try to replace the change with one accepted in OpenJDK in the long run.
 
