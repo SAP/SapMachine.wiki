@@ -61,6 +61,7 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 | [8199940: Print more information about class loaders in IllegalAccessErrors](https://bugs.openjdk.java.net/browse/JDK-8199940) | **11** |
 | [8204943: Improve message of ArrayStoreException.](https://bugs.openjdk.java.net/browse/JDK-8204943) | **11** |
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [8205525: Improve exception messages during manifest parsing of jar archives.](https://bugs.openjdk.java.net/browse/JDK-8205525) | **12** |
 
 
 
