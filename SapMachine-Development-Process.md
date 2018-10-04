@@ -50,7 +50,7 @@ No further maintenance of this very change will be necessary.
 
 In rare cases, e.g. urgent bug fixes, it can be necessary to first bring a change to a sapmachine\<version\> repository and then submit it to OpenJDK.
 
-
+![SapMachine downports and merges](https://github.com/SAP/SapMachine.wiki/images/SapMachine_merge_downport.png)
 ## SapMachine-only changes.
 
 If a change is not accepted in OpenJDK at all, think twice whether it is necessary. There should be a clear business case for it. Try to implement it in a way that is easy to merge and robust wrt. upstream changes.
