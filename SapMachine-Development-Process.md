@@ -34,7 +34,7 @@ As our customers will use the LTS releases of SapMachine (currently SapMachine 1
 
 Basically, there are two scenarios of bringing changes to an LTS SapMachine. The first and preferred one is to contribute them to the up-stream OpenJDK project and consume them automatically as OpenJDK down-stream project. Only if that's not possible, we will integrate the changes right into the SapMachine branches.
 
-## Changes by contributing to the OpenJDK
+## Contributing through the OpenJDK
 
 If a new Java version is already in [rampdown phase](http://openjdk.java.net/jeps/3), try to bring your change to the corresponding OpenJDK jdk/jdk\<version\> repository as long as possible. If successful, such changes will be automatically merged to jdk/jdk. Only if you can't bring them into the rampdown repository any more, contribute them to the OpenJDK jdk/jdk repository.
 
