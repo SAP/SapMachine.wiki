@@ -26,24 +26,23 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 
 
 
-# Scope of changes
+# Scope of SapMachine changes
 
-Our basic development principle is to bring features we miss in SapMachine directly to OpenJDK. Currently our major focus is on improving serviceability of SapMachine.
+Our guiding development principle is to bring missing features directly into the OpenJDK if that's possible. Currently our major focus is on improving the serviceability of OpenJDK/SapMachine.
 
-As our customers will use the long term supported releases of SapMachine (currently SapMachine 11) for a long time, we want to improve the serviceability of these releases. Therefore, we want to bring the servicability features we impelemented in the OpenJDK main line to the LTS SapMachine. Naturally, we want to downport bug fixes to these releases.
+As our customers will use the LTS releases of SapMachine (currently SapMachine 11) for a long time, we're especially interested to improve the serviceability of these releases. Therefore, it might be necessary to manually down-port such features into the SapMachine LTS version if they do not get accepted in the corresponding upstream OpenJDK update project. We may also down-port additional bug fixes (compared to the corresponding up-stream OpenJDK project) into the SapMachine LTS versions if they won't be approved for inclusion in the up-stream updates project but are nevertheless important for our customers.
 
-Basically, there are two scenarios of bringing changes to an LTS SapMachine.  Either, the change is accepted in OpenJDK or not.
+Basically, there are two scenarios of bringing changes to an LTS SapMachine. The first and preferred one is to contribute them to the up-stream OpenJDK project and consume them automatically as OpenJDK down-stream project. Only if that's not possible, we will integrate the changes right into the SapMachine branches.
 
-## OpenJDK contributions
+## Changes by contributing to the OpenJDK
 
-
-If a new Java version is in rampdown phase, try to bring your change to the OpenJDK jdk/jdk\<version\> repository. It will be automatically merged to jdk/jdk.  Else bring it to the OpenJDK jdk/jdk repository.
+If a new Java version is already in [rampdown phase](http://openjdk.java.net/jeps/3), try to bring your change to the corresponding OpenJDK jdk/jdk\<version\> repository as long as possible. If successful, such changes will be automatically merged to jdk/jdk. Only if you can't bring them into the rampdown repository any more, contribute them to the OpenJDK jdk/jdk repository.
 
 After your change was accepted in OpenJDK bring it to SapMachine:
 
-1. Try to downport your change to the jdk-updates repository of the long term support release (jdk-updates/jdk11u).  Only in special cases (e.g., severe bug fixes) try to downport to non-LTS releases. If this succeeded the change will automatically be released in the corresponding SapMachine.
+1. Try to downport your change to the jdk-updates repository of the long term support release (jdk-updates/jdk11u).  Only in special cases (e.g., severe bug fixes) try to downport to non-LTS releases. If this succeeds the change will be automatically merged into the corresponding SapMachine release.
 
-2. If 1. failed, downport your change directly to the long term support branch of SapMachine (currently sapmachine11).  Only in special cases downport it to non-LTS releases. Upcoming merge conflicts with upstream changes by the automatic merges must be dealt with on-demand. The effort for this should be limited, as there are not that many changes in the released repositories.
+2. If 1. failed, downport your change directly to the long term support branch of SapMachine (currently sapmachine11).  Only in special cases downport it to non-LTS releases. Eventual merge conflicts with upstream changes introduced by the automatic merge process must be dealt with on-demand. The risk for such conflicts and the associated merge effort depends on the number and nature of changes in the update repositories which again depends on the future release maintainers.
 
 If the downported change is a feature listed in [Features Contributed by SAP](https://github.com/SAP/SapMachine/wiki/Features-Contributed-by-SAP) add the version of SapMachine to which you downported the feature.
 
