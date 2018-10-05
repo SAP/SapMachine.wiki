@@ -106,23 +106,5 @@ Changes affecting the Java standard or breaking the jck test suite can not be do
 ```
     git push --set-upstream origin my-feature-branch
 ```
-* Create a pull-request.
-  Visit the [repository](https://github.com/SAP/SapMachine/) with your browser. Using the web UI, create a new PR to merge 
-  your branch into sapmachine or sapmachine<version>.  See also [creating a pull request]
-  (https://help.github.com/articles/creating-a-pull-request/).
-  Once the PR is created an automatic test build is started. The PR can be merged if one reviewer approved the change and 
-  the test build finished successfully. 
+* Create a pull-request. Visit the [repository](https://github.com/SAP/SapMachine/) with your browser. Using the web UI, create a new PR to merge your branch into sapmachine or sapmachine<version>.  See also [creating a pull request](https://help.github.com/articles/creating-a-pull-request/). Once the PR is created an automatic test build is started. The PR can be merged if one reviewer approved the change and the test build finished successfully. 
 
-### Note: The SapMachine alpine branch is orphaned
- You can bring your changes to the alpine branch, however there is currently no maintainer for it. For reference please find a little description how to do that in the following paragraph.
-
-### Bring your changes to alpine.
- You should bring your change to the corresponding alpine branch. This can be done by cherry-picking.
-```
-    git checkout sapmachine10-alpine
-    git checkout -b my-feature-on-alpine
-    git cherry-pick <commit-id>
-    git push --set-upstream origin my-feature-on-alpine
-```
-* Open an other pull-request to merge your new branch into sapmachine-alpine or sapmachine10-alpine, wait for a review and 
-  a successfully finished test build, and merge.
