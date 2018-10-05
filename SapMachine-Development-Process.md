@@ -9,19 +9,20 @@ in development (e.g. jdk/jdk14), the latest released jdk version (jdk-updates/jd
 
 ## sapmachine and sapmachine\<version\>
 We build and deliver the  branches sapmachine and sapmachine\<version\>. We merge the OpenJDK mirror branches into these branches on a regular basis. We make changes to these branches to add features and bug fixes that won't make it into OpenJDK, as quick as we need them. If a Java version is in maintenance mode, the jdk-updates/jdk\<version\>u branch is merged into sapmachine\<version\>.
+
 ### Merging of mirror branches
 For new build tags (e.g jdk-10+42) in the mirror branches, our CI creates Pull Requests to merge the corresponding branch to that tag. The Pull Request automatically triggers test builds on our CI system. In order to merge the PR, a contributor of the SapMachine repository has to review the build and test results and have a look at the changes for plausibility. Additionally, possible merge conflicts have to be resolved. After merging the PR, the CI system creates a corresponding sapmachine tag (e.g. sapmachine-10+42-0) and starts the builds for the new tags.
 If we urgently need changes from a jdk branch, before there is a new build tag, we can create manually a PR. A test run of the PR will automatically start in this case. 
 
-Changes to sapmachine and sapmachine10 should be done opening a PR.
+Other changes to sapmachine and sapmachine<version> should be done by opening a PR.
 
 For each new tag on the sapmachine branches, we build and test binaries and publish them as new (pre-) releases in the GitHub repository.
 
 ### Tests
 
-* Snapshot build and test: We build the head of sapmachine and sapmachine10 branches and run gtests and jtreg tests. The gtests are run as part of the build job. Jtreg tests are run in separate jobs, one job for the test suites *hotspot*, *jdk* and *langtools*. The scope of the test is configurable for each job.
+* Snapshot build and test: We build the head of sapmachine and sapmachine<version> branches and run gtests and jtreg tests. The gtests are run as part of the build job. Afterwards, the Jtreg tests for the *hotspot*, *jdk* and *langtools* test suites are run in separate jobs.
 
-* Release build and test: sapmachine and sapmachine branch are scanned for new tags. With a new tag, a release build and jtreg tests are started, one job for the test suites test suites *hotspot*, *jdk* and *langtools*. The scope of the test is configurable for each job. The build result is published as GitHub release. Additionally, new Debian and Alpine packages are build and deployed and docker images are build and published via https://hub.docker.com/u/sapmachine/.
+* Release build and test: sapmachine and sapmachine<version> branches are scanned for new tags. With each new tag, a release build and the corresponding jtreg tests are started. Again the three test suites *hotspot*, *jdk* and *langtools* will be started in separate jobs. The build result is published as GitHub release. Additionally, new Debian packages are build and deployed and docker images are build and published via https://hub.docker.com/u/sapmachine/.
 
 
 
@@ -108,7 +109,7 @@ Changes affecting the Java standard or breaking the jck test suite can not be do
 ```
 * Create a pull-request.
   Visit the [repository](https://github.com/SAP/SapMachine/) with your browser. Using the web UI, create a new PR to merge 
-  your branch into sapmachine or sapmachine10.  See also [creating a pull request]
+  your branch into sapmachine or sapmachine<version>.  See also [creating a pull request]
   (https://help.github.com/articles/creating-a-pull-request/).
   Once the PR is created an automatic test build is started. The PR can be merged if one reviewer approved the change and 
   the test build finished successfully. 
