@@ -42,7 +42,9 @@ After your change was accepted in OpenJDK bring it to SapMachine:
 
 1. Try to downport your change to the jdk-updates repository of the long term support release (jdk-updates/jdk11u).  Only in special cases (e.g., severe bug fixes) try to downport to non-LTS releases. If this succeeds the change will be automatically merged into the corresponding SapMachine release.
 
-2. If 1. failed, downport your change directly to the long term support branch of SapMachine (currently sapmachine11).  Only in special cases downport it to non-LTS releases. Eventual merge conflicts with upstream changes introduced by the automatic merge process must be dealt with on-demand. The risk for such conflicts and the associated merge effort depends on the number and nature of changes in the update repositories which again depends on the future release maintainers.
+2. If 1. failed, downport your change directly to the long term support branch of SapMachine (currently sapmachine11).  Only in special cases downport it to non-LTS releases. Use git cherrypick to move the change from sapmachine to sapmachine\<version\>. These changes must not be tagged by "// SapMachine YYYY-MM-DD".
+
+Eventual merge conflicts with upstream changes introduced by the automatic merge process must be dealt with on-demand. The risk for such conflicts and the associated merge effort depends on the number and nature of changes in the update repositories which again depends on the future release maintainers.
 
 If the downported change is a feature listed in [Features Contributed by SAP](https://github.com/SAP/SapMachine/wiki/Features-Contributed-by-SAP) add the version of SapMachine to which you downported the feature.
 
@@ -56,8 +58,7 @@ In rare cases, e.g. urgent bug fixes, it can be necessary to first bring a chang
 
 If a change is not accepted in OpenJDK at all, think twice whether it is necessary. There should be a clear business case for it. Try to implement it in a way that is easy to merge and robust wrt. upstream changes.
 
-1. Submit your change to branch sapmachine. The changes in the source code should be tagged similar as
-in SAP JVM, but without developer name: // SapMachine YYYY-MM-DD
+1. Open an issue in the git issue system.  ... tbd: bugid?   Submit your change to branch sapmachine. The changes in the source code should be tagged similar as in SAP JVM, but without developer name: // SapMachine YYYY-MM-DD
 
 2. Then downport your change to long term supported branches (currently sapmachine11) and branches not yet released.  Only in special cases downport it to released non-LTS branches.
 
