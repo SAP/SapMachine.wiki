@@ -6,3 +6,4 @@ SapMachine 10 has been certified for:
 
 SapMachine 11 has been certified for:
 * x86 (64bit) / Ubuntu 14.04
+* ppc64le     / SLES 12
