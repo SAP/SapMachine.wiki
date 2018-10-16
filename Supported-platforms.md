@@ -6,4 +6,4 @@ SapMachine is supported on the following platforms and operating systems:
 |    11      | Linux/ppc64 | glibc >= 2.11 (e.g. SLES 11, RHEL 6)|
 |    11      | Linux/ppc64le | glibc >= 2.17 (e.g. SLES 12, RHEL 7)|
 |    11      | Windows/x86_64 | [MS VS C++ 2017 Rediststributable](https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs#microsoft-visual-c-redistributable-for-visual-studio-2017)|
-|    11      | Mac OS X | tbd |
+|    11      | Mac OS X/x86_64 | tbd |
