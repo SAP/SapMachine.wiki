@@ -7,7 +7,7 @@ For changes that are SapMachine only, an issue must be created first.
 Describe the bug that shall be fixed or the feature that shall be implemented.
 
 The pull request must reference this issue in the description.
-The issue is reference with a `fixes #Issue`. This reference must be the last line of
+The issue is referenced with a `fixes #Issue`. This reference must be the last line of
 the description.
 
 Example
