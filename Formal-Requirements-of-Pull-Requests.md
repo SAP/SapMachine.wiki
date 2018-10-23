@@ -13,7 +13,6 @@ the description.
 Example
 ```
 <This is an optional description of the pull request.>
-
 fixes #1234
 ```
 
