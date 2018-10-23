@@ -1,12 +1,9 @@
 SapMachine pull requests must fulfil formal requirements before they can be merged.
 These formal requirements are checked by the SapMachine Bot.
 
-For changes that are SapMachine only, an issue must be created first.
-Describe the bug that shall be fixed or the feature that shall be implemented in there.
+As a first step, an issue must be created. Describe the bug that shall be fixed or the feature that shall be implemented in there. In case you are down-porting an OpenJDK fix from a higher branch, the issue should contain a link to the bug ticket in the OpenJDK bug system.
 
-The pull request must reference this issue in the description.
-The issue is referenced with a `fixes #Issue`. This reference must be the last line of
-the description.
+Now the pull request must reference this issue in its description. The is accomplished by writing `fixes #Issue` in the last line of the description.
 
 Example
 ```
@@ -14,7 +11,7 @@ This line is an optional description of the pull request.
 fixes #1234
 ```
 
-For down-porting changes, the same issue id must be used for both the original pull request in the sapmachine branch and for the pull request in the sapmachine<version> target branch.
+For down-porting changes, the same issue id must be used for both, the original pull request in the sapmachine branch and for the pull request in the sapmachine<version> target branch.
 
 When the pull request is merged, we want to see only one commit in the SapMachine target branch. The first line of the commit message must be of the following format:
 
