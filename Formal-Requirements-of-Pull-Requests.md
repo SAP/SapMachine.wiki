@@ -1,8 +1,6 @@
 SapMachine pull requests must fulfil formal requirements before they can be merged.
 These formal requirements are checked by the SapMachine Bot.
 
-# SapMachine Only Changes
-
 For changes that are SapMachine only, an issue must be created first.
 Describe the bug that shall be fixed or the feature that shall be implemented in there.
 
@@ -15,6 +13,8 @@ Example
 <This is an optional description of the pull request.>
 fixes #1234
 ```
+
+For down-porting changes, the same issue id must be used for both the original pull request in the sapmachine branch and for the pull request in the sapmachine<version> target branch.
 
 When the pull request is merged, we want to see only one commit in the SapMachine target branch. It must be of the following format:
 
@@ -39,4 +39,4 @@ Unfortunately, GitHub provides no means for checking the commits when merging, s
 If the pull request contains only one commit that already has a correct message, you can chose the merge strategy "rebase". This will apply the commit on top of the target branch via fast-forward. It can be that this does not work out, e.g. when the target branch has diverged from the time the pull request was created.
 
 If the pull request contains multiple commits, the commit message of a single commit does not have the right format yet or rebasing via fast-forward is not possible, you might chose the strategy "squash". See the 
-[Git Help](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) on how to do that. In that case you will get the possibility to edit the commit message in the WebUI. 
+[Git Help](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) on how to do that. In that case you will get the possibility to edit the commit message in the WebUI.
