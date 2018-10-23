@@ -13,14 +13,11 @@ fixes #1234
 
 For down-porting changes, the same issue id must be used for both, the original pull request in the sapmachine branch and for the pull request in the sapmachine<version> target branch.
 
-When the pull request is merged, we want to see only one commit in the SapMachine target branch. The first line of the commit message must be of the following format:
+When the pull request is merged, we want to see only one commit in the SapMachine target branch. The commit must reference the issue, that was created for this pull request. The first line of the commit message must be of the following format:
 
 ```
 SapMachine #Issue: Issue Title
 ```
-
-The commit must reference the issue, that was created for this pull request.
-The first line of the commit must also contain the issue title.
 
 Example:
 ```
@@ -33,5 +30,5 @@ Unfortunately, GitHub provides no means for checking the commits when merging, s
 
 If the pull request contains only one commit that already has a correct message, you can chose the merge strategy "rebase". This will apply the commit on top of the target branch via fast-forward. It can be that this does not work out, e.g. when the target branch has diverged from the time the pull request was created.
 
-If the pull request contains multiple commits, the commit message of a single commit does not have the right format yet or rebasing via fast-forward is not possible, you might chose the strategy "squash". See the 
+If the pull request contains multiple commits, the commit message of a single commit does not have the right format or rebasing via fast-forward is not possible, you might chose the strategy "squash". See the 
 [Git Help](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) on how to do that. In that case you will get the possibility to edit the commit message in the WebUI.
