@@ -10,17 +10,16 @@ the description.
 
 Example
 ```
-<This is an optional description of the pull request.>
+This line is an optional description of the pull request.
 fixes #1234
 ```
 
 For down-porting changes, the same issue id must be used for both the original pull request in the sapmachine branch and for the pull request in the sapmachine<version> target branch.
 
-When the pull request is merged, we want to see only one commit in the SapMachine target branch. It must be of the following format:
+When the pull request is merged, we want to see only one commit in the SapMachine target branch. The first line of the commit message must be of the following format:
 
 ```
 SapMachine #Issue: Issue Title
-More description goes into the next lines.
 ```
 
 The commit must reference the issue, that was created for this pull request.
@@ -30,8 +29,7 @@ Example:
 ```
 SapMachine #1234: Fix the build an ship it
 
-This is a more detailed description
-of the fix I have done.
+This line is optional and contains a more detailed description of the fix I have done.
 ```
 
 Unfortunately, GitHub provides no means for checking the commits when merging, so the person that does the merge has to take special care that the format is correct.
