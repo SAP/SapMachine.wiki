@@ -1,4 +1,4 @@
-### [](#Linux) Installation on Linux
+### [](#Linux) Linux
 
 Unpack the archives to an arbitrary location in the file system and set `JAVA_HOME` / `PATH` environment variables accordingly.
 Alternatively, you can use our `.deb` packages if you're on Debian or Ubuntu:
@@ -11,10 +11,10 @@ apt-get update
 apt-get install sapmachine-11-jre
 ```
 
-### [](#macOS) Installation on macOS
+### [](#macOS) macOS
 Unpack the archive (double click in finder) to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMashine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
 
 If you prefer not to have SapMachine integrated in macOS' Java Framework, you can set `JAVA_HOME` / `PATH` environment variables accordingly and run it from an arbitrary location in the file system.
 
-### [](#Windows) Installation on Windows
+### [](#Windows) Windows
 SapMachine currently doesn't provide an installer for Windows. Thus, simply unpack the archive and set `JAVA_HOME` / `PATH` environment variables accordingly.
