@@ -1,4 +1,3 @@
-## [](#Docker) Docker
 [Docker images](https://hub.docker.com/r/sapmachine) are available for almost all versions SapMachine.
 
 ### [](#Debian) Debian/ Ubuntu
