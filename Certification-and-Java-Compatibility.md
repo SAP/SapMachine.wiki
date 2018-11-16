@@ -1,4 +1,4 @@
-The SapMachine releases listed here, have all passed the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). 
+SapMachine releases listed here, have all passed the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). 
 
 ## SapMachine 11:
 * x86 (64bit) / Ubuntu 14.04
