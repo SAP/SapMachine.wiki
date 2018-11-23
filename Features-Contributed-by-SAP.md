@@ -120,7 +120,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8202427: Enhance os::print_memory_info on Windows](https://bugs.openjdk.java.net/browse/JDK-8202427) | **11** |
 | [8204476: Add additional statistics to CodeCache::print_summary](https://bugs.openjdk.java.net/browse/JDK-8204476) | **11** |
 | [8204477: Count linkage errors and print in Exceptions::print_exception_counts_on_error ](https://bugs.openjdk.java.net/browse/JDK-8204477) | **11** |
-| [8204598: add more thread-related system settings info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8204598) | **11** |
+| [8204598: Add more thread-related system settings info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8204598) | **11** |
 
 ## Other
 
