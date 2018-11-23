@@ -53,5 +53,5 @@ The following listing shows the differences in the Java system properties betwee
 ## Other minor differences
 
 * Extended thread dumps http://hg.openjdk.java.net/jdk/jdk11/file/1ddf9a99e4ad/src/hotspot/share/runtime/globals.hpp#l667[`-XX:+PrintExtendedThreadInfo`] are enabled in SapMachine.
-* Output of additional information in exception messages is enabled (http://hg.openjdk.java.net/jdk/jdk11/file/1ddf9a99e4ad/src/java.base/share/conf/security/java.security#l1087[jdk.includeInExceptions]) in SapMachine (in https://github.com/SAP/SapMachine/blob/664acca674d3cfb3218ec1f0332127d17be5fa6a/src/java.base/share/conf/security/java.security#L1094[java.security])
+* Output of additional information in exception messages is enabled by setting jdk.includeInExceptions. SapMachine 11 sets this property to 'hostinfo', SapMachine 12 and later set 'hostinfo,jar'. See also (http://hg.openjdk.java.net/jdk/jdk11/file/1ddf9a99e4ad/src/java.base/share/conf/security/java.security#l1087)[jdk.includeInExceptions] and (https://github.com/SAP/SapMachine/blob/664acca674d3cfb3218ec1f0332127d17be5fa6a/src/java.base/share/conf/security/java.security#L1094)[java.security]
 * Added root certificate "SAP Global Root CA" used by the SAP Global PKI infrastructure (http://www.pki.co.sap.com/)
