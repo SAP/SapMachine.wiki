@@ -122,7 +122,9 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8204477: Count linkage errors and print in Exceptions::print_exception_counts_on_error ](https://bugs.openjdk.java.net/browse/JDK-8204477) | **11** |
 | [8204598: Add more thread-related system settings info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8204598) | **11** |
 | [8210964: Add more ld preloading info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8210964) | **11.0.2** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [8211852: Inspect stack during error reporting](https://bugs.openjdk.java.net/browse/JDK-8211852) Besides this functional improvement, we contributed [8210754](https://bugs.openjdk.java.net/browse/JDK-8210754) to make printing register content more reliable.  | **11.0.2** |
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **12** |
+
 
 
 
