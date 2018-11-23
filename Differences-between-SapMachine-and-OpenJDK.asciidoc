@@ -50,7 +50,7 @@ The following listing shows the differences in the Java system properties betwee
 ----
 
 
-## Other minor differences
+## Other behavioural differences
 
 * Extended thread dumps http://hg.openjdk.java.net/jdk/jdk11/file/1ddf9a99e4ad/src/hotspot/share/runtime/globals.hpp#l667[`-XX:+PrintExtendedThreadInfo`] are enabled in SapMachine.
 
