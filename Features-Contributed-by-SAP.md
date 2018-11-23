@@ -105,6 +105,7 @@ We will improve Java Flight Recorder and Mission Control as a replacement of SAP
 |    | since |
 | --- | --- |
 | [8207392: [PPC64] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8207293) | **11** |
+| [8211768: [s390] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8211768) | **11.0.2** |
 
 
 ## Retaining information in case of a crash / hs_err file
@@ -119,7 +120,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8202427: Enhance os::print_memory_info on Windows](https://bugs.openjdk.java.net/browse/JDK-8202427) | **11** |
 | [8204476: Add additional statistics to CodeCache::print_summary](https://bugs.openjdk.java.net/browse/JDK-8204476) | **11** |
 | [8204477: Count linkage errors and print in Exceptions::print_exception_counts_on_error ](https://bugs.openjdk.java.net/browse/JDK-8204477) | **11** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **11** |
+| [8204598: add more thread-related system settings info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8204598) | **11** |
 
 ## Other
 
