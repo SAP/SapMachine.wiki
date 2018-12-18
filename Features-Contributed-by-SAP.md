@@ -73,6 +73,17 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 
 # Servicability Extensions
 
+## Debugging on Demand 
+
+SAP JVM was known for its debugging on demand. This means you could attach at any time to an application running on SAP JVM and start debugging it. We want to enhance OpenJDK with similar features.
+
+|    | since |
+| --- | --- |
+| [8214892: Delayed starting of debugging via jcmd](https://bugs.openjdk.java.net/browse/JDK-8214892) | 11.0.2 **12** |
+| These changes improve the VM performance if debugging is enabled: | |
+| [8214352: C1: Unnecessary "compilation bailout: block join failed" with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8214892) | **13** |
+
+
 ## Jcmd improvements
 
 Jcmd allows to request information from a running Java VM. SAP JVM knows similar tools. We add the commands known in the SAP JVM tools to Jcmd.
