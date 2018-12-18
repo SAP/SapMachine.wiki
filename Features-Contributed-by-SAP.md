@@ -64,13 +64,6 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 | [](https://bugs.openjdk.java.net/browse/JDK-8) | **12** |
 
 
-
-
-
-
-
-
-
 # Servicability Extensions
 
 ## Debugging on Demand 
@@ -79,7 +72,7 @@ SAP JVM was known for its debugging on demand. This means you could attach at an
 
 |    | since |
 | --- | --- |
-| [8214892: Delayed starting of debugging via jcmd](https://bugs.openjdk.java.net/browse/JDK-8214892) | 11.0.2 **12** |
+| [8214892: Delayed starting of debugging via jcmd](https://bugs.openjdk.java.net/browse/JDK-8214892) | 11.0.2, **12** |
 | These changes improve the VM performance if debugging is enabled: | |
 | [8214352: C1: Unnecessary "compilation bailout: block join failed" with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8214892) | **13** |
 
