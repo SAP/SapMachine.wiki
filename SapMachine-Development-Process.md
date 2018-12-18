@@ -58,7 +58,7 @@ In rare cases, e.g. urgent bug fixes, it can be necessary to first bring a chang
 
 If a change is not accepted in OpenJDK at all, think twice whether it is necessary. There should be a clear business case for it. Try to implement it in a way that is easy to merge and robust wrt. upstream changes.
 
-1. Open an issue in the git issue system.  ... tbd: bugid?   Submit your change to branch sapmachine. The changes in the source code should be tagged similar as in SAP JVM, but without developer name: // SapMachine YYYY-MM-DD
+1. Open an issue in the git issue system. See [Formal Requirements of Pull Requests](https://github.com/SAP/SapMachine/wiki/Formal-Requirements-of-Pull-Requests)  Submit your change to branch sapmachine. The changes in the source code should be tagged similar as in SAP JVM, but without developer name: // SapMachine YYYY-MM-DD
 
 2. Then downport your change to long term supported branches (currently sapmachine11) and branches not yet released.  Only in special cases downport it to released non-LTS branches.
 
