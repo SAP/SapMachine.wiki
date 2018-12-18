@@ -1,4 +1,4 @@
-SapMachine pull requests must fulfil formal requirements before they can be merged.
+SapMachine pull requests must fulfill formal requirements before they can be merged.
 These formal requirements are checked by the SapMachine Bot.
 
 As a first step, an issue must be created. Describe the bug that shall be fixed or the feature that shall be implemented in there. In case you are down-porting an OpenJDK fix from a higher branch, the issue should contain a link to the bug ticket in the OpenJDK bug system.
