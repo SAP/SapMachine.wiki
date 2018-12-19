@@ -74,7 +74,7 @@ SAP JVM was known for its debugging on demand. This means you could attach at an
 | --- | --- |
 | [8214892: Delayed starting of debugging via jcmd](https://bugs.openjdk.java.net/browse/JDK-8214892) | 11.0.2, **12** |
 | These changes improve the VM performance if debugging is enabled: | |
-| [8214352: C1: Unnecessary "compilation bailout: block join failed" with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8214892) | **13** |
+| [8214352: C1: Unnecessary "compilation bailout: block join failed" with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8214352) | **13** |
 
 
 ## Jcmd improvements
