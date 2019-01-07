@@ -29,18 +29,17 @@ Applications run in Containers or the Cloud need to be optimized for small footp
 | [8197412: Enable docker container related tests for linux s390x](https://bugs.openjdk.java.net/browse/JDK-8197412) | **11** |
 
 
-### Network
+### Files and Network
 
 
 
 |    | since |
 | --- | --- |
 | [8170868: DefaultProxySelector should use system defaults on Windows, MacOS and Gnome](https://bugs.openjdk.java.net/browse/JDK-8170868) | **9** |
-
+| [8213082: (zipfs) Add support for POSIX file permissions](https://bugs.openjdk.java.net/browse/JDK-8213082) | 11.0.2 **13??** |
 
 
 ### Threads and Stack sizes
-
 
 |    | since |
 | --- | --- |
