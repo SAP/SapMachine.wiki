@@ -1,6 +1,4 @@
-This page lists features of SapMachine that were crafted by SAP to enhance the enterprise-readiness of SapMachine. In general, we contribute these directly upstream to OpenJDK. We might downport these to an earlier version of SapMachine, though. If a feature is not accepted by the OpenJDK community, but considered essential by us, it might only appear in SapMachine. This omits bug fixes, work on our platform ports, work on the build and test infrastructure etc. we do in OpenJDK. 
-
- Below tables list the version since which it is available in OpenJDK and SapMachine in bold. If it's only in SapMachine, the version is given in normal letters.
+This page lists features of SapMachine that were crafted by SAP to enhance the enterprise-readiness of SapMachine. In general, we contribute these directly upstream to OpenJDK. We might downport these to an earlier version of SapMachine, though. If a feature is not accepted by the OpenJDK community, but considered essential by us, it might only appear in SapMachine. This listing omits bug fixes, work on our platform ports, work on the build and test infrastructure etc. we do directly in OpenJDK. 
 
 # Functional Improvements
 
@@ -12,61 +10,61 @@ The Metaspace memory region contains metadata for loaded java classes. It can ge
  
 SAP did significant work in improving the Metaspace allocator. We greatly reduced its memory footprint and made it more predictable. Additionally, we contributed a large number of smaller fixes and improvements.
 
-|    | since |
-| --- | --- |
-| [8198423: Improve metaspace chunk allocation](https://bugs.openjdk.java.net/browse/JDK-8198423) | **11** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8198423: Improve metaspace chunk allocation](https://bugs.openjdk.java.net/browse/JDK-8198423) | **11** | **11** |
 
 ### Java in Containers
 
 Applications run in Containers or the Cloud need to be optimized for small footprint.
 
-|    | since |
-| --- | --- |
-| [8198510: Enable UseDynamicNumberOfGCThreads by default](https://bugs.openjdk.java.net/browse/JDK-8198510) <br/> We saw the VM starting too many GC threads. | **11** |
-| [8198756: Lazy allocation of compiler threads](https://bugs.openjdk.java.net/browse/JDK-8198756)  <br/> We saw the VM starting too many compiler threads.| **11** |
-| [ 8213086: Compiler thread creation should be bounded by available space in memory and Code Cache](https://bugs.openjdk.java.net/browse/JDK-8213086)  <br/> We saw the VM starting too many compiler threads.| 11.0.2 **11.0.3** |
-| [8196062: Enable docker container related tests for linux ppc64le](https://bugs.openjdk.java.net/browse/JDK-8196062) <br/> This also needed some functional improvements. | **11** |
-| [8197412: Enable docker container related tests for linux s390x](https://bugs.openjdk.java.net/browse/JDK-8197412) | **11** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8198510: Enable UseDynamicNumberOfGCThreads by default](https://bugs.openjdk.java.net/browse/JDK-8198510) <br/> We saw the VM starting too many GC threads. | **11** | **11** |
+| [8198756: Lazy allocation of compiler threads](https://bugs.openjdk.java.net/browse/JDK-8198756)  <br/> We saw the VM starting too many compiler threads.| **11** | **11** |
+| [ 8213086: Compiler thread creation should be bounded by available space in memory and Code Cache](https://bugs.openjdk.java.net/browse/JDK-8213086)  <br/> We saw the VM starting too many compiler threads.| **11.0.3** | **11.0.2** |
+| [8196062: Enable docker container related tests for linux ppc64le](https://bugs.openjdk.java.net/browse/JDK-8196062) <br/> This also needed some functional improvements. | **11** | **11** |
+| [8197412: Enable docker container related tests for linux s390x](https://bugs.openjdk.java.net/browse/JDK-8197412) | **11** | **11** |
 
 
 ### Files and Network
 
 
 
-|    | since |
-| --- | --- |
-| [8170868: DefaultProxySelector should use system defaults on Windows, MacOS and Gnome](https://bugs.openjdk.java.net/browse/JDK-8170868) | **9** |
-| [8213082: (zipfs) Add support for POSIX file permissions](https://bugs.openjdk.java.net/browse/JDK-8213082) | 11.0.2 **13??** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8170868: DefaultProxySelector should use system defaults on Windows, MacOS and Gnome](https://bugs.openjdk.java.net/browse/JDK-8170868) | **9** | **9** |
+| [8213082: (zipfs) Add support for POSIX file permissions](https://bugs.openjdk.java.net/browse/JDK-8213082) | **13??** | **11.0.2** |
 
 
 ### Threads and Stack sizes
 
-|    | since |
-| --- | --- |
-| [8215962: Support ThreadPriorityPolicy mode 1 for non-root users on linux/bsd](https://bugs.openjdk.java.net/browse/JDK-8215962) | 11.0.2, **13** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8215962: Support ThreadPriorityPolicy mode 1 for non-root users on linux/bsd](https://bugs.openjdk.java.net/browse/JDK-8215962) |  **13** | **11.0.2** |
 
 Configuring stack sizes used to depend strongly on the system page size and was optimized for 4K pages. We made stack configuration less dependent on the page size wrt. overflow detection and minimal stack sizes.
 
-|    | since |
-| --- | --- |
-| [8170655: [posix] Fix minimum stack size computations](https://bugs.openjdk.java.net/browse/JDK-8170655) | **10** |
-| [8139864: Improve handling of stack protection zones.](https://bugs.openjdk.java.net/browse/JDK-8139864) | **10** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8170655: [posix] Fix minimum stack size computations](https://bugs.openjdk.java.net/browse/JDK-8170655) | **10** | **10** |
+| [8139864: Improve handling of stack protection zones.](https://bugs.openjdk.java.net/browse/JDK-8139864) | **10** | **10** |
 
 ## Exception messages
 
 Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information about the underlying problem, although it's known when the exception is thrown. We improve these messages step by step.
 
-|    | since |
-| --- | --- |
-| [8197405: Improve messages of AbstractMethodErrors and IncompatibleClassChangeErrors.](https://bugs.openjdk.java.net/browse/JDK-8197405) | 10, **11** |
-| [8204268: Improve some IncompatibleClassChangeError messages.](https://bugs.openjdk.java.net/browse/JDK-8204268) | **11** |
-| [8199852: Print more information about class loaders in LinkageErrors.](https://bugs.openjdk.java.net/browse/JDK-8199852) | **11** |
-| [8201593: Print array length in ArrayIndexOutOfBoundsException.](https://bugs.openjdk.java.net/browse/JDK-8201593) | **11** |
-| [8203881: Print erroneous size in NegativeArraySizeException](https://bugs.openjdk.java.net/browse/JDK-8203881) | **11** |
-| [8199940: Print more information about class loaders in IllegalAccessErrors](https://bugs.openjdk.java.net/browse/JDK-8199940) | **11** |
-| [8204943: Improve message of ArrayStoreException.](https://bugs.openjdk.java.net/browse/JDK-8204943) | **11** |
-| [8205525: Improve exception messages during manifest parsing of jar archives.](https://bugs.openjdk.java.net/browse/JDK-8205525) | **12** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **12** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8197405: Improve messages of AbstractMethodErrors and IncompatibleClassChangeErrors.](https://bugs.openjdk.java.net/browse/JDK-8197405) | **11** | **10** |
+| [8204268: Improve some IncompatibleClassChangeError messages.](https://bugs.openjdk.java.net/browse/JDK-8204268) | **11** | **11** |
+| [8199852: Print more information about class loaders in LinkageErrors.](https://bugs.openjdk.java.net/browse/JDK-8199852) | **11** | **11** |
+| [8201593: Print array length in ArrayIndexOutOfBoundsException.](https://bugs.openjdk.java.net/browse/JDK-8201593) | **11** | **11** |
+| [8203881: Print erroneous size in NegativeArraySizeException](https://bugs.openjdk.java.net/browse/JDK-8203881) | **11** | **11** |
+| [8199940: Print more information about class loaders in IllegalAccessErrors](https://bugs.openjdk.java.net/browse/JDK-8199940) | **11** | **11** |
+| [8204943: Improve message of ArrayStoreException.](https://bugs.openjdk.java.net/browse/JDK-8204943) | **11** | **11** |
+| [8205525: Improve exception messages during manifest parsing of jar archives.](https://bugs.openjdk.java.net/browse/JDK-8205525) | **12** | **12** |
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **12** | **12** |
 
 
 # Servicability Extensions
@@ -75,29 +73,29 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 
 SAP JVM was known for its debugging on demand. This means you could attach at any time to an application running on SAP JVM and start debugging it. We want to enhance OpenJDK with similar features.
 
-|    | since |
-| --- | --- |
-| [8214892: Delayed starting of debugging via jcmd](https://bugs.openjdk.java.net/browse/JDK-8214892) | 11.0.2, **11.0.3** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8214892: Delayed starting of debugging via jcmd](https://bugs.openjdk.java.net/browse/JDK-8214892) | **11.0.3** | **11.0.2** |
 | These changes improve the VM performance if debugging is enabled: | |
-| [8214352: C1: Unnecessary "compilation bailout: block join failed" with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8214352) | 11.0.2, **13** |
+| [8214352: C1: Unnecessary "compilation bailout: block join failed" with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8214352) | **13** | **11.0.2** |
 
 
 ## Jcmd improvements
 
 Jcmd allows to request information from a running Java VM. SAP JVM knows similar tools. We add the commands known in the SAP JVM tools to Jcmd.
 
-|    | since |
-| --- | --- |
-| [8189864: Provide an ascii map to visualize metaspace fragmentation](https://bugs.openjdk.java.net/browse/JDK-8189864) | **10** |
-| [8198691: CodeHeap State Analytics](https://bugs.openjdk.java.net/browse/JDK-8198691) <br> Print information about the memory containing Java methods compiled to native code. | **11** |
-| [8198553: jcmd: separate Metaspace statistics from NMT](https://bugs.openjdk.java.net/browse/JDK-8198553)  <br> Introduces new command VM.metaspace. | **11** |
-| [8201572: Improve Metaspace Statistics](https://bugs.openjdk.java.net/browse/JDK-8201572) | **11** |
-| [8203219: VM.metaspace jcmd should optionally show loaded classes for loaders](https://bugs.openjdk.java.net/browse/JDK-8203219) | **11** |
-| [8203455: jcmd: VM.metaspace: print loader name for anonymous CLDs](https://bugs.openjdk.java.net/browse/JDK-8203455) | **11** |
-| [8203682: Add jcmd "VM.classloaders" command to print out class loader hierarchy, details](https://bugs.openjdk.java.net/browse/JDK-8203682) | **11** |
-| [8200720: Print additional information in thread dump (times, allocated bytes etc.)](https://bugs.openjdk.java.net/browse/JDK-8200720) | **11** |
-| [8203682: Add jcmd "VM.classloaders" command to print out class loader hierarchy, details](https://bugs.openjdk.java.net/browse/JDK-8203682) | **11** |
-| [8203343: VM.{metaspace\|classloaders\|classhierarchy...} jcmd should show invocation targets for Generated{Method\|Constructor}AccessorImpl classes](https://bugs.openjdk.java.net/browse/JDK-8203343) | **11** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8189864: Provide an ascii map to visualize metaspace fragmentation](https://bugs.openjdk.java.net/browse/JDK-8189864) | **10** | **10** |
+| [8198691: CodeHeap State Analytics](https://bugs.openjdk.java.net/browse/JDK-8198691) <br> Print information about the memory containing Java methods compiled to native code. | **11** | **11** |
+| [8198553: jcmd: separate Metaspace statistics from NMT](https://bugs.openjdk.java.net/browse/JDK-8198553)  <br> Introduces new command VM.metaspace. | **11** | **11** |
+| [8201572: Improve Metaspace Statistics](https://bugs.openjdk.java.net/browse/JDK-8201572) | **11** | **11** |
+| [8203219: VM.metaspace jcmd should optionally show loaded classes for loaders](https://bugs.openjdk.java.net/browse/JDK-8203219) | **11** | **11** |
+| [8203455: jcmd: VM.metaspace: print loader name for anonymous CLDs](https://bugs.openjdk.java.net/browse/JDK-8203455) | **11** | **11** |
+| [8203682: Add jcmd "VM.classloaders" command to print out class loader hierarchy, details](https://bugs.openjdk.java.net/browse/JDK-8203682) | **11** | **11** |
+| [8200720: Print additional information in thread dump (times, allocated bytes etc.)](https://bugs.openjdk.java.net/browse/JDK-8200720) | **11** | **11** |
+| [8203682: Add jcmd "VM.classloaders" command to print out class loader hierarchy, details](https://bugs.openjdk.java.net/browse/JDK-8203682) | **11** | **11** |
+| [8203343: VM.{metaspace\|classloaders\|classhierarchy...} jcmd should show invocation targets for Generated{Method\|Constructor}AccessorImpl classes](https://bugs.openjdk.java.net/browse/JDK-8203343) | **11** | **11** |
 
 
 
@@ -111,10 +109,10 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 
 We will improve Java Flight Recorder and Mission Control as a replacement of SAP JVM Profiler.
 
-|    | since |
-| --- | --- |
-| [8207392: [PPC64] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8207293) | **11** |
-| [8211768: [s390] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8211768) | **11.0.2** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8207392: [PPC64] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8207293) | **11** | **11** |
+| [8211768: [s390] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8211768) | **11.0.2** | **11.0.2** |
 
 
 ## Retaining information in case of a crash / hs_err file
@@ -122,26 +120,23 @@ We will improve Java Flight Recorder and Mission Control as a replacement of SAP
 If OpenJdk crashes, it writes a collection of basic information into a file named hs-err_\<process id\>.log.
 This information is very useful to analyze the crash post-mortem. We enrich this printout with information we found useful for SAP JVM support.
 
-|    | since |
-| --- | --- |
-| [8191101: Show register content in hs-err file on assert](https://bugs.openjdk.java.net/browse/JDK-8191101) | **11** |
-| [8203292: Print complete set of flags in the hs_err file](https://bugs.openjdk.java.net/browse/JDK-8203292) | **11** |
-| [8202427: Enhance os::print_memory_info on Windows](https://bugs.openjdk.java.net/browse/JDK-8202427) | **11** |
-| [8204476: Add additional statistics to CodeCache::print_summary](https://bugs.openjdk.java.net/browse/JDK-8204476) | **11** |
-| [8204477: Count linkage errors and print in Exceptions::print_exception_counts_on_error ](https://bugs.openjdk.java.net/browse/JDK-8204477) | **11** |
-| [8204598: Add more thread-related system settings info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8204598) | **11** |
-| [8210964: Add more ld preloading info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8210964) | **11.0.2** |
-| [8211852: Inspect stack during error reporting](https://bugs.openjdk.java.net/browse/JDK-8211852) Besides this functional improvement, we contributed [8210754](https://bugs.openjdk.java.net/browse/JDK-8210754) to make printing register content more reliable.  | **11.0.2** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **12** |
-
-
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8191101: Show register content in hs-err file on assert](https://bugs.openjdk.java.net/browse/JDK-8191101) | **11** | **11** |
+| [8203292: Print complete set of flags in the hs_err file](https://bugs.openjdk.java.net/browse/JDK-8203292) | **11** | **11** |
+| [8202427: Enhance os::print_memory_info on Windows](https://bugs.openjdk.java.net/browse/JDK-8202427) | **11** | **11** |
+| [8204476: Add additional statistics to CodeCache::print_summary](https://bugs.openjdk.java.net/browse/JDK-8204476) | **11** | **11** |
+| [8204477: Count linkage errors and print in Exceptions::print_exception_counts_on_error ](https://bugs.openjdk.java.net/browse/JDK-8204477) | **11** | **11** |
+| [8204598: Add more thread-related system settings info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8204598) | **11** | **11** |
+| [8210964: Add more ld preloading info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8210964) | **11.0.2** | **11.0.2** |
+| [8211852: Inspect stack during error reporting](https://bugs.openjdk.java.net/browse/JDK-8211852) Besides this functional improvement, we contributed [8210754](https://bugs.openjdk.java.net/browse/JDK-8210754) to make printing register content more reliable.  | **11.0.2** | **11.0.2** |
 
 
 ## Other
 
-|    | since |
-| --- | --- |
-| [8204539: improve error messages in matchJavaTZ [windows]](https://bugs.openjdk.java.net/browse/JDK-8204539) | **11** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8204539: improve error messages in matchJavaTZ [windows]](https://bugs.openjdk.java.net/browse/JDK-8204539) | **11** | **11** |
 
 
 
@@ -149,11 +144,11 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 
 We improve the documentation, be it Javadoc, the tools etc.
 
-|    | since |
-| --- | --- |
-| [8200384: jcmd help output should be sorted](https://bugs.openjdk.java.net/browse/JDK-8200384) | **11** |
-| [8189102: All tools should support -?, -h and --help](https://bugs.openjdk.java.net/browse/JDK-8189102) | **11** |
-| [8203014: jcmd should output command list if no command is given](https://bugs.openjdk.java.net/browse/JDK-8203014) | **11** |
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8200384: jcmd help output should be sorted](https://bugs.openjdk.java.net/browse/JDK-8200384) | **11** | **11** |
+| [8189102: All tools should support -?, -h and --help](https://bugs.openjdk.java.net/browse/JDK-8189102) | **11** | **11** |
+| [8203014: jcmd should output command list if no command is given](https://bugs.openjdk.java.net/browse/JDK-8203014) | **11** | **11** |
 
 
 
