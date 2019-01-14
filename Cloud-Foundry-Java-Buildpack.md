@@ -1,0 +1,8 @@
+Starting from version v4.9 of the Cloud Foundry (CF) [Java Buildpack](https://github.com/cloudfoundry/java-buildpack/releases/tag/v4.9), SapMachine can be used as a standard Java Runtime Environment. 
+In order to use the SapMachine JRE, set the following environment variable for your Cloud Foundry application:
+
+`cf set-env <app_name> JBP_CONFIG_COMPONENTS '{jres: ["JavaBuildpack::Jre::SapMachineJRE"]}' `
+
+`cf restage <app_name>`
+
+For more detailed instructions pleases check out the CF [documentation](https://github.com/cloudfoundry/java-buildpack/blob/master/docs/jre-sap_machine_jre.md).
