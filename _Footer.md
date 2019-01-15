@@ -1,1 +1,0 @@
-![SapMachine Sea Life](https://sap.github.io/SapMachine/assets/images/sapmachine_sealife.png)
