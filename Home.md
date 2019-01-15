@@ -1,4 +1,3 @@
-# [](#SapMachine) SapMachine
 This project contains a downstream version of the [OpenJDK](http://openjdk.java.net/) project. It is used to build and maintain a SAP supported version of OpenJDK for SAP customers and partners who wish to use OpenJDK to run their applications.
 
 We want to stress that this is clearly a "*friendly fork*". SAP is committed to ensuring the continued success of the Java platform:
