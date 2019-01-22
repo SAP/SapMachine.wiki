@@ -41,7 +41,7 @@ Applications run in Containers or the Cloud need to be optimized for small footp
 
 |    | OpenJDK | SapMachine |
 | --- | --- | --- |
-| [8215962: Support ThreadPriorityPolicy mode 1 for non-root users on linux/bsd](https://bugs.openjdk.java.net/browse/JDK-8215962) |  **13** | **11.0.2** |
+| [8215962: Support ThreadPriorityPolicy mode 1 for non-root users on linux/bsd](https://bugs.openjdk.java.net/browse/JDK-8215962) |  **11.0.3**, **13** | **11.0.2** |
 
 Configuring stack sizes used to depend strongly on the system page size and was optimized for 4K pages. We made stack configuration less dependent on the page size wrt. overflow detection and minimal stack sizes.
 
