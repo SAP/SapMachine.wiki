@@ -59,7 +59,7 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 | [8197405: Improve messages of AbstractMethodErrors and IncompatibleClassChangeErrors.](https://bugs.openjdk.java.net/browse/JDK-8197405) | **11** | **10** |
 | [8204268: Improve some IncompatibleClassChangeError messages.](https://bugs.openjdk.java.net/browse/JDK-8204268) | **11** | **11** |
 | [8199852: Print more information about class loaders in LinkageErrors.](https://bugs.openjdk.java.net/browse/JDK-8199852) | **11** | **11** |
-| [8201593: Print array length in ArrayIndexOutOfBoundsException.](https://bugs.openjdk.java.net/browse/JDK-8201593) [8217628](https://bugs.openjdk.java.net/browse/JDK-8217628) | **11** | **11** |
+| [8201593: Print array length in ArrayIndexOutOfBoundsException.](https://bugs.openjdk.java.net/browse/JDK-8201593),  [8217628](https://bugs.openjdk.java.net/browse/JDK-8217628) | **11** | **11** |
 | [8203881: Print erroneous size in NegativeArraySizeException](https://bugs.openjdk.java.net/browse/JDK-8203881) | **11** | **11** |
 | [8199940: Print more information about class loaders in IllegalAccessErrors](https://bugs.openjdk.java.net/browse/JDK-8199940) | **11** | **11** |
 | [8204943: Improve message of ArrayStoreException.](https://bugs.openjdk.java.net/browse/JDK-8204943) | **11** | **11** |
