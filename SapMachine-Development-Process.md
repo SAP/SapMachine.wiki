@@ -80,7 +80,7 @@ Changes affecting the Java standard or breaking the jck test suite can not be do
 
 # Contributing - Step by Step
 
-* Clone the repository and checkout the branch to which you want to add your changes.
+* Clone the repository and checkout the branch to which you want to add your changes. Alternatively you can fork the SapMachine repository and work in your fork. This is required if you don't have the permission to work on the SapMachine repository (e.g. push new branches) or don't want to pollute the master repository with development branches.
 
 ```
     git clone http://github.com/SAP/SapMachine
