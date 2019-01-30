@@ -94,18 +94,18 @@ Changes affecting the Java standard or breaking the jck test suite can not be do
 ```
 * Make your changes - In case you have a patch file you can apply it:
 ```
-     git apply --verbose --whitespace=fix --reject my-changes.changeset
+    git apply --verbose --whitespace=fix --reject my-changes.changeset
 ```
 * Check your changed files using `git status`. 
   You might need to stage untracked files using `git add`. 
 
 * Commit your changes:
 ``` 
-     git commit -a
+    git commit -a
 ```
 * Alternative: instead of patching or editing and then commiting a change, you can cherry-pick it if it is already somewhere in our git repository:
 ```
-git cherry-pick -x 82a4d39b0e6e21061bfd30b34eeea7805f5a9056
+    git cherry-pick -x 82a4d39b0e6e21061bfd30b34eeea7805f5a9056
 ```
 * Push your branch to github.
 ```
