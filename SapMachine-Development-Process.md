@@ -85,7 +85,7 @@ Changes affecting the Java standard or breaking the jck test suite can not be do
 ```
     git clone http://github.com/SAP/SapMachine
     cd SapMachine
-    git checkout sapmachine10
+    git checkout sapmachine
 ```
 
 * Create a new branch for your development.
@@ -103,7 +103,7 @@ Changes affecting the Java standard or breaking the jck test suite can not be do
 ``` 
      git commit -a
 ```
-* Alternative: instead of patching or editing and then comiting a change, you can cherry-pick it if it is already somewhere in out git:
+* Alternative: instead of patching or editing and then commiting a change, you can cherry-pick it if it is already somewhere in our git repository:
 ```
 git cherry-pick -x 82a4d39b0e6e21061bfd30b34eeea7805f5a9056
 ```
