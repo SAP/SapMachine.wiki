@@ -111,7 +111,7 @@ We will improve Java Flight Recorder and Mission Control as a replacement of SAP
 
 |    | OpenJDK | SapMachine |
 | --- | --- | --- |
-| [8207392: [PPC64] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8207293) | **11** | **11** |
+| [8207392: [PPC64] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8207392) | **11** | **11** |
 | [8211768: [s390] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8211768) | **11.0.2** | **11.0.2** |
 
 
