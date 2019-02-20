@@ -38,8 +38,8 @@ The following listing shows the differences in the Java system properties betwee
 
 [source,diff]
 ----
--    java.runtime.version = 11+28
-+    java.runtime.version = 11+28-LTS-sapmachine
+-    java.runtime.version = 11.0.2+9
++    java.runtime.version = 11.0.2+0-LTS-sapmachine
 -    java.vendor = Oracle Corporation
 -    java.vendor.url = http://java.oracle.com/
 -    java.vendor.url.bug = http://bugreport.java.com/bugreport/
@@ -47,10 +47,12 @@ The following listing shows the differences in the Java system properties betwee
 +    java.vendor = SAP SE
 +    java.vendor.url = https://sapmachine.io
 +    java.vendor.url.bug = https://github.com/SAP/SapMachine/issues/new
+-    java.version.date = 2019-01-15
++    java.version.date = 2019-01-16
 -    java.vm.vendor = Oracle Corporation
 -    java.vm.version = 11+28
 +    java.vm.vendor = SAP SE
-+    java.vm.version = 11+28-LTS-sapmachine-1
++    java.vm.version = 11.0.2+0-LTS-sapmachine
 ----
 
 
