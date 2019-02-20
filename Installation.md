@@ -11,6 +11,14 @@ apt-get update
 apt-get install sapmachine-11-jre
 ```
 
+#### Installation with SDKMAN!
+
+[SDKMAN!](https://sdkman.io/) now supports SapMachine. Because of the current length limit in the SDKMAN! version string, SapMachine has to be abbreviated as `sapmchn`. Installing with SDKMAN! is as simple as:
+
+```
+sdk install java 11.02.sapmchn
+```
+
 ### [](#macOS) macOS
 Unpack the archive (double click in finder) to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMashine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
 
