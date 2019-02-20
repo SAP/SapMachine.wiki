@@ -12,20 +12,25 @@ You can easily identify SapMachine from the output of the `java -version` comman
 [source,shell]
 ----
 $ ./sapmachine-11/bin/java -version
-openjdk version "11" 2018-09-25 LTS
-OpenJDK Runtime Environment (build 11+28-LTS-sapmachine-1)
-OpenJDK 64-Bit Server VM (build 11+28-LTS-sapmachine-1, mixed mode)
+openjdk version "11.0.2" 2019-01-16 LTS
+OpenJDK Runtime Environment (build 11.0.2+0-LTS-sapmachine)
+OpenJDK 64-Bit Server VM (build 11.0.2+0-LTS-sapmachine, mixed mode)
 ----
 
-In addition to the original OpenJDK version output (see below), SapMachine adds an optional part (i.e. `LTS-sapmachine-1`) to the version number. This optional part (defined as http://openjdk.java.net/jeps/322#Version-strings[optional build information] in JEP 322) start with `LTS` for long term support releases followed by the name `sapmachine` and ends with a SapMachine specific build number. So `11+28-LTS-sapmachine-1` actually means that the corresponding version is derived from the upstream OpenJDK version 11+28 plus some additional SapMachine specific changes (i.e. SapMachine build `1` based on OpenJDK build `11+28`). In the case we're doing a SapMachine specific fix to this version, the SapMachine specific build number will be increased and look as follows `11+28-LTS-sapmachine-2`. Once we pull and merge with upstream, the SapMachine specific build number will be reset to zero (e.g. `11+29-LTS-sapmachine-0`).
+In addition to the original OpenJDK version output (see below), SapMachine adds an optional part (i.e. `LTS-sapmachine`) to the version number. This optional part (defined as http://openjdk.java.net/jeps/322#Version-strings[optional build information] in JEP 322) start with `LTS` for long term support releases followed by the name `sapmachine`. In the case we're doing a SapMachine specific fix to this version, the fifth element of the 
+version number will be increased and look as follows `11.0.2.0.1-LTS-sapmachine`. As defined in JEP 322, "a version number never has trailing zero elements", the fifth element of the version number will be omitted.
+Once we pull and merge with upstream, this number will be reset to zero (e.g. `11.0.3-LTS-sapmachine`).
+
+The version date, as defined in JEP 322, will be set to the date, the SapMachine is generally available (GA).
+This date is never before the OpenJDK GA but may be set to a date after the OpenJDK GA.
 
 .OpenJDK version information
 [source,shell]
 ----
 $ ./jdk-11-openjdk/bin/java -version
-openjdk version "11" 2018-09-25
-OpenJDK Runtime Environment 18.9 (build 11+28)
-OpenJDK 64-Bit Server VM 18.9 (build 11+28, mixed mode)
+openjdk version "11.0.2" 2019-01-15
+OpenJDK Runtime Environment 18.9 (build 11.0.2+9)
+OpenJDK 64-Bit Server VM 18.9 (build 11.0.2+9, mixed mode)
 ----
 
 ## System properties
