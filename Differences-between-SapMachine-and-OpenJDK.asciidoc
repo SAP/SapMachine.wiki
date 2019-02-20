@@ -17,9 +17,8 @@ OpenJDK Runtime Environment (build 11.0.2+0-LTS-sapmachine)
 OpenJDK 64-Bit Server VM (build 11.0.2+0-LTS-sapmachine, mixed mode)
 ----
 
-In addition to the original OpenJDK version output (see below), SapMachine adds an optional part (i.e. `LTS-sapmachine`) to the version number. This optional part (defined as http://openjdk.java.net/jeps/322#Version-strings[optional build information] in JEP 322) start with `LTS` for long term support releases followed by the name `sapmachine`. In the case we're doing a SapMachine specific fix to this version, the fifth element of the 
-version number will be increased and look as follows `11.0.2.0.1-LTS-sapmachine`. As defined in JEP 322, "a version number never has trailing zero elements", the fifth element of the version number will be omitted.
-Once we pull and merge with upstream, this number will be reset to zero (e.g. `11.0.3-LTS-sapmachine`).
+In addition to the original OpenJDK version output (see below), SapMachine adds an optional part (i.e. `LTS-sapmachine`) to the version number. This optional part (defined as http://openjdk.java.net/jeps/322#Version-strings[optional build information] in JEP 322) starts with `LTS` for long term support releases followed by the name `sapmachine`. If we will do an additional SapMachine specific release for this version, the fifth element of the 
+version number will be increased and looks as follows `11.0.2.0.1+0-LTS-sapmachine`. Once we pull and merge the next upstream release, this number will be reset to zero (e.g. `11.0.3+0-LTS-sapmachine`). We are currently not using the build number part of the version string and always set it to `0`.
 
 The version date, as defined in JEP 322, will be set to the date, the SapMachine is generally available (GA).
 This date is never before the OpenJDK GA but may be set to a date after the OpenJDK GA.
@@ -40,7 +39,7 @@ The following listing shows the differences in the Java system properties betwee
 [source,diff]
 ----
 -    java.runtime.version = 11+28
-+    java.runtime.version = 11+28-LTS-sapmachine-1
++    java.runtime.version = 11+28-LTS-sapmachine
 -    java.vendor = Oracle Corporation
 -    java.vendor.url = http://java.oracle.com/
 -    java.vendor.url.bug = http://bugreport.java.com/bugreport/
