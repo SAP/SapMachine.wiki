@@ -50,7 +50,7 @@ The following listing shows the differences in the Java system properties betwee
 -    java.version.date = 2019-01-15
 +    java.version.date = 2019-01-16
 -    java.vm.vendor = Oracle Corporation
--    java.vm.version = 11+28
+-    java.vm.version = 11.0.2+9
 +    java.vm.vendor = SAP SE
 +    java.vm.version = 11.0.2+0-LTS-sapmachine
 ----
