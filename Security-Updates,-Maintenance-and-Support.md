@@ -15,5 +15,3 @@ Based upon this roadmap, and starting with Java 10:
 | SapMachine 12 | 03/2019 | 09/2019 |
 | SapMachine 13 | 09/2019 | 03/2020 |
 | ...           | ...     | ...     |
-| SapMachine 17 (LTS) | 09/2021 | 09/2025 |
-| SapMachine 18 | 03/2022 | 09/2022 |
