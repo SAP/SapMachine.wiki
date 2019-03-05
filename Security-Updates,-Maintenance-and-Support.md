@@ -1,6 +1,6 @@
 Maintenance describes the planned and scheduled work which is necessary to keep a product running and secure. Support, on the other hand, is an ad-hoc, on-request effort to fix a specific problem in a product. 
 
-SapMachine updates will be available at no costs for the full maintenance period. SAP also [offers professional support](https://support.sap.com/en/offerings-programs.html#section_792055716) to all SAP customers who use SapMachine in the context of SAP supported products.
+SapMachine updates will be available at no-costs for the full maintenance period. SAP also [offers professional support](https://support.sap.com/en/offerings-programs.html#section_792055716) to all SAP customers who use SapMachine in the context of SAP supported products.
 
 OpenJDK provides a new feature release every six months, and a maintenance/security update based upon each active release every three months. We will follow this schedule for publishing binary releases from SapMachine to ensure you get the latest, most secure builds. 
 
