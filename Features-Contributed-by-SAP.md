@@ -78,6 +78,7 @@ SAP JVM was known for its debugging on demand. This means you could attach at an
 | [8214892: Delayed starting of debugging via jcmd](https://bugs.openjdk.java.net/browse/JDK-8214892) | **11.0.3** | **11.0.2** |
 | These changes improve the VM performance if debugging is enabled: | |
 | [8214352: C1: Unnecessary "compilation bailout: block join failed" with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8214352) | **11.0.3**, **13** | **11.0.2** |
+| [8216556: Unnecessary liveness computation with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8216556) | **13** | **13** |
 
 
 ## Jcmd improvements
@@ -130,6 +131,10 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8204598: Add more thread-related system settings info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8204598) | **11** | **11** |
 | [8210964: Add more ld preloading info to hs_error file on Linux](https://bugs.openjdk.java.net/browse/JDK-8210964) | **11.0.2** | **11.0.2** |
 | [8211852: Inspect stack during error reporting](https://bugs.openjdk.java.net/browse/JDK-8211852) Besides this functional improvement, we contributed [8210754](https://bugs.openjdk.java.net/browse/JDK-8210754) to make printing register content more reliable.  | **11.0.2** | **11.0.2** |
+| [8219241: Provide basic virtualization related info in the hs_error file on linux/windows x86_64](https://bugs.openjdk.java.net/browse/JDK-821241) | **13** | **13** |
+| [8219746: Provide virtualization related info in the hs_error file on linux ppc64 / ppc64le](https://bugs.openjdk.java.net/browse/JDK-8219746) | **13** | **13** |
+| [8217786: Provide virtualization related info in the hs_error file on linux s390x](https://bugs.openjdk.java.net/browse/JDK-8217786) | **13** | **13** |
+
 
 
 ## Other
