@@ -64,7 +64,7 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 | [8199940: Print more information about class loaders in IllegalAccessErrors](https://bugs.openjdk.java.net/browse/JDK-8199940) | **11** | **11** |
 | [8204943: Improve message of ArrayStoreException.](https://bugs.openjdk.java.net/browse/JDK-8204943) | **11** | **11** |
 | [8205525: Improve exception messages during manifest parsing of jar archives.](https://bugs.openjdk.java.net/browse/JDK-8205525) | **12** | **12** |
-| [](https://bugs.openjdk.java.net/browse/JDK-8) | **12** | **12** |
+| [](https://bugs.openjdk.java.net/browse/JDK-8) | **13** | **13** |
 
 
 # Servicability Extensions
@@ -99,13 +99,6 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 | [8203343: VM.{metaspace\|classloaders\|classhierarchy...} jcmd should show invocation targets for Generated{Method\|Constructor}AccessorImpl classes](https://bugs.openjdk.java.net/browse/JDK-8203343) | **11** | **11** |
 
 
-
-
-
-
-
-
-
 ## Java Flight Recorder (JFR)
 
 We will improve Java Flight Recorder and Mission Control as a replacement of SAP JVM Profiler.
@@ -134,6 +127,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8219241: Provide basic virtualization related info in the hs_error file on linux/windows x86_64](https://bugs.openjdk.java.net/browse/JDK-821241) | **13** | **13** |
 | [8219746: Provide virtualization related info in the hs_error file on linux ppc64 / ppc64le](https://bugs.openjdk.java.net/browse/JDK-8219746) | **13** | **13** |
 | [8217786: Provide virtualization related info in the hs_error file on linux s390x](https://bugs.openjdk.java.net/browse/JDK-8217786) | **13** | **13** |
+| [8219584: Try to dump error file by thread which causes safepoint timeout](https://bugs.openjdk.java.net/browse/JDK-8219584) (Off by default) | **13** | **13** |
 
 
 
