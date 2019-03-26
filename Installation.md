@@ -19,10 +19,13 @@ apt-get install sapmachine-11-jre
 sdk install java 11.02.sapmchn
 ```
 
-### [](#macOS) macOS
-Unpack the archive (double click in finder) to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMashine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
+### [](#Brew) MacOS Brew
+For MacOS the most convenient way to install SapMachine is brew (https://brew.sh/). You can run `brew cask install sapmachine-jdk` which will install the latest released SapMachine into `/Library/Java/JavaVirtualMachines`. We are currently working on creating a custom tap to facilitate the installation of other SapMachine versions.
 
-If you prefer not to have SapMachine integrated in macOS' Java Framework, you can set `JAVA_HOME` / `PATH` environment variables accordingly and run it from an arbitrary location in the file system.
+### [](#MacOS) MacOS Custom
+Download and unpack the SapMachine archive (double click in finder) to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
+
+If you prefer not to have SapMachine integrated in MacOS' Java Framework, you can set `JAVA_HOME` / `PATH` environment variables accordingly and run it from an arbitrary location in the file system.
 
 ### [](#Windows) Windows
 SapMachine currently doesn't provide an installer for Windows. Thus, simply unpack the archive and set `JAVA_HOME` / `PATH` environment variables accordingly.
