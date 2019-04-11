@@ -28,4 +28,4 @@ Download and unpack the SapMachine archive (double click in finder) to an arbitr
 If you prefer not to have SapMachine integrated in MacOS' Java Framework, you can set `JAVA_HOME` / `PATH` environment variables accordingly and run it from an arbitrary location in the file system.
 
 ### [](#Windows) Windows
-SapMachine currently doesn't provide an installer for Windows. Thus, simply unpack the archive and set `JAVA_HOME` / `PATH` environment variables accordingly.
+You can either download the Windows Installer (MSI) or the zip archive. If you go for the zip archive, simply unpack and set `JAVA_HOME` / `PATH` environment variables accordingly.
