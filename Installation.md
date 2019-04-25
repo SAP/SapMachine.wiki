@@ -1,8 +1,8 @@
 ### [](#Linux) Linux
 
-* Download the archive and unpack it to an arbitrary location in the file system. 
+* Download the archive and unpack it to an arbitrary location in the file system 
 * Set environment variable `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`)
-* Set environment variable `PATH` (`$JAVA_HOME/bin`) 
+* Add `$JAVA_HOME/bin` to the environment variable `PATH` 
 
 You might want to use our `.deb` packages if you're on Debian or Ubuntu:
 ```
@@ -36,7 +36,7 @@ Alternatively, you can:
 
 * Download the zip archive and unpack it to an arbitrary location in the file system 
 * Add the System variable `JAVA_HOME` and set it to the root directory of the extracted archive (e.g. `C:\<...>\sapmachine-jdk-11.0.3`) 
-* Select the System variable PATH and add `%JAVA_HOME%\bin` to the PATH variable separated from the previous path by a semicolon.
+* Edit the System variable `PATH` and add `%JAVA_HOME%\bin` to the `PATH`variable separated from the previous path by a semicolon.
 
 ***
 
