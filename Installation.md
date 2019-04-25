@@ -25,7 +25,7 @@ This will install the latest release of SapMachine into `/Library/Java/JavaVirtu
 
 Alternatively, you can download and unpack (double-click in finder) the SapMachine archive for MacOS to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
 
-If you prefer not to have SapMachine integrated in MacOS' Java Framework, make sure to set `JAVA_HOME` to the root directory of the extracted archive (e.g. /<...>/sapmachine-jdk-11.0.3`) and `PATH` (i.e. `$JAVA_HOME/bin`) environment variables.
+If you prefer not to have SapMachine integrated in MacOS' Java Framework, make sure to set `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`) and `PATH` (i.e. `$JAVA_HOME/bin`) environment variables.
 
 ***
 
@@ -35,8 +35,8 @@ Using the Windows Installer (download the MSI package) is the simplest way to in
 Alternatively, you can:
 
 * Download the zip archive and unpack it to an arbitrary location in the file system 
-* Set environment variable `JAVA_HOME` to the root directory of the extracted archive (e.g. `C:\<...>\sapmachine-jdk-11.0.3`) 
-* Set environment variable `PATH` (i.e. `%JAVA_HOME%\bin`) environment variables
+* Add the System variable `JAVA_HOME` and set it to the root directory of the extracted archive (e.g. `C:\<...>\sapmachine-jdk-11.0.3`) 
+* Select the System variable PATH and add `%JAVA_HOME%\bin` to the PATH variable separated from the previous path by a semicolon.
 
 ***
 
