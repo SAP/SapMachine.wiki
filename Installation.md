@@ -14,16 +14,19 @@ apt-get install sapmachine-11-jre
 #### Installation with SDKMAN!
 
 [SDKMAN!](https://sdkman.io/) now supports SapMachine. Because of the current length limit in the SDKMAN! version string, SapMachine has to be abbreviated as `sapmchn`. Installing with SDKMAN! is as simple as:
-
 ```
 sdk install java 11.03.sapmchn
 ```
 
-### [](#Brew) MacOS Homebrew
-For MacOS the most convenient way to install SapMachine is [Homebrew] (https://brew.sh/). You can run `brew cask install sapmachine-jdk` which will install the latest released SapMachine into `/Library/Java/JavaVirtualMachines`. We are currently working on creating a custom tap to facilitate the installation of other SapMachine versions.
+### [](#MacOS) MacOS
+The most convenient way to install SapMachine is [Homebrew] (https://brew.sh/):
+```
+brew cask install sapmachine-jdk
+```
+which will install the latest released SapMachine into `/Library/Java/JavaVirtualMachines`. We are currently working on creating a custom tap to facilitate the installation of other SapMachine versions.
 
-### [](#MacOS) MacOS Custom
-Download and unpack the SapMachine archive (double click in finder) to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
+
+Alternatively, you can download and unpack the SapMachine archive (double-click in finder) to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
 
 If you prefer not to have SapMachine integrated in MacOS' Java Framework, you can set `JAVA_HOME` / `PATH` environment variables accordingly and run it from an arbitrary location in the file system.
 
