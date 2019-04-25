@@ -2,7 +2,7 @@
 
 * Download the archive and unpack it to an arbitrary location in the file system. 
 * Set environment variable `JAVA_HOME` (i.e. root directory of the extracted archive) 
-* Set environment variable `PATH` (i.e. `<sapmachine-root-directory>/bin`) 
+* Set environment variable `PATH` (i.e. `<path-to-sapmachine-root-directory>/bin`) 
 
 You might want to use our `.deb` packages if you're on Debian or Ubuntu:
 ```
@@ -25,14 +25,14 @@ This will install the latest release of SapMachine into `/Library/Java/JavaVirtu
 
 Alternatively, you can download and unpack (double-click in finder) the SapMachine archive for MacOS to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
 
-If you prefer not to have SapMachine integrated in MacOS' Java Framework, you can set `JAVA_HOME` / `PATH` environment variables accordingly and run it from an arbitrary location in the file system.
+If you prefer not to have SapMachine integrated in MacOS' Java Framework, make sure to set `JAVA_HOME` (i.e. root directory of the extracted archive) and `PATH` (i.e. `<path-to-sapmachine-root-directory>/bin`) environment variables.
 
 ***
 
 ### [](#Windows) Windows
 Using the Windows Installer (download the MSI package) is the simplest way to install SapMachine on Windows.
 
-Alternatively, you can download the zip archive and unpack it to an arbitrary location in the file system. Set `JAVA_HOME` (i.e. root directory of the extracted archive) and `PATH` (i.e. `<sapmachine-root-directory>\bin`) environment variables
+Alternatively, you can download the zip archive and unpack it to an arbitrary location in the file system. Set `JAVA_HOME` (i.e. root directory of the extracted archive) and `PATH` (i.e. `<path-to-sapmachine-root-directory>\bin`) environment variables
 
 ***
 
