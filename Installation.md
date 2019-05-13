@@ -43,7 +43,7 @@ Then you can install SAPMachines, picking `<version>` from the list below:
 
 | Version | JDK | JRE |
 |--|--|--|
-| SapMachine <MAJOR> Early Access | `sapmachine<MAJOR>-ea-jdk` | `sapmachine<MAJOR}-ea-jre` |
+| SapMachine <MAJOR> Early Access | `sapmachine<MAJOR>-ea-jdk` | `sapmachine<MAJOR>-ea-jre` |
 | SapMachine <MAJOR>  Released | `sapmachine<MAJOR>-jdk` | `sapmachine<MAJOR>-jre` |
 
 
