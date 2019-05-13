@@ -16,12 +16,38 @@ apt-get install sapmachine-11-jre
 ***
 
 ### [](#MacOS) MacOS
-Using [Homebrew](https://brew.sh/) is the simplest way to install SapMachine:
-```
-brew cask install sapmachine-jdk
-```
 
-This will install the latest release of SapMachine into `/Library/Java/JavaVirtualMachines`. We are currently working on creating a custom tap to facilitate the installation of other SapMachine versions.
+#### Homebrew
+
+Using [Homebrew](https://brew.sh/) is the simplest way to install SapMachine.
+HomeBrew is a package manager for Mac. You can use it to manage your SapMachine installations.
+
+At first, if you have not already done it, install homebrew:  
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+In case you did not just install it, you should update its contents:  
+`brew update`
+
+HomeBrew supports the installation of the latest released SapMachine by default:  
+`brew cask install sapmachine-jdk`
+
+However, you might want to install other versions, such as early access builds of releases/updates currently in development or older versions of a certain Java release, e.g. SapMachine 11 LTS. For this you can use this tap.
+
+Tap it via:  
+`brew tap sap/sapmachine`
+
+Then you can install SAPMachines, picking `<version>` from the list below:  
+`brew cask install <version>`
+
+##### Available versions
+
+| Version | JDK | JRE |
+|--|--|--|
+| SapMachine ${MAJOR} Early Access | `sapmachine${MAJOR}-ea-jdk` | `sapmachine${MAJOR}-ea-jre` |
+| SapMachine ${MAJOR}  Released | `sapmachine${MAJOR}-jdk` | `sapmachine${MAJOR}-jre` |
+
+
+#### Direct download
 
 Alternatively, you can download and unpack (double-click in finder) the SapMachine archive for MacOS to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
 
