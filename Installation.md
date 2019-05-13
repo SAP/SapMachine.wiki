@@ -47,6 +47,13 @@ Then you can install SAPMachines, picking `<version>` from the list below:
 | SapMachine <MAJOR>  Released | `sapmachine<MAJOR>-jdk` | `sapmachine<MAJOR>-jre` |
 
 
+Example:
+
+```
+brew cask install sapmachine11-jdk
+brew cask install sapmachine13-ea-jdk
+```
+
 #### Direct download
 
 Alternatively, you can download and unpack (double-click in finder) the SapMachine archive for MacOS to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
