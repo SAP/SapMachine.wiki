@@ -37,7 +37,7 @@ Tap it via:
 `brew tap sap/sapmachine`
 
 Then you can install SapMachines, picking `<MAJOR>` from the list below:  
-`brew cask install <version>`
+`brew cask install <CASK>`
 
 ##### Available versions
 
