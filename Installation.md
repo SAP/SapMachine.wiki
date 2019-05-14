@@ -36,10 +36,10 @@ However, you might want to install other versions, such as early access builds o
 Tap it via:  
 `brew tap sap/sapmachine`
 
-Then you can install SapMachines, picking `<MAJOR>` from the list below:  
-`brew cask install <CASK>`
+Then you can install SapMachines, picking a cask from the list below:  
+`brew cask install <cask>`
 
-##### Available versions
+##### Available casks
 
 | Version | JDK | JRE |
 |--|--|--|
