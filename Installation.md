@@ -77,5 +77,5 @@ Alternatively, you can:
 
 [SDKMAN!](https://sdkman.io/) now supports SapMachine. Because of the current length limit in the SDKMAN! version string, SapMachine has to be abbreviated as `sapmchn`. Installing with SDKMAN! is as simple as:
 ```
-sdk install java 11.03.sapmchn
+sdk install java 11.03-sapmchn
 ```
