@@ -11,7 +11,7 @@ Alternatively, you can declare the environment variable in the application's man
       JBP_CONFIG_COMPONENTS: '{jres: ["JavaBuildpack::Jre::SapMachineJRE"]}'
 ```
 
-or adding a specific version:
+or even specifying a particular version, in this case SapMachine 12:
 ```
   env:
       JBP_CONFIG_COMPONENTS: '{jres: ["JavaBuildpack::Jre::SapMachineJRE"]}'
