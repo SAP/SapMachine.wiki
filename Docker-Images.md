@@ -1,12 +1,4 @@
-[Docker images](https://hub.docker.com/r/sapmachine) are available for LTS and stable releases of SapMachine.
+We are happy that SapMachine is an [official docker image](https://docs.docker.com/docker-hub/official_images/). Check out the [documentation](https://hub.docker.com/_/sapmachine) for further information about supported tags and usage.
 
-### [](#Debian) Debian/ Ubuntu
-```
-docker pull sapmachine/lts:latest
-docker run -it sapmachine/lts:latest java -version
-```
 
-```
-docker pull sapmachine/stable:latest
-docker run -it sapmachine/stable:latest java -version
-```
+
