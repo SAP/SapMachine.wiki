@@ -66,4 +66,4 @@ The following listing shows the differences in the Java system properties betwee
 
 * Added root certificate "SAP Global Root CA" used by the SAP Global PKI infrastructure (http://www.pki.co.sap.com/)
 
-* SapMachine has Vitals: [8212618: A low-cost, always on statistical value history](https://bugs.openjdk.java.net/browse/JDK-8212618). Since 11.0.3 / 12.
+* SapMachine has Vitals: https://bugs.openjdk.java.net/browse/JDK-8212618[8212618: A low-cost, always on statistical value history]. Since 11.0.3 / 12.
