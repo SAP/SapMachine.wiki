@@ -112,8 +112,14 @@ We will improve Java Flight Recorder and Mission Control as a replacement of SAP
 | [8223438: add VirtualizationInformation JFR event](https://bugs.openjdk.java.net/browse/JDK-8223438) | **13** | **13** |
 | [8224230: [PPC64, s390] Support AsyncGetCallTrace](https://bugs.openjdk.java.net/browse/JDK-822) needed for external profiling tools as [async](https://github.com/jvm-profiling-tools/async-profiler). | **13** | **13** |
 
+## A History of vitals as memory and heap usage
 
-## Add more intformation to Event Log. 
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8212618: A low-cost, always on statistical value history](https://bugs.openjdk.java.net/browse/JDK-8212618) | not accepted | *11.0.4* |
+
+
+## Add more information to Event Log. 
 
 The OpenJDK JVM has internal event logs. Events happening in the VM that might be relevant for 
 error analysis are written to these logs that store the #n last entries. The event logs 
