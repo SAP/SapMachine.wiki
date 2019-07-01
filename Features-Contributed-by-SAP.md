@@ -116,7 +116,7 @@ We will improve Java Flight Recorder and Mission Control as a replacement of SAP
 
 |    | OpenJDK | SapMachine |
 | --- | --- | --- |
-| [8212618: A low-cost, always on statistical value history](https://bugs.openjdk.java.net/browse/JDK-8212618) | not accepted | **11.0.3, 12** |
+| [8212618: A low-cost, always on statistical value history](https://bugs.openjdk.java.net/browse/JDK-8212618) The information is viewable with jcmd and printed to the hs_err file. | not accepted | **11.0.3, 12** |
 
 
 ## Add more information to Event Log. 
