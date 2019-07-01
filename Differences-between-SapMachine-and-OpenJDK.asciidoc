@@ -62,8 +62,8 @@ The following listing shows the differences in the Java system properties betwee
 
 * SapMachine enables output of additional information in exception messages by setting jdk.includeInExceptions in the http://hg.openjdk.java.net/jdk/jdk/file/1ddf9a99e4ad/src/java.base/share/conf/security/java.security[java security configuration file]. SapMachine 11 sets this property to https://github.com/SAP/SapMachine/blob/sapmachine11/src/java.base/share/conf/security/java.security['hostinfo'], SapMachine 12 and later set https://github.com/SAP/SapMachine/blob/sapmachine/src/java.base/share/conf/security/java.security['hostinfo,jar']. See also https://bugs.openjdk.java.net/browse/JDK-8204622[8204622] and https://bugs.openjdk.java.net/browse/JDK-8207768[8207768].
 
-* SapMachine enables https://bugs.openjdk.java.net/browse/JDK-8211846[ExtensiveErrorReports]. So far this only affects SapMachine 12 and later.
+* SapMachine enables https://bugs.openjdk.java.net/browse/JDK-8211846[-XX:+ExtensiveErrorReports]. Since 11.0.3 / 12.
 
 * Added root certificate "SAP Global Root CA" used by the SAP Global PKI infrastructure (http://www.pki.co.sap.com/)
 
-* SapMachine has Vitals: [8212618: A low-cost, always on statistical value history](https://bugs.openjdk.java.net/browse/JDK-8212618)
+* SapMachine has Vitals: [8212618: A low-cost, always on statistical value history](https://bugs.openjdk.java.net/browse/JDK-8212618). Since 11.0.3 / 12.
