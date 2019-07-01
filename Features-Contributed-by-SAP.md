@@ -154,6 +154,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8219584: Try to dump error file by thread which causes safepoint timeout](https://bugs.openjdk.java.net/browse/JDK-8219584) (Off by default) | **11.0.4, 13** | **11.0.4, 13** |
 | [8221535: Add steal tick related information to hs_error file [linux]](https://bugs.openjdk.java.net/browse/JDK-8221535) | **11.0.4, 13** | **11.0.4, 13** |
 | [8223574: add more thread-related system settings info to hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-8223574) | **11.0.5, 13** | **11.0.5, 13** |
+| [8221325: Add information about swap space to print_memory_info() on MacOS](https://bugs.openjdk.java.net/browse/JDK-8221325) | **11.0.5, 13** | **11.0.5, 13** |
 
 
 
@@ -165,7 +166,6 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | --- | --- | --- |
 | [8204539: improve error messages in matchJavaTZ [windows]](https://bugs.openjdk.java.net/browse/JDK-8204539) | **11** | **11** |
 | [8220570: Additonal trace when native thread creation fails](https://bugs.openjdk.java.net/browse/JDK-8220570) | **11.0.5, 13** | **11.0.5, 13** |
-| [8221325: Add information about swap space to print_memory_info() on MacOS](https://bugs.openjdk.java.net/browse/JDK-8221325) | **11.0.5, 13** | **11.0.5, 13** |
 | [822](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
 
 
