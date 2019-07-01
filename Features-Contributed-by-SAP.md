@@ -127,7 +127,17 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8219241: Provide basic virtualization related info in the hs_error file on linux/windows x86_64](https://bugs.openjdk.java.net/browse/JDK-821241) | **13** | **13** |
 | [8219746: Provide virtualization related info in the hs_error file on linux ppc64 / ppc64le](https://bugs.openjdk.java.net/browse/JDK-8219746) | **13** | **13** |
 | [8217786: Provide virtualization related info in the hs_error file on linux s390x](https://bugs.openjdk.java.net/browse/JDK-8217786) | **13** | **13** |
+| [8219242: Provide basic virtualization related info in the hs_error file on linux/windows x86_64](https://bugs.openjdk.java.net/browse/JDK-8219242) | **11.0.5, 13** | **11.0.5, 13** |
+| [8222720: Provide extended VMWare/vSphere virtualization related info in the hs_error file on linux/windows x86_64: ](https://bugs.openjdk.java.net/browse/JDK-8222720) | **11.0.5, 13** | **11.0.5, 13** |
+| [8222280: Provide virtualization related info in the hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-822280) | **11.0.5, 13** | **11.0.5, 13** |
+| [822: ](https://bugs.openjdk.java.net/browse/JDK-822) | **13** | **13** |
 | [8219584: Try to dump error file by thread which causes safepoint timeout](https://bugs.openjdk.java.net/browse/JDK-8219584) (Off by default) | **13** | **13** |
+| [8221535: Add steal tick related information to hs_error file [linux]](https://bugs.openjdk.java.net/browse/JDK-8221535) | **11.0.4, 13** | **11.0.4, 13** |
+| [8223574: add more thread-related system settings info to hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-8223574) | **11.0.5, 13** | **11.0.5, 13** |
+| [822: ](https://bugs.openjdk.java.net/browse/JDK-822) | **13** | **13** |
+| [822: ](https://bugs.openjdk.java.net/browse/JDK-822) | **13** | **13** |
+
+
 
 
 
