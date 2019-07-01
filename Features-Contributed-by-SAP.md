@@ -25,6 +25,7 @@ Applications run in Containers or the Cloud need to be optimized for small footp
 | [ 8213086: Compiler thread creation should be bounded by available space in memory and Code Cache](https://bugs.openjdk.java.net/browse/JDK-8213086)  <br/> We saw the VM starting too many compiler threads.| **11.0.3** | **11.0.2** |
 | [8196062: Enable docker container related tests for linux ppc64le](https://bugs.openjdk.java.net/browse/JDK-8196062) <br/> This also needed some functional improvements. | **11** | **11** |
 | [8197412: Enable docker container related tests for linux s390x](https://bugs.openjdk.java.net/browse/JDK-8197412) | **11** | **11** |
+| [8220786: Create new switch to redirect error reporting output to stdout or stderr(https://bugs.openjdk.java.net/browse/JDK-8220786) | **13** | **13** |
 
 
 ### Files and Network
@@ -34,7 +35,7 @@ Applications run in Containers or the Cloud need to be optimized for small footp
 |    | OpenJDK | SapMachine |
 | --- | --- | --- |
 | [8170868: DefaultProxySelector should use system defaults on Windows, MacOS and Gnome](https://bugs.openjdk.java.net/browse/JDK-8170868) | **9** | **9** |
-| [8213082: (zipfs) Add support for POSIX file permissions](https://bugs.openjdk.java.net/browse/JDK-8213082) | **13??** | **11.0.2** |
+| [8213082: (zipfs) Add support for POSIX file permissions](https://bugs.openjdk.java.net/browse/JDK-8213082) | **14??** | **11.0.2** |
 
 
 ### Threads and Stack sizes
@@ -97,6 +98,7 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 | [8200720: Print additional information in thread dump (times, allocated bytes etc.)](https://bugs.openjdk.java.net/browse/JDK-8200720) | **11** | **11** |
 | [8203682: Add jcmd "VM.classloaders" command to print out class loader hierarchy, details](https://bugs.openjdk.java.net/browse/JDK-8203682) | **11** | **11** |
 | [8203343: VM.{metaspace\|classloaders\|classhierarchy...} jcmd should show invocation targets for Generated{Method\|Constructor}AccessorImpl classes](https://bugs.openjdk.java.net/browse/JDK-8203343) | **11** | **11** |
+| [8224601: Provide VM.events command](https://bugs.openjdk.java.net/browse/JDK-8224601) to view the Events Log.| **14** | **14** |
 
 
 ## Java Flight Recorder (JFR)
@@ -156,6 +158,9 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 |    | OpenJDK | SapMachine |
 | --- | --- | --- |
 | [8204539: improve error messages in matchJavaTZ [windows]](https://bugs.openjdk.java.net/browse/JDK-8204539) | **11** | **11** |
+| [8220570: Additonal trace when native thread creation fails](https://bugs.openjdk.java.net/browse/JDK-8220570) | **11.0.5, 13** | **11.0.5, 13** |
+| [8221325: Add information about swap space to print_memory_info() on MacOS](https://bugs.openjdk.java.net/browse/JDK-8221325) | **11.0.5, 13** | **11.0.5, 13** |
+| [822](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
 
 
 
