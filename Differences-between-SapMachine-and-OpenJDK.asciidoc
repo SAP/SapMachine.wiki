@@ -65,3 +65,5 @@ The following listing shows the differences in the Java system properties betwee
 * SapMachine enables https://bugs.openjdk.java.net/browse/JDK-8211846[ExtensiveErrorReports]. So far this only affects SapMachine 12 and later.
 
 * Added root certificate "SAP Global Root CA" used by the SAP Global PKI infrastructure (http://www.pki.co.sap.com/)
+
+* SapMachine has Vitals: [8212618: A low-cost, always on statistical value history](https://bugs.openjdk.java.net/browse/JDK-8212618)
