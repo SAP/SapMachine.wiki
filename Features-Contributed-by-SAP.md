@@ -107,6 +107,7 @@ We will improve Java Flight Recorder and Mission Control as a replacement of SAP
 | --- | --- | --- |
 | [8207392: [PPC64] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8207392) | **11** | **11** |
 | [8211768: [s390] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8211768) | **11.0.2** | **11.0.2** |
+| [8223438: add VirtualizationInformation JFR event](https://bugs.openjdk.java.net/browse/JDK-8223438) | **13** | **13** |
 
 
 ## Retaining information in case of a crash / hs_err file
@@ -129,12 +130,9 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8219746: Provide virtualization related info in the hs_error file on linux ppc64 / ppc64le](https://bugs.openjdk.java.net/browse/JDK-8219746) | **11.0.4, 13** | **11.0.4, 13** |
 | [8217786: Provide virtualization related info in the hs_error file on linux s390x](https://bugs.openjdk.java.net/browse/JDK-8217786) | **11.0.4, 13** | **11.0.4, 13** |
 | [8222280: Provide virtualization related info in the hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-822280) | **11.0.5, 13** | **11.0.5, 13** |
-| [822: ](https://bugs.openjdk.java.net/browse/JDK-822) | **13** | **13** |
 | [8219584: Try to dump error file by thread which causes safepoint timeout](https://bugs.openjdk.java.net/browse/JDK-8219584) (Off by default) | **13** | **13** |
 | [8221535: Add steal tick related information to hs_error file [linux]](https://bugs.openjdk.java.net/browse/JDK-8221535) | **11.0.4, 13** | **11.0.4, 13** |
 | [8223574: add more thread-related system settings info to hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-8223574) | **11.0.5, 13** | **11.0.5, 13** |
-| [822: ](https://bugs.openjdk.java.net/browse/JDK-822) | **13** | **13** |
-| [822: ](https://bugs.openjdk.java.net/browse/JDK-822) | **13** | **13** |
 
 
 
