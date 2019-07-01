@@ -108,6 +108,8 @@ We will improve Java Flight Recorder and Mission Control as a replacement of SAP
 | [8207392: [PPC64] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8207392) | **11** | **11** |
 | [8211768: [s390] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8211768) | **11.0.2** | **11.0.2** |
 | [8223438: add VirtualizationInformation JFR event](https://bugs.openjdk.java.net/browse/JDK-8223438) | **13** | **13** |
+| [8224230: [PPC64, s390] Support AsyncGetCallTrace](https://bugs.openjdk.java.net/browse/JDK-822) needed for external profiling tools as [async](https://github.com/jvm-profiling-tools/async-profiler). | **13** | **13** |
+
 
 ## Add more intformation to Event Log. 
 
