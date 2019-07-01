@@ -25,7 +25,7 @@ Applications run in Containers or the Cloud need to be optimized for small footp
 | [ 8213086: Compiler thread creation should be bounded by available space in memory and Code Cache](https://bugs.openjdk.java.net/browse/JDK-8213086)  <br/> We saw the VM starting too many compiler threads.| **11.0.3** | **11.0.2** |
 | [8196062: Enable docker container related tests for linux ppc64le](https://bugs.openjdk.java.net/browse/JDK-8196062) <br/> This also needed some functional improvements. | **11** | **11** |
 | [8197412: Enable docker container related tests for linux s390x](https://bugs.openjdk.java.net/browse/JDK-8197412) | **11** | **11** |
-| [8220787: Create new switch to redirect error reporting output to stdout or stderr(https://bugs.openjdk.java.net/browse/JDK-8220787) | **13** | **13** |
+| [8220787: Create new switch to redirect error reporting output to stdout or stderr](https://bugs.openjdk.java.net/browse/JDK-8220787) | **13** | **13** |
 
 
 ### Files and Network
@@ -145,7 +145,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8219746: Provide virtualization related info in the hs_error file on linux ppc64 / ppc64le](https://bugs.openjdk.java.net/browse/JDK-8219746) | **11.0.4, 13** | **11.0.4, 13** |
 | [8217786: Provide virtualization related info in the hs_error file on linux s390x](https://bugs.openjdk.java.net/browse/JDK-8217786) | **11.0.4, 13** | **11.0.4, 13** |
 | [8222280: Provide virtualization related info in the hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-822280) | **11.0.5, 13** | **11.0.5, 13** |
-| [8219584: Try to dump error file by thread which causes safepoint timeout](https://bugs.openjdk.java.net/browse/JDK-8219584) (Off by default) | **13** | **13** |
+| [8219584: Try to dump error file by thread which causes safepoint timeout](https://bugs.openjdk.java.net/browse/JDK-8219584) (Off by default) | **11.0.4, 13** | **11.0.4, 13** |
 | [8221535: Add steal tick related information to hs_error file [linux]](https://bugs.openjdk.java.net/browse/JDK-8221535) | **11.0.4, 13** | **11.0.4, 13** |
 | [8223574: add more thread-related system settings info to hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-8223574) | **11.0.5, 13** | **11.0.5, 13** |
 
