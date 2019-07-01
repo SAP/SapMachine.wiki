@@ -109,6 +109,17 @@ We will improve Java Flight Recorder and Mission Control as a replacement of SAP
 | [8211768: [s390] Implement JFR profiling.](https://bugs.openjdk.java.net/browse/JDK-8211768) | **11.0.2** | **11.0.2** |
 | [8223438: add VirtualizationInformation JFR event](https://bugs.openjdk.java.net/browse/JDK-8223438) | **13** | **13** |
 
+## Add more intformation to Event Log. 
+
+The OpenJDK JVM has internal event logs. Events happening in the VM that might be relevant for 
+error analysis are written to these logs that store the #n last entries. The event logs 
+can be viewed by jcmd and are printed to the hs_err file.
+
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [8224221: add memprotect calls to event log](https://bugs.openjdk.java.net/browse/JDK-8224221) | **13** | **13** |
+| [8224958: add os::dll_load calls to event log](https://bugs.openjdk.java.net/browse/JDK-8224958) | **14** | **14** |
+| [822](https://bugs.openjdk.java.net/browse/JDK-822) | **14** | **14** |
 
 ## Retaining information in case of a crash / hs_err file
 
