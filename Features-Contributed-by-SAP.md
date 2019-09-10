@@ -80,8 +80,7 @@ SAP JVM was known for its debugging on demand. This means you could attach at an
 | These changes improve the VM performance if debugging is enabled: | |
 | [8214352: C1: Unnecessary "compilation bailout: block join failed" with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8214352) | **11.0.3**, **13** | **11.0.2** |
 | [8216556: Unnecessary liveness computation with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8216556) | **11.0.4, 13** | **11.0.4, 13** |
-| [8227680: FastJNIAccessors: Check for JVMTI field access event requests at runtime
-](https://bugs.openjdk.java.net/browse/JDK-8227680) | **14** | **14** |
+| [8227680: FastJNIAccessors: Check for JVMTI field access event requests at runtime](https://bugs.openjdk.java.net/browse/JDK-8227680) | **14** | **14** |
 
 
 ## Jcmd improvements
@@ -153,6 +152,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8219746: Provide virtualization related info in the hs_error file on linux ppc64 / ppc64le](https://bugs.openjdk.java.net/browse/JDK-8219746) | **11.0.4, 13** | **11.0.4, 13** |
 | [8217786: Provide virtualization related info in the hs_error file on linux s390x](https://bugs.openjdk.java.net/browse/JDK-8217786) | **11.0.4, 13** | **11.0.4, 13** |
 | [8222280: Provide virtualization related info in the hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-822280) | **11.0.5, 13** | **11.0.5, 13** |
+| [8225345: Provide Cloud IAAS related info on Linux in the hs_err file](https://bugs.openjdk.java.net/browse/JDK-8225345) | not accepted | **11.0.4, 12.0.2** |
 | [8219584: Try to dump error file by thread which causes safepoint timeout](https://bugs.openjdk.java.net/browse/JDK-8219584) (Off by default) | **11.0.4, 13** | **11.0.4, 13** |
 | [8221535: Add steal tick related information to hs_error file [linux]](https://bugs.openjdk.java.net/browse/JDK-8221535) | **11.0.4, 13** | **11.0.4, 13** |
 | [8223574: add more thread-related system settings info to hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-8223574) | **11.0.5, 13** | **11.0.5, 13** |
