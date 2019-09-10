@@ -35,7 +35,7 @@ Applications run in Containers or the Cloud need to be optimized for small footp
 |    | OpenJDK | SapMachine |
 | --- | --- | --- |
 | [8170868: DefaultProxySelector should use system defaults on Windows, MacOS and Gnome](https://bugs.openjdk.java.net/browse/JDK-8170868) | **9** | **9** |
-| [8213082: (zipfs) Add support for POSIX file permissions](https://bugs.openjdk.java.net/browse/JDK-8213082) | **14??** | **11.0.2** |
+| [8213082: (zipfs) Add support for POSIX file permissions](https://bugs.openjdk.java.net/browse/JDK-8213082) | **14** | **11.0.2** |
 
 
 ### Threads and Stack sizes
@@ -80,6 +80,8 @@ SAP JVM was known for its debugging on demand. This means you could attach at an
 | These changes improve the VM performance if debugging is enabled: | |
 | [8214352: C1: Unnecessary "compilation bailout: block join failed" with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8214352) | **11.0.3**, **13** | **11.0.2** |
 | [8216556: Unnecessary liveness computation with JVMTI](https://bugs.openjdk.java.net/browse/JDK-8216556) | **11.0.4, 13** | **11.0.4, 13** |
+| [8227680: FastJNIAccessors: Check for JVMTI field access event requests at runtime
+](https://bugs.openjdk.java.net/browse/JDK-8227680) | **14** | **14** |
 
 
 ## Jcmd improvements
