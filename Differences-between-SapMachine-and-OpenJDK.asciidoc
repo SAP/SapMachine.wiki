@@ -58,7 +58,7 @@ The following listing shows the differences in the Java system properties betwee
 
 ## Other behavioural differences
 
-* Extended thread dumps http://hg.openjdk.java.net/jdk/jdk11/file/1ddf9a99e4ad/src/hotspot/share/runtime/globals.hpp#l667[`-XX:+PrintExtendedThreadInfo`] are enabled in SapMachine. See also https://bugs.openjdk.java.net/browse/JDK-8200720[8200720].
+* Extended thread dumps https://bugs.openjdk.java.net/browse/JDK-8205604[`-XX:+PrintExtendedThreadInfo`] are enabled in SapMachine. See also https://bugs.openjdk.java.net/browse/JDK-8200720[8200720].
 
 * SapMachine enables output of additional information in exception messages by setting jdk.includeInExceptions in the http://hg.openjdk.java.net/jdk/jdk/file/1ddf9a99e4ad/src/java.base/share/conf/security/java.security[java security configuration file]. SapMachine 11 sets this property to https://github.com/SAP/SapMachine/blob/sapmachine11/src/java.base/share/conf/security/java.security['hostinfo'], SapMachine 12 and later set https://github.com/SAP/SapMachine/blob/sapmachine/src/java.base/share/conf/security/java.security['hostinfo,jar']. See also https://bugs.openjdk.java.net/browse/JDK-8204622[8204622] and https://bugs.openjdk.java.net/browse/JDK-8207768[8207768].
 
