@@ -10,10 +10,13 @@ SapMachine 11:
 * ppc64       / SLES 11.04
 
 ## Newest releases:
-SapMachine 12:
+SapMachine 13:
 * x86 (64bit) / Ubuntu 18.04
 
 ## Previous releases:
+SapMachine 12:
+* x86 (64bit) / Ubuntu 18.04
+
 SapMachine 10:
 * x86 (64bit) / Ubuntu 14.04
 * x86 (64bit) / Ubuntu 16.04
