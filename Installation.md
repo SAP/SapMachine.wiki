@@ -22,6 +22,18 @@ apt-get update
 apt-get install sapmachine-11-jdk
 ```
 
+On RPM based systems you can use our RPM packages.
+
+Fedora:
+
+```
+sudo bash
+dnf -y install ca-certificates curl
+
+curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4/sapmachine-jdk-11.0.4-1.x86_64.rpm
+
+dnf -y install sapmachine-jdk-11.0.4-1.x86_64.rpm
+```
 ***
 
 ### [](#MacOS) MacOS
