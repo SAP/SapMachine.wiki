@@ -28,11 +28,36 @@ Fedora:
 
 ```
 sudo bash
+
 dnf -y install ca-certificates curl
 
 curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4/sapmachine-jdk-11.0.4-1.x86_64.rpm
 
 dnf -y install sapmachine-jdk-11.0.4-1.x86_64.rpm
+```
+
+CentOS:
+
+```
+sudo bash
+
+yum -y install ca-certificates curl
+
+curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4/sapmachine-jdk-11.0.4-1.x86_64.rpm
+
+yum -y install sapmachine-jdk-11.0.4-1.x86_64.rpm
+```
+
+OpenSUSE:
+
+```
+sudo bash
+
+zypper -n install ca-certificates curl
+
+curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4/sapmachine-jdk-11.0.4-1.x86_64.rpm
+
+zypper -n --no-gpg-checks install ./sapmachine-jdk-11.0.4-1.x86_64.rpm
 ```
 ***
 
