@@ -22,7 +22,7 @@ apt-get update
 apt-get install sapmachine-11-jdk
 ```
 
-On RPM based systems you can use our RPM packages.
+On RPM based systems you can use our `.rpm` packages.
 
 Fedora:
 
