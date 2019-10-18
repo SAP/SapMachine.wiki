@@ -61,7 +61,7 @@ zypper -n --no-gpg-checks install ./sapmachine-jdk-11.0.4-1.x86_64.rpm
 ```
 ***
 
-### [](#MacOS) MacOS
+### [](#macOS) macOS
 
 #### Homebrew
 
@@ -102,14 +102,14 @@ brew cask install sapmachine13-ea-jdk
 
 #### Direct download
 
-Alternatively, you can download and unpack (double-click in finder) the SapMachine archive for MacOS to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
+Alternatively, you can download and unpack (double-click in finder) the SapMachine archive for macOS to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
 
-If you prefer not to have SapMachine integrated in MacOS' Java Framework, make sure to set `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`) and `PATH` (i.e. `$JAVA_HOME/bin`) environment variables.
+If you prefer not to have SapMachine integrated in macOS' Java Framework, make sure to set `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`) and `PATH` (i.e. `$JAVA_HOME/bin`) environment variables.
 
 
 #### macOS 10.15 (Catalina)
 
-If you install software downloaded from a website (not from the Apple App Store) on the new OSX 10.15 Catalina, you may run in the problem that it will be blocked:
+If you install software downloaded from a website (not from the Apple App Store) on the new macOS 10.15 Catalina, you may run in the problem that it will be blocked:
 
 ![macOS Catalina Notarization](https://github.com/SAP/SapMachine/blob/gh-pages/assets/images/catalina_notarization.jpg)
 
@@ -132,7 +132,7 @@ This should not list the following line:
 ##### Installation with homebrew
 You do not will get the blocking when installing with homewbrew ([link](https://github.com/SAP/SapMachine/wiki/Installation#homebrew)).
 
-##### Installations done before the upgrade to OSX 10.15 
+##### Installations done before the upgrade to macOS 10.15 
 These JDK installations will not be blocked, too.
 ***
 
