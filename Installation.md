@@ -107,7 +107,7 @@ Alternatively, you can download and unpack (double-click in finder) the SapMachi
 If you prefer not to have SapMachine integrated in MacOS' Java Framework, make sure to set `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`) and `PATH` (i.e. `$JAVA_HOME/bin`) environment variables.
 
 
-#### Mac OSX 10.15 (Catalina)
+#### macOS 10.15 (Catalina)
 
 If you install software downloaded from a website (not from the Apple App Store) on the new OSX 10.15 Catalina, you may run in the problem that it will be blocked:
 
