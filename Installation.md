@@ -117,20 +117,20 @@ Apple has sharpened the protection against malicious components ([link](https://
 The notarizing process is ongoing, so here we inform you about an applicable workaround.
 
 ##### Downloaded SapMachine
-After you downloaded something like "sapmachine-jdk-11.0.5_osx-x86_bin.dmg" from https://sap.github.io/SapMachine, open a terminal goto download directory and enter
+After you downloaded something like "sapmachine-jdk-11.0.5_osx-x86_bin.dmg" from https://sap.github.io/SapMachine, open a terminal, go to the download directory and enter
 
 ```
 find . -iname sapmachine-jdk-11.0.5_osx-x86_bin.dmg -print0 | xargs -0 xattr -d com.apple.quarantine
 ```
 
-This removes the com.apple.quarantine extended attribute. More about this you find here ([link](https://apple.stackexchange.com/questions/87313/how-to-remove-xattr-com-apple-quarantine-from-all-webarchive-files-with-that-ex)).
-You can check if this was successful with `xattr sapmachine-jdk-11.0.5_osx-x86_bin.dmg`.
+This removes the com.apple.quarantine extended attribute. You can find more about this here ([link](https://apple.stackexchange.com/questions/87313/how-to-remove-xattr-com-apple-quarantine-from-all-webarchive-files-with-that-ex)).
+You can check if it was successful with `xattr sapmachine-jdk-11.0.5_osx-x86_bin.dmg`.
 This should not list the following line:
 `com.apple.quarantine`
 
 
 ##### Installation with homebrew
-You do not will get the blocking when installing with homewbrew ([link](https://github.com/SAP/SapMachine/wiki/Installation#homebrew)).
+You will not get the blocking when installing with homewbrew ([link](https://github.com/SAP/SapMachine/wiki/Installation#homebrew)).
 
 ##### Installations done before the upgrade to macOS 10.15 
 These JDK installations will not be blocked, too.
