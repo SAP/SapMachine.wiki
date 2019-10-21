@@ -130,7 +130,7 @@ This should not list the following line:
 
 
 ##### Installation with homebrew
-You will not get the blocking when installing with homewbrew ([link](https://github.com/SAP/SapMachine/wiki/Installation#homebrew)).
+When installing with ([homebrew](https://github.com/SAP/SapMachine/wiki/Installation#homebrew)), you can use the command line option `--no-quarantine sapmachine-jdk` to avoid the blocking.
 
 ##### Installations done before the upgrade to macOS 10.15 
 These JDK installations will not be blocked, too.
