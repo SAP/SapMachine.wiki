@@ -99,7 +99,7 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 | [8200720: Print additional information in thread dump (times, allocated bytes etc.)](https://bugs.openjdk.java.net/browse/JDK-8200720) | **11** | **11** |
 | [8203682: Add jcmd "VM.classloaders" command to print out class loader hierarchy, details](https://bugs.openjdk.java.net/browse/JDK-8203682) | **11** | **11** |
 | [8203343: VM.{metaspace\|classloaders\|classhierarchy...} jcmd should show invocation targets for Generated{Method\|Constructor}AccessorImpl classes](https://bugs.openjdk.java.net/browse/JDK-8203343) | **11** | **11** |
-| [8224601: Provide VM.events command](https://bugs.openjdk.java.net/browse/JDK-8224601) to view the Events Log.| **14** | **14** |
+| [8224601: Provide VM.events command](https://bugs.openjdk.java.net/browse/JDK-8224601) to view the Events Log.| **13** | **13** |
 
 
 ## Java Flight Recorder (JFR)
