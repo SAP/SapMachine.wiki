@@ -3,7 +3,7 @@ SapMachine releases listed here, have all passed the [Java Compatibility Kit (JC
 ## LTS releases:
 SapMachine 11:
 * x86 (64bit) / Ubuntu 14.04
-* x86 (64bit) / macOS 10.14
+* x86 (64bit) / macOS 10.15
 * x86 (64bit) / Windows 10
 * ppc64le     / SLES 12
 * ppc64le     / RHEL 7.3
