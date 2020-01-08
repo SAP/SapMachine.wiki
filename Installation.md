@@ -66,15 +66,15 @@ zypper -n --no-gpg-checks install ./sapmachine-jdk-11.0.4-1.x86_64.rpm
 #### Homebrew
 
 Using [Homebrew](https://brew.sh/) is the simplest way to install SapMachine.
-HomeBrew is a package manager for Mac. You can use it to manage your SapMachine installations.
+Homebrew is a package manager for Mac. You can use it to manage your SapMachine installations.
 
-At first, if you have not already done it, install homebrew:  
+At first, if you have not already done it, install Homebrew:  
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 In case you did not just install it, you should update its contents:  
 `brew update`
 
-HomeBrew supports the installation of the latest released SapMachine by default:  
+Homebrew supports the installation of the latest released SapMachine by default:  
 `brew cask install sapmachine-jdk`
 
 However, you might want to install other versions, such as early access builds of releases/updates currently in development or older versions of a certain Java release, e.g. SapMachine 11 LTS. For this you can use this tap.
@@ -113,24 +113,23 @@ If you install software downloaded from a website (not from the Apple App Store)
 
 ![macOS Catalina Notarization](https://github.com/SAP/SapMachine/blob/gh-pages/assets/images/catalina_notarization.jpg)
 
-Apple has sharpened the protection against malicious components ([link](https://developer.apple.com/documentation/security/notarizing_your_app_before_distribution)).
-The notarizing process is ongoing, so here we inform you about an applicable workaround.
+Apple has [sharpened the protection](https://developer.apple.com/documentation/security/notarizing_your_app_before_distribution) against malicious components. The notarizing process is ongoing, so here we inform you about an applicable workaround.
 
 ##### Downloaded SapMachine
-After you downloaded something like "sapmachine-jdk-11.0.5_osx-x86_bin.dmg" from https://sap.github.io/SapMachine, open a terminal, go to the download directory and enter
+After you downloaded something like "sapmachine-jdk-11.0.5_osx-x86_bin.dmg" from [sapmachine.io](https://sapmachine.io), open a terminal, go to the download directory and enter
 
 ```
 find . -iname sapmachine-jdk-11.0.5_osx-x86_bin.dmg -print0 | xargs -0 xattr -d com.apple.quarantine
 ```
 
-This removes the com.apple.quarantine extended attribute. You can find more about this here ([link](https://apple.stackexchange.com/questions/87313/how-to-remove-xattr-com-apple-quarantine-from-all-webarchive-files-with-that-ex)).
+This removes the com.apple.quarantine extended attribute. You can find more about this ([here](https://apple.stackexchange.com/questions/87313/how-to-remove-xattr-com-apple-quarantine-from-all-webarchive-files-with-that-ex)).
 You can check if it was successful with `xattr sapmachine-jdk-11.0.5_osx-x86_bin.dmg`.
 This should not list the following line:
 `com.apple.quarantine`
 
 
-##### Installation with homebrew
-When installing with ([homebrew](https://github.com/SAP/SapMachine/wiki/Installation#homebrew)), you can use the command line option `--no-quarantine` to avoid the blocking.
+##### Installation with Homebrew
+When installing with ([Homebrew](https://github.com/SAP/SapMachine/wiki/Installation#Homebrew)), you can use the command line option `--no-quarantine` to avoid the blocking.
 
 ##### Installations done before the upgrade to macOS 10.15 
 These JDK installations will not be blocked, too.
