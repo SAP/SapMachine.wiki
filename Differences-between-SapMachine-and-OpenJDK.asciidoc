@@ -6,7 +6,7 @@ Features which require functional changes in the code may still be acceptable. H
 
 ## Version numbers
 
-You can easily identify SapMachine from the output of the `java -version` command (see below). Although the version information of SapMacine and OpenJDK/OracleJDK are slightly different, the SapMachine version output still fully conforms to the format specified in the http://openjdk.java.net/jeps/322[JEP 322: Time-Based Release Versioning] and http://openjdk.java.net/jeps/223[JEP 223: New Version-String Scheme].
+You can easily identify SapMachine from the output of the `java -version` command (see below). Although the version information of SapMachine and OpenJDK/OracleJDK are slightly different, the SapMachine version output still fully conforms to the format specified in the http://openjdk.java.net/jeps/322[JEP 322: Time-Based Release Versioning] and http://openjdk.java.net/jeps/223[JEP 223: New Version-String Scheme].
 
 .SapMachine version information
 [source,shell]
@@ -56,7 +56,7 @@ The following listing shows the differences in the Java system properties betwee
 ----
 
 
-## Other behavioural differences
+## Other behavioral differences
 
 * Extended thread dumps https://bugs.openjdk.java.net/browse/JDK-8205604[`-XX:+PrintExtendedThreadInfo`] are enabled in SapMachine. See also https://bugs.openjdk.java.net/browse/JDK-8200720[8200720].
 
