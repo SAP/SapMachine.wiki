@@ -1,6 +1,6 @@
 SapMachine releases listed here, have all passed the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). 
 
-## LTS releases:
+## Long-term Support (LTS) Releases:
 SapMachine 11:
 * x86 (64bit) / Ubuntu 14.04
 * x86 (64bit) / macOS 10.14
@@ -10,11 +10,11 @@ SapMachine 11:
 * ppc64le     / RHEL 7.3
 * ppc64       / SLES 11.04
 
-## Newest releases:
+## Short-term Support (STS) Releases:
 SapMachine 13:
 * x86 (64bit) / Ubuntu 18.04
 
-## Previous releases:
+## Archived Releases:
 SapMachine 12:
 * x86 (64bit) / Ubuntu 18.04
 
