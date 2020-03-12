@@ -67,7 +67,7 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 | [8205525: Improve exception messages during manifest parsing of jar archives.](https://bugs.openjdk.java.net/browse/JDK-8205525) | **12** | **12** |
 | [JEP 358: Helpful NullPointerExceptions](https://openjdk.java.net/jeps/358) This feature is off per default in OpenJDK 14. In SapMachine, it is on. See also [8233014: Enable ShowCodeDetailsInExceptionMessages per default.](https://bugs.openjdk.java.net/browse/JDK-8233014) | 14 | **11.0.6**, **13.0.2** |
 
-# Size of Image, Installation and Download
+## Size of Image, Installation and Download
 
 In Cloud Environments the size of the JVM package, of it's Installation and of the running image matter. We do improvements to reduce these sizes. 
 
@@ -169,6 +169,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8223574: add more thread-related system settings info to hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-8223574) | **11.0.5, 13** | **11.0.5, 13** |
 | [8221325: Add information about swap space to print_memory_info() on MacOS](https://bugs.openjdk.java.net/browse/JDK-8221325) | **11.0.5, 13** | **11.0.5, 13** |
 | [Add OS uptime information to os::print_os_info output] (https://bugs.openjdk.java.net/browse/JDK-8234397) | **11.0.7, 14** | **11.0.7, 14** |
+| [8234741: Enhance os::get_core_path on macOS](https://bugs.openjdk.java.net/browse/JDK-8234741) Print the path to the core properly. | **11.0.7, 14** | **11.0.7, 14** |
 | [] () | **11.0., 14** | **11.0., 14** |
 | [] () | **11.0., 14** | **11.0., 14** |
 
@@ -182,7 +183,8 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | --- | --- | --- |
 | [8204539: improve error messages in matchJavaTZ [windows]](https://bugs.openjdk.java.net/browse/JDK-8204539) | **11** | **11** |
 | [8220570: Additonal trace when native thread creation fails](https://bugs.openjdk.java.net/browse/JDK-8220570) | **11.0.5, 13** | **11.0.5, 13** |
-| [822](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
+| [](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
+| [](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
 
 
 
