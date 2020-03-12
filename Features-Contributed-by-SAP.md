@@ -67,6 +67,17 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 | [8205525: Improve exception messages during manifest parsing of jar archives.](https://bugs.openjdk.java.net/browse/JDK-8205525) | **12** | **12** |
 | [JEP 358: Helpful NullPointerExceptions](https://openjdk.java.net/jeps/358) This feature is off per default in OpenJDK 14. In SapMachine, it is on. See also [8233014: Enable ShowCodeDetailsInExceptionMessages per default.](https://bugs.openjdk.java.net/browse/JDK-8233014) | 14 | **11.0.6**, **13.0.2** |
 
+# Size of Image, Installation and Download
+
+In Cloud Environments the size of the JVM package, of it's Installation and of the running image matter. We do improvements to reduce these sizes. 
+
+|    | OpenJDK | SapMachine |
+| --- | --- | --- |
+| [Enable link-time section-gc for linux s390x to remove unused code] (https://bugs.openjdk.java.net/browse/JDK-8234525) | **11.0.7, 14** | **11.0.7, 14** |
+| [] () | **11.0., 14** | **11.0., 14** |
+| [] () | **11.0., 14** | **11.0., 14** |
+| [] () | **11.0., 14** | **11.0., 14** |
+
 
 # Servicability Extensions
 
