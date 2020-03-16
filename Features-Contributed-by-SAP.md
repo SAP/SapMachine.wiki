@@ -36,6 +36,8 @@ Applications run in Containers or the Cloud need to be optimized for small footp
 | --- | --- | --- |
 | [8170868: DefaultProxySelector should use system defaults on Windows, MacOS and Gnome](https://bugs.openjdk.java.net/browse/JDK-8170868) | **9** | **9** |
 | [8213082: (zipfs) Add support for POSIX file permissions](https://bugs.openjdk.java.net/browse/JDK-8213082) | **14** | **11.0.2** |
+| [8191521: handle long relative path specified in -Xbootclasspath/a on windows](https://bugs.openjdk.java.net/browse/JDK-8191521) | **11.0.6, 14** | **11.0.6, 14** |
+| [] () | **11.0., 14** | **11.0., 14** |
 
 
 ### Threads and Stack sizes
