@@ -183,6 +183,8 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8204539: improve error messages in matchJavaTZ [windows]](https://bugs.openjdk.java.net/browse/JDK-8204539) | **11** | **11** |
 | [8220570: Additonal trace when native thread creation fails](https://bugs.openjdk.java.net/browse/JDK-8220570) | **11.0.5, 13** | **11.0.5, 13** |
 | [8226238: Improve error output and fix elf issues in os::dll_load](https://bugs.openjdk.java.net/browse/JDK-8226238) | **14** | **14** |
+| [8227441 Enhance logging when reading the fontconfig info file](https://bugs.openjdk.java.net/browse/JDK-8227441) | **14** | **14** |
+| [](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
 | [](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
 
 
