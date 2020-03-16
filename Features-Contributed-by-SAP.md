@@ -174,7 +174,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8221325: Add information about swap space to print_memory_info() on MacOS](https://bugs.openjdk.java.net/browse/JDK-8221325) | **11.0.5, 13** | **11.0.5, 13** |
 | [8234397: Add OS uptime information to os::print_os_info output](https://bugs.openjdk.java.net/browse/JDK-8234397) | **11.0.7, 14** | **11.0.7, 14** |
 | [8234741: Enhance os::get_core_path on macOS](https://bugs.openjdk.java.net/browse/JDK-8234741) Print the path to the core properly. | **11.0.7, 14** | **11.0.7, 14** |
-| [] () | **11.0., 14** | **11.0., 14** |
+| [8227031: Print NMT statistics on fatal errors](https://bugs.openjdk.java.net/browse/JDK-8227031) | **11.0.6, 14** | **11.0.6, 14** |
 | [] () | **11.0., 14** | **11.0., 14** |
 
 
