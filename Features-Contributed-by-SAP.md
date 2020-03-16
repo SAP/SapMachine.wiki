@@ -167,7 +167,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8221535: Add steal tick related information to hs_error file [linux]](https://bugs.openjdk.java.net/browse/JDK-8221535) | **11.0.4, 13** | **11.0.4, 13** |
 | [8223574: add more thread-related system settings info to hs_error file on AIX](https://bugs.openjdk.java.net/browse/JDK-8223574) | **11.0.5, 13** | **11.0.5, 13** |
 | [8221325: Add information about swap space to print_memory_info() on MacOS](https://bugs.openjdk.java.net/browse/JDK-8221325) | **11.0.5, 13** | **11.0.5, 13** |
-| [Add OS uptime information to os::print_os_info output] (https://bugs.openjdk.java.net/browse/JDK-8234397) | **11.0.7, 14** | **11.0.7, 14** |
+| [Add OS uptime information to os::print_os_info output](https://bugs.openjdk.java.net/browse/JDK-8234397) | **11.0.7, 14** | **11.0.7, 14** |
 | [8234741: Enhance os::get_core_path on macOS](https://bugs.openjdk.java.net/browse/JDK-8234741) Print the path to the core properly. | **11.0.7, 14** | **11.0.7, 14** |
 | [] () | **11.0., 14** | **11.0., 14** |
 | [] () | **11.0., 14** | **11.0., 14** |
