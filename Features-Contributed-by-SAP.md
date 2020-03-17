@@ -77,6 +77,7 @@ In Cloud Environments the size of the JVM package, of it's Installation and of t
 | --- | --- | --- |
 | [8234525: Enable link-time section-gc for linux s390x to remove unused code](https://bugs.openjdk.java.net/browse/JDK-8234525) | **11.0.7, 14** | **11.0.7, 14** |
 | [8233078 fix minimal VM build on Linux ppc64(le)](https://bugs.openjdk.java.net/browse/JDK-8233078) [8233328 fix minimal VM build on Linux s390x](https://bugs.openjdk.java.net/browse/JDK-8233328) The minimal VM is a build-time variant of the JVM native library. It excludes a row of algorithms. It can be used in apps that execute very few Java code over time and need to be very small. | **11.0.7, 14** | **11.0.7, 14** |
+| [8237192 Generate stripped/public pdbs on Windows for jdk images](https://bugs.openjdk.java.net/browse/JDK-8237192) This reduces the size of files containing debug Information while assuring stacks are properly printed. | **11.0.?, 15** | **11.0.?, 15** |
 | [] () | **11.0., 14** | **11.0., 14** |
 
 
