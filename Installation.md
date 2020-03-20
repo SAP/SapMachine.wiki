@@ -106,33 +106,6 @@ Alternatively, you can download and unpack (double-click in finder) the SapMachi
 
 If you prefer not to have SapMachine integrated in macOS' Java Framework, make sure to set `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`) and `PATH` (i.e. `$JAVA_HOME/bin`) environment variables.
 
-
-#### macOS 10.15 (Catalina)
-
-If you install software downloaded from a website (not from the Apple App Store) on the new macOS 10.15 Catalina, you may run in the problem that it will be blocked:
-
-![macOS Catalina Notarization](https://github.com/SAP/SapMachine/blob/gh-pages/assets/images/catalina_notarization.jpg)
-
-Apple has [sharpened the protection](https://developer.apple.com/documentation/security/notarizing_your_app_before_distribution) against malicious components. The notarizing process is ongoing, so here we inform you about an applicable workaround.
-
-##### Downloaded SapMachine
-After you downloaded something like "sapmachine-jdk-11.0.5_osx-x86_bin.dmg" from [sapmachine.io](https://sapmachine.io), open a terminal, go to the download directory and enter
-
-```
-find . -iname sapmachine-jdk-11.0.5_osx-x86_bin.dmg -print0 | xargs -0 xattr -d com.apple.quarantine
-```
-
-This removes the com.apple.quarantine extended attribute. You can find more about this ([here](https://apple.stackexchange.com/questions/87313/how-to-remove-xattr-com-apple-quarantine-from-all-webarchive-files-with-that-ex)).
-You can check if it was successful with `xattr sapmachine-jdk-11.0.5_osx-x86_bin.dmg`.
-This should not list the following line:
-`com.apple.quarantine`
-
-
-##### Installation with Homebrew
-When installing with ([Homebrew](https://github.com/SAP/SapMachine/wiki/Installation#Homebrew)), you can use the command line option `--no-quarantine` to avoid the blocking.
-
-##### Installations done before the upgrade to macOS 10.15 
-These JDK installations will not be blocked, too.
 ***
 
 ### [](#Windows) Windows
