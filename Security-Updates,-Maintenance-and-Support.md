@@ -11,10 +11,11 @@ Based upon this roadmap, and starting with Java 10:
 | Release    | First Availability | End of Life |
 |------------|--------------------|-------------|
 | SapMachine 10 | 03/2018 | 09/2018 |
-| SapMachine 11 (LTS) | 09/2018 | 09/2022* |
+| SapMachine 11 (LTS) | 09/2018 | 09/2022 |
 | SapMachine 12 | 03/2019 | 09/2019 |
 | SapMachine 13 | 09/2019 | 03/2020 |
 | SapMachine 14 | 03/2020 | 09/2020 |
 | ...           | ...     | ...     |
 
-*) SapMachine 11 on linux ppc64be (big endian) will only supported until 5/2021, i.e. the last update is 11.0.11 in 4/2021.
+SapMachine supports the following platforms: linux x64, linux ppc64le, windows x64, macOS x64.
+Up to SapMachine 15 and SapMachine 11.0.11 (released 4/2021) linux ppc64 be (big endian) is supported. 
