@@ -68,7 +68,6 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 | [8204943: Improve message of ArrayStoreException.](https://bugs.openjdk.java.net/browse/JDK-8204943) | **11** | **11** |
 | [8205525: Improve exception messages during manifest parsing of jar archives.](https://bugs.openjdk.java.net/browse/JDK-8205525) | **12** | **12** |
 | [JEP 358: Helpful NullPointerExceptions](https://openjdk.java.net/jeps/358) This feature is off per default in OpenJDK 14. In SapMachine, it is on. See also [8233014: Enable ShowCodeDetailsInExceptionMessages per default.](https://bugs.openjdk.java.net/browse/JDK-8233014) | 14 | **11.0.6**, **13.0.2** |
-| [8237962: Give better error output for invalid OCSP response intervals in CertPathValidator check](https://bugs.openjdk.java.net/browse/JDK-8237962) | **11.0.8, 15* | **11.0.8, 15* |
 | [] () | **11.0., 14** | **11.0., 14** |
 
 
@@ -193,6 +192,7 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8220570: Additonal trace when native thread creation fails](https://bugs.openjdk.java.net/browse/JDK-8220570) | **11.0.5, 13** | **11.0.5, 13** |
 | [8226238: Improve error output and fix elf issues in os::dll_load](https://bugs.openjdk.java.net/browse/JDK-8226238) | **14** | **14** |
 | [8227441 Enhance logging when reading the fontconfig info file](https://bugs.openjdk.java.net/browse/JDK-8227441) | **14** | **14** |
+| [8237962: Give better error output for invalid OCSP response intervals in CertPathValidator check](https://bugs.openjdk.java.net/browse/JDK-8237962) | **11.0.8, 15* | **11.0.8, 15* |
 | [](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
 | [](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
 
