@@ -68,6 +68,10 @@ Many exceptions thrown in OpenJDK 10 and earlier don't give detailed information
 | [8204943: Improve message of ArrayStoreException.](https://bugs.openjdk.java.net/browse/JDK-8204943) | **11** | **11** |
 | [8205525: Improve exception messages during manifest parsing of jar archives.](https://bugs.openjdk.java.net/browse/JDK-8205525) | **12** | **12** |
 | [JEP 358: Helpful NullPointerExceptions](https://openjdk.java.net/jeps/358) This feature is off per default in OpenJDK 14. In SapMachine, it is on. See also [8233014: Enable ShowCodeDetailsInExceptionMessages per default.](https://bugs.openjdk.java.net/browse/JDK-8233014) | 14 | **11.0.6**, **13.0.2** |
+| [8237962: Give better error output for invalid OCSP response intervals in CertPathValidator check](https://bugs.openjdk.java.net/browse/JDK-8237962
+) | **11.0.8, 15* | **11.0.8, 15* |
+| [] () | **11.0., 14** | **11.0., 14** |
+
 
 ## Size of Image, Installation and Download
 
