@@ -22,7 +22,7 @@ Applications run in Containers or the Cloud need to be optimized for small footp
 | --- | --- | --- |
 | [8198510: Enable UseDynamicNumberOfGCThreads by default](https://bugs.openjdk.java.net/browse/JDK-8198510) <br/> We saw the VM starting too many GC threads. | **11** | **11** |
 | [8198756: Lazy allocation of compiler threads](https://bugs.openjdk.java.net/browse/JDK-8198756)  <br/> We saw the VM starting too many compiler threads.| **11** | **11** |
-| [ 8213086: Compiler thread creation should be bounded by available space in memory and Code Cache](https://bugs.openjdk.java.net/browse/JDK-8213086)  <br/> We saw the VM starting too many compiler threads.| **11.0.3** | **11.0.2** |
+| [ 8213086: Compiler thread creation should be bounded by available space in memory and Code Cache](https://bugs.openjdk.java.net/browse/JDK-8213086)  <br/> We saw the VM starting too many compiler threads.| **11.0.3, 12** | **11.0.2, 12** |
 | [8196062: Enable docker container related tests for linux ppc64le](https://bugs.openjdk.java.net/browse/JDK-8196062) <br/> This also needed some functional improvements. | **11** | **11** |
 | [8197412: Enable docker container related tests for linux s390x](https://bugs.openjdk.java.net/browse/JDK-8197412) | **11** | **11** |
 | [8220787: Create new switch to redirect error reporting output to stdout or stderr](https://bugs.openjdk.java.net/browse/JDK-8220787) | **11.0.7, 13** | **11.0.7, 13** |
