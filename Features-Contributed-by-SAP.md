@@ -147,8 +147,8 @@ can be viewed by jcmd and are printed to the hs_err file.
 
 |    | OpenJDK | SapMachine |
 | --- | --- | --- |
-| [8224221: add memprotect calls to event log](https://bugs.openjdk.java.net/browse/JDK-8224221) | **13** | **13** |
-| [8224958: add os::dll_load calls to event log](https://bugs.openjdk.java.net/browse/JDK-8224958) | **14** | **14** |
+| [8224221: add memprotect calls to event log](https://bugs.openjdk.java.net/browse/JDK-8224221) | **11.0.5, 13** | **11.0.5, 13** |
+| [8224958: add os::dll_load calls to event log](https://bugs.openjdk.java.net/browse/JDK-8224958) | **11.0.6, 13** | **11.0.6, 13** |
 | [822](https://bugs.openjdk.java.net/browse/JDK-822) | **14** | **14** |
 
 ## Retaining information in case of a crash / hs_err file
