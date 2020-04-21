@@ -178,8 +178,6 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8234397: Add OS uptime information to os::print_os_info output](https://bugs.openjdk.java.net/browse/JDK-8234397) | **11.0.7, 14** | **11.0.7, 14** |
 | [8234741: Enhance os::get_core_path on macOS](https://bugs.openjdk.java.net/browse/JDK-8234741) Print the path to the core properly. | **11.0.7, 14** | **11.0.7, 14** |
 | [8227031: Print NMT statistics on fatal errors](https://bugs.openjdk.java.net/browse/JDK-8227031) | **11.0.6, 14** | **11.0.6, 14** |
-| [] () | **11.0., 14** | **11.0., 14** |
-
 
 
 
@@ -193,8 +191,6 @@ This information is very useful to analyze the crash post-mortem. We enrich this
 | [8226238: Improve error output and fix elf issues in os::dll_load](https://bugs.openjdk.java.net/browse/JDK-8226238) | **14** | **14** |
 | [8227441 Enhance logging when reading the fontconfig info file](https://bugs.openjdk.java.net/browse/JDK-8227441) | **14** | **14** |
 | [8237962: Give better error output for invalid OCSP response intervals in CertPathValidator check](https://bugs.openjdk.java.net/browse/JDK-8237962) | **11.0.8, 15** | **11.0.8, 15** |
-| [](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
-| [](https://bugs.openjdk.java.net/browse/JDK-822) | **11.0.5, 13** | **11.0.5, 13** |
 
 
 
@@ -207,12 +203,4 @@ We improve the documentation, be it Javadoc, the tools etc.
 | [8200384: jcmd help output should be sorted](https://bugs.openjdk.java.net/browse/JDK-8200384) | **11** | **11** |
 | [8189102: All tools should support -?, -h and --help](https://bugs.openjdk.java.net/browse/JDK-8189102) | **11** | **11** |
 | [8203014: jcmd should output command list if no command is given](https://bugs.openjdk.java.net/browse/JDK-8203014) | **11** | **11** |
-
-
-
-
-
-
-
-
 
