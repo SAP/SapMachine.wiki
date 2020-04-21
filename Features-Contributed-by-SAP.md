@@ -117,7 +117,6 @@ Jcmd allows to request information from a running Java VM. SAP JVM knows similar
 | [8224601: Provide VM.events command](https://bugs.openjdk.java.net/browse/JDK-8224601) to view the Events Log.| **13** | **13** |
 | [8233790: Forward output from heap dumper to jcmd/jmap](https://bugs.openjdk.java.net/browse/JDK-8233790) | **14** | **14** |
 | [8234510: Remove file seeking requirement for writing a heap dump](https://bugs.openjdk.java.net/browse/JDK-8234510) | **15** | **15** |
-| [] () | **11.0., 14** | **11.0., 14** |
 
 
 ## Java Flight Recorder (JFR)
@@ -148,7 +147,6 @@ can be viewed by jcmd and are printed to the hs_err file.
 | --- | --- | --- |
 | [8224221: add memprotect calls to event log](https://bugs.openjdk.java.net/browse/JDK-8224221) | **11.0.5, 13** | **11.0.5, 13** |
 | [8224958: add os::dll_load calls to event log](https://bugs.openjdk.java.net/browse/JDK-8224958) | **11.0.6, 13** | **11.0.6, 13** |
-| [822](https://bugs.openjdk.java.net/browse/JDK-822) | **14** | **14** |
 
 ## Retaining information in case of a crash / hs_err file
 
