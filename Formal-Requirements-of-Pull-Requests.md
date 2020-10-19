@@ -1,6 +1,21 @@
 SapMachine pull requests must fulfill formal requirements before they can be merged.
 These formal requirements are checked by the SapMachine Bot.
 
+
+***
+Tl;dr 
+
+- PR title:
+  - "**_Issue title_**"
+- PR body:
+  - Last line must be "**_fixes #Issue-number_**"
+- Merging:    
+  - 1 commit (squash if needed), 
+  - commit message must start with (or be): "**_SapMachine #Issue: Issue Title_**"
+Commit message
+
+***
+
 As a first step, an issue must be created. Describe the bug that shall be fixed or the feature that shall be implemented in there. In case you are down-porting an OpenJDK fix from a higher branch, the issue should contain a link to the bug ticket in the OpenJDK bug system.
 
 Now the pull request must reference this issue in its description. This is accomplished by writing `fixes #Issue` in the last line of the description.
