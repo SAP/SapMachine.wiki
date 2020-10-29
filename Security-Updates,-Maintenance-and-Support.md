@@ -15,6 +15,8 @@ Based upon this roadmap, and starting with Java 10:
 | SapMachine 12 | 03/2019 | 09/2019 |
 | SapMachine 13 | 09/2019 | 03/2020 |
 | SapMachine 14 | 03/2020 | 09/2020 |
+| SapMachine 15 | 09/2020 | 03/2021 |
+| SapMachine 16 | 03/2021 | 09/2021 |
 | ...           | ...     | ...     |
 
 SapMachine supports the following platforms: linux x64, linux ppc64le, windows x64, macOS x64.
