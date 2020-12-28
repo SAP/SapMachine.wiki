@@ -68,22 +68,25 @@ zypper -n --no-gpg-checks install ./sapmachine-jdk-11.0.4-1.x86_64.rpm
 Using [Homebrew](https://brew.sh/) is the simplest way to install SapMachine.
 Homebrew is a package manager for Mac. You can use it to manage your SapMachine installations.
 
-At first, if you have not already done it, install Homebrew:  
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+At first, if you have not already done it, [install Homebrew](https://brew.sh/):  
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
 In case you did not just install it, you should update its contents:  
 `brew update`
 
 Homebrew supports the installation of the latest released SapMachine by default:  
-`brew cask install sapmachine-jdk`
+`brew install sapmachine-jdk`
 
 However, you might want to install other versions, such as early access builds of releases/updates currently in development or older versions of a certain Java release, e.g. SapMachine 11 LTS. For this you can use this tap.
 
 Tap it via:  
 `brew tap sap/sapmachine`
 
-Then you can install SapMachines, picking a cask from the list below:  
-`brew cask install <cask>`
+List available casks or versions of SapMachine to choose from: 
+`brew search sapmachine`
+
+Install it using the cask's name:  
+`brew install --cask <cask>`
 
 ##### Available casks
 
