@@ -84,9 +84,9 @@ In case you did not just install it, you should update its contents:
 Homebrew supports the installation of the latest released SapMachine by default:  
 `brew install sapmachine-jdk`
 
-However, you might want to install other versions, such as early access builds of releases/updates currently in development or older versions of a certain Java release, e.g. SapMachine 11 LTS. For this you can use our tap.
+However, you might want to install other versions, such as SapMachine 11 LTS or early access builds of releases/updates currently in development. For this you can use our tap.
 
-Tap it via:
+Tap via:
 `brew tap sap/sapmachine`
 
 List available casks or versions of SapMachine to choose from:
@@ -94,6 +94,8 @@ List available casks or versions of SapMachine to choose from:
 
 Install a cask by name:  
 `brew install --cask <cask>`
+
+SapMachine EA builds are not signed/notarized, so you will need to disable the quarantine flag during installation via the `--no-quarantine' option. E.g.: `brew install --cask --no-quarantine sapmachine16-ea-jdk`
 
 #### Available casks
 
@@ -107,7 +109,7 @@ Example:
 
 ```
 brew install --cask sapmachine11-jre
-brew install --cask sapmachine17-ea-jdk
+brew install --cask --no-quarantine sapmachine17-ea-jdk
 ```
 
 ### Direct download
