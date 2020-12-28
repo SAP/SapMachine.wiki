@@ -1,6 +1,6 @@
 # Contents
 * [Linux](https://github.com/SAP/SapMachine/wiki/Installation#-linux)
-* [macOS](https://github.com/SAP/SapMachine/wiki/Installation#-apple-macos)
+* [macOS](https://github.com/SAP/SapMachine/wiki/Installation#-macos)
 * [Windows](https://github.com/SAP/SapMachine/wiki/Installation#-windows)
 * [SDKMAN](https://github.com/SAP/SapMachine/wiki/Installation#-sdkman)
 
@@ -68,7 +68,7 @@ zypper -n --no-gpg-checks install ./sapmachine-jdk-11.0.4-1.x86_64.rpm
 ```
 
 
-## [](#macOS) Apple macOS
+## [](#macOS) macOS
 
 ### Homebrew
 
