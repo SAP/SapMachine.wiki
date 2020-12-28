@@ -86,10 +86,10 @@ Homebrew supports the installation of the latest released SapMachine by default:
 
 However, you might want to install other versions, such as SapMachine 11 LTS or early access builds of releases/updates currently in development. For this you can use our tap.
 
-Tap via:
+Tap via:  
 `brew tap sap/sapmachine`
 
-List available casks or versions of SapMachine to choose from:
+List available casks or versions of SapMachine to choose from:  
 `brew search sapmachine`
 
 Install a cask by name:  
