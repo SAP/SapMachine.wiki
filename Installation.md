@@ -95,7 +95,7 @@ List available casks or versions of SapMachine to choose from:
 Install a cask by name:  
 `brew install --cask <cask>`
 
-SapMachine EA builds are not signed/notarized, so you will need to disable the quarantine flag during installation via the `--no-quarantine' option. E.g.: `brew install --cask --no-quarantine sapmachine16-ea-jdk`
+SapMachine EA builds are not signed/notarized, so you will need to disable the quarantine flag during installation via the `--no-quarantine` option.
 
 #### Available casks
 
