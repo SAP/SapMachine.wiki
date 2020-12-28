@@ -1,3 +1,10 @@
+# Contents
+* [Linux](https://github.com/SAP/SapMachine/wiki/Installation#-linux)
+* [macOS](https://github.com/SAP/SapMachine/wiki/Installation#-macos)
+* [Windows](https://github.com/SAP/SapMachine/wiki/Installation#-windows)
+* [SDKMAN](https://github.com/SAP/SapMachine/wiki/Installation#installation-with-sdkman)
+
+
 ### [](#Linux) Linux
 
 * Download the archive and unpack it to an arbitrary location in the file system 
