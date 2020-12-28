@@ -5,7 +5,7 @@
 * [SDKMAN](https://github.com/SAP/SapMachine/wiki/Installation#-sdkman)
 
 
-### [](#Linux) Linux
+## [](#Linux) Linux
 
 * Download the archive and unpack it to an arbitrary location in the file system 
 * Set environment variable `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`)
@@ -31,7 +31,7 @@ apt-get install sapmachine-11-jdk
 
 On RPM based systems you can use our `.rpm` packages.
 
-Fedora:
+### Fedora:
 
 ```
 sudo bash
@@ -43,7 +43,7 @@ curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4
 dnf -y install sapmachine-jdk-11.0.4-1.x86_64.rpm
 ```
 
-CentOS:
+### CentOS:
 
 ```
 sudo bash
@@ -55,7 +55,7 @@ curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4
 yum -y install sapmachine-jdk-11.0.4-1.x86_64.rpm
 ```
 
-OpenSUSE:
+### OpenSUSE:
 
 ```
 sudo bash
@@ -66,11 +66,11 @@ curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4
 
 zypper -n --no-gpg-checks install ./sapmachine-jdk-11.0.4-1.x86_64.rpm
 ```
-***
 
-### [](#macOS) macOS
 
-#### Homebrew
+## [](#macOS) Apple macOS
+
+### Homebrew
 
 Using [Homebrew](https://brew.sh/) is the simplest way to install SapMachine.
 Homebrew is a package manager for Mac. You can use it to manage your SapMachine installations.
@@ -95,7 +95,7 @@ List available casks or versions of SapMachine to choose from:
 Install a cask by name:  
 `brew install --cask <cask>`
 
-##### Available casks
+#### Available casks
 
 | Version | JDK | JRE |
 |--|--|--|
@@ -110,15 +110,13 @@ brew install --cask sapmachine11-jre
 brew install --cask sapmachine17-ea-jdk
 ```
 
-#### Direct download
+### Direct download
 
 Alternatively, you can download and unpack (double-click in finder) the SapMachine archive for macOS to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
 
 If you prefer not to have SapMachine integrated in macOS' Java Framework, make sure to set `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`) and `PATH` (i.e. `$JAVA_HOME/bin`) environment variables.
 
-***
-
-### [](#Windows) Windows
+## [](#Windows) Windows
 Using the Windows Installer (download the MSI package) is the simplest way to install SapMachine on Windows.
 
 Alternatively, you can:
@@ -127,9 +125,7 @@ Alternatively, you can:
 * Add the System variable `JAVA_HOME` and set it to the root directory of the extracted archive (e.g. `C:\<...>\sapmachine-jdk-11.0.3`) 
 * Edit the System variable `PATH` and add `%JAVA_HOME%\bin` to the `PATH`variable separated from the previous path by a semicolon.
 
-***
-
-### [](#sdkman) SDKMAN!
+## [](#sdkman) SDKMAN!
 
 [SDKMAN!](https://sdkman.io/) now supports SapMachine. Because of the current length limit in the SDKMAN! version string, SapMachine has to be abbreviated as `sapmchn`. Installing with SDKMAN! is as simple as:
 ```
