@@ -99,8 +99,8 @@ Install a cask by name:
 
 | Version | JDK | JRE |
 |--|--|--|
-| SapMachine <MAJOR> Early Access | `sapmachine<MAJOR>-ea-jdk` | `sapmachine<MAJOR>-ea-jre` |
 | SapMachine <MAJOR>  Released | `sapmachine<MAJOR>-jdk` | `sapmachine<MAJOR>-jre` |
+| SapMachine <MAJOR> Early Access | `sapmachine<MAJOR>-ea-jdk` | `sapmachine<MAJOR>-ea-jre` |
 
 
 SapMachine EA builds are not signed/notarized, so you will need to disable the quarantine flag during installation via the `--no-quarantine` option. Examples:
