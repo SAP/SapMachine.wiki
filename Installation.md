@@ -31,7 +31,7 @@ apt-get install sapmachine-11-jdk
 
 On RPM based systems you can use our `.rpm` packages.
 
-### Fedora:
+#### Fedora
 
 ```
 sudo bash
@@ -43,7 +43,7 @@ curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4
 dnf -y install sapmachine-jdk-11.0.4-1.x86_64.rpm
 ```
 
-### CentOS:
+#### CentOS
 
 ```
 sudo bash
@@ -55,7 +55,7 @@ curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4
 yum -y install sapmachine-jdk-11.0.4-1.x86_64.rpm
 ```
 
-### OpenSUSE:
+#### OpenSUSE
 
 ```
 sudo bash
