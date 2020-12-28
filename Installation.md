@@ -1,6 +1,6 @@
 # Contents
 * [Linux](https://github.com/SAP/SapMachine/wiki/Installation#-linux)
-* [macOS](https://github.com/SAP/SapMachine/wiki/Installation#-macos)
+* [macOS](https://github.com/SAP/SapMachine/wiki/Installation#-apple-macos)
 * [Windows](https://github.com/SAP/SapMachine/wiki/Installation#-windows)
 * [SDKMAN](https://github.com/SAP/SapMachine/wiki/Installation#-sdkman)
 
