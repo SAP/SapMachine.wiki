@@ -84,15 +84,15 @@ In case you did not just install it, you should update its contents:
 Homebrew supports the installation of the latest released SapMachine by default:  
 `brew install sapmachine-jdk`
 
-However, you might want to install other versions, such as early access builds of releases/updates currently in development or older versions of a certain Java release, e.g. SapMachine 11 LTS. For this you can use this tap.
+However, you might want to install other versions, such as early access builds of releases/updates currently in development or older versions of a certain Java release, e.g. SapMachine 11 LTS. For this you can use our tap.
 
-Tap it via:  
+Tap it via:
 `brew tap sap/sapmachine`
 
-List available casks or versions of SapMachine to choose from:  
+List available casks or versions of SapMachine to choose from:
 `brew search sapmachine`
 
-Install it using the cask's name:  
+Install a cask by name:  
 `brew install --cask <cask>`
 
 ##### Available casks
