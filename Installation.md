@@ -82,7 +82,7 @@ However, you might want to install other versions, such as early access builds o
 Tap it via:  
 `brew tap sap/sapmachine`
 
-List available casks or versions of SapMachine to choose from: 
+List available casks or versions of SapMachine to choose from:  
 `brew search sapmachine`
 
 Install it using the cask's name:  
@@ -99,8 +99,8 @@ Install it using the cask's name:
 Example:
 
 ```
-brew cask install sapmachine11-jdk
-brew cask install sapmachine13-ea-jdk
+brew install --cask sapmachine11-jre
+brew install --cask sapmachine17-ea-jdk
 ```
 
 #### Direct download
