@@ -17,4 +17,4 @@ Security updates for active SapMachine releases, also known as Critical Patch Up
 * Up to SapMachine 15 and SapMachine 11.0.11 (released 4/2021) Linux ppc64 be (big endian) 
 
 #### Are SapMachine builds verified by the Java Compatibility Kit (JCK)
-Long-term support releases of SapMachine are all JCK verified. For short-term releases at least one platform, usually Linux x86 (64bit), is JCK verified. Further information about the process and a complete list of JCK-verified releases is available at the SapMachine project wiki.
+Long-term support releases of SapMachine are all JCK verified. For short-term releases at least one platform, usually Linux x86 (64bit), is JCK verified. Further information about the process and a complete list of JCK-verified releases can be found on page [Certification and Java Compatibility](https://github.com/SAP/SapMachine/wiki/Certification-and-Java-Compatibility).
