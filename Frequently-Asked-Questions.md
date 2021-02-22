@@ -1,20 +1,20 @@
-#### What is SapMachine?
+### What is SapMachine?
 SapMachine is a build of the OpenJDK, maintained and supported by SAP. It provides a free and open source implementation of the Java Platform, Standard Edition (Java SE).
 
-#### What is the release roadmap and maintenance schedule of SapMachine?
+### What is the release roadmap and maintenance schedule of SapMachine?
 SapMachine follows the release cadence of OpenJDK's long-running [JDK Project](https://openjdk.java.net/projects/jdk/). The project ships a feature release every six months according to a strict, time-based model.
 
-#### What is the process and schedule for security updates of SapMachine?
+### What is the process and schedule for security updates of SapMachine?
 SAP is [member](https://openjdk.java.net/census#vulnerability) of the [OpenJDK Vulnerability Group](https://openjdk.java.net/groups/vulnerability/) a secure, private forum in which trusted members of the OpenJDK Community receive reports of vulnerabilities in OpenJDK code bases, review them, collaborate on fixing them, and coordinate the release of such fixes.
 
 Security updates for active SapMachine releases, also known as Critical Patch Updates (CPU), follow Oracles quarterly release cycle and are released on the Tuesday closest to the 17th day of January, April, July and October.
  
-#### Which platforms are supported by SapMachine
+### Which platforms are supported by SapMachine
 * Linux x64
 * Linux ppc64le
 * Windows x64
 * MacOS x64
 * Up to SapMachine 15 and SapMachine 11.0.11 (released 4/2021) Linux ppc64 be (big endian) 
 
-#### Are SapMachine builds verified by the Java Compatibility Kit (JCK)
+### Are SapMachine builds verified by the Java Compatibility Kit (JCK)
 Long-term support releases of SapMachine are all JCK verified. For short-term releases at least one platform, usually Linux x86 (64bit), is JCK verified. Further information about the process and a complete list of JCK-verified releases can be found on page [Certification and Java Compatibility](https://github.com/SAP/SapMachine/wiki/Certification-and-Java-Compatibility).
