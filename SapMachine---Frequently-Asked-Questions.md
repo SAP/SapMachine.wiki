@@ -1,7 +1,7 @@
 #### What is SapMachine?
 SapMachine is a build of the OpenJDK, maintained and supported by SAP. It provides a free and open source implementation of the Java Platform, Standard Edition (Java SE).
 
-#### What is the release roadmap and maintenance schedule of SapMachine?**
+#### What is the release roadmap and maintenance schedule of SapMachine?
 SapMachine follows the release cadence of OpenJDK's long-running JDK project. The Project ships a feature release every six months according to a strict, time-based model.
 
 #### What is the process and schedule for security updates of SapMachine?
