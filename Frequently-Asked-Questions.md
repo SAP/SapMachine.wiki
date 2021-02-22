@@ -10,7 +10,11 @@ SAP is [member](https://openjdk.java.net/census#vulnerability) of the [OpenJDK V
 Security updates for active SapMachine releases, also known as Critical Patch Updates (CPU), follow Oracles quarterly release cycle and are released on the Tuesday closest to the 17th day of January, April, July and October.
  
 #### Which platforms are supported by SapMachine
-A list of supported platforms is available at the SapMachine project wiki.
+* Linux x64
+* Linux ppc64le
+* Windows x64
+* MacOS x64
+* Up to SapMachine 15 and SapMachine 11.0.11 (released 4/2021) Linux ppc64 be (big endian) 
 
 #### Are SapMachine builds verified by the Java Compatibility Kit (JCK)
 Long-term support releases of SapMachine are all JCK verified. For short-term releases at least one platform, usually Linux x86 (64bit), is JCK verified. Further information about the process and a complete list of JCK-verified releases is available at the SapMachine project wiki.
