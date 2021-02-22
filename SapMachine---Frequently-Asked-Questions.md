@@ -1,0 +1,16 @@
+#### What is SapMachine?
+SapMachine is a build of the OpenJDK, maintained and supported by SAP. It provides a free and open source implementation of the Java Platform, Standard Edition (Java SE).
+
+#### What is the release roadmap and maintenance schedule of SapMachine?**
+SapMachine follows the release cadence of OpenJDK's long-running JDK project. The Project ships a feature release every six months according to a strict, time-based model.
+
+#### What is the process and schedule for security updates of SapMachine?
+SAP is a member of the OpenJDK Vulnerability Group a secure, private forum in which trusted members of the OpenJDK Community receive reports of vulnerabilities in OpenJDK code bases, review them, collaborate on fixing them, and coordinate the release of such fixes.
+
+Security updates for active SapMachine releases, also known as Critical Patch Updates (CPU), follow Oracles quarterly release cycle and are released on the Tuesday closest to the 17th day of January, April, July and October.
+ 
+#### Which platforms are supported by SapMachine
+A list of supported platforms is available at the SapMachine project wiki.
+
+#### Are SapMachine builds verified by the Java Compatibility Kit (JCK)
+Long-term support releases of SapMachine are all JCK verified. For short-term releases at least one platform, usually Linux x86 (64bit), is JCK verified. Further information about the process and a complete list of JCK-verified releases is available at the SapMachine project wiki.
