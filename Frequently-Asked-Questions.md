@@ -18,3 +18,6 @@ Security updates, also known as Critical Patch Updates (CPU), are released every
 
 ### Are SapMachine builds verified by the Java Compatibility Kit (JCK)?
 Yes, long-term support releases of SapMachine are all JCK verified. For short-term releases at least one platform, usually Linux x86 (64bit), is JCK verified. Further information about the process and a complete list of JCK-verified releases can be found on page [Certification and Java Compatibility](https://github.com/SAP/SapMachine/wiki/Certification-and-Java-Compatibility).
+
+### What are the differences between SapMachine and the OpenJDK?
+All known differences are listed in the article about "[[Differences between SapMachine and OpenJDK]]"
