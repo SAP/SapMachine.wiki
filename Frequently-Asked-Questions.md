@@ -15,7 +15,7 @@ Security updates, also known as Critical Patch Updates (CPU), are released every
 * MacOS x64
 * Linux x64
 * Linux ppc64le (little endian)
-* Linux ppc64be (big endian); only up to SapMachine 15 and SapMachine 11.0.11 (released 4/2021) 
+* Linux ppc64be (big endian); only up to SapMachine 15 and SapMachine 11.0.11 (released 04/2021) 
 
 ### Are SapMachine builds verified by the Java Compatibility Kit (JCK)?
 Yes, long-term support releases of SapMachine are all JCK verified. For short-term releases at least one platform, usually Linux x86 (64bit), is JCK verified. Further information about the process and a complete list of JCK-verified releases can be found on page [[Certification and Java Compatibility]].
