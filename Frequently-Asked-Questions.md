@@ -4,6 +4,7 @@
 4. [What platforms are supported by SapMachine?](#What-platforms-are-supported-by-SapMachine)
 5. [Are SapMachine builds verified by the Java Compatibility Kit (JCK)?](#Are-SapMachine-builds-verified-by-the-Java-Compatibility-Kit-JCK)
 6. [What are the differences between SapMachine and the OpenJDK?](#What-are-the-differences-between-SapMachine-and-the-OpenJDK)
+7. [Can SAP contribute patches/fixes to the OpenJDK?](#Can-SAP-contribute-patchesfixes-to-the-OpenJDK)
 
 ### What is SapMachine?
 SapMachine is a build of the OpenJDK, maintained and supported by SAP. It provides a free and open source implementation of the Java Platform, Standard Edition (Java SE).
@@ -30,5 +31,5 @@ Yes, long-term support releases of SapMachine are all JCK verified. For short-te
 ### What are the differences between SapMachine and the OpenJDK?
 All known differences are detailed in this [[article|Differences between SapMachine and OpenJDK]].
 
-### Can SAP contribute patches/fixes to the OpenJDK
+### Can SAP contribute patches/fixes to the OpenJDK?
 Yes. The SapMachine team is actively contributing to the OpenJDK. Team individuals are holding different project and group related roles, such as Project Leads, Reviewers and Committers. We contribute new features but also provide bug fixes and are maintainers of the JDK updates projects. 
