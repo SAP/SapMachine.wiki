@@ -32,4 +32,4 @@ Yes, long-term support releases of SapMachine are all JCK verified. For short-te
 All known differences are detailed in this [[article|Differences between SapMachine and OpenJDK]].
 
 ### Can SAP contribute patches/fixes to the OpenJDK?
-Yes. The SapMachine team is actively contributing to the OpenJDK. Team individuals are holding different project and group related roles, such as Project Leads, Reviewers and Committers. We contribute new features but also provide bug fixes and are maintainers of the JDK updates projects. 
+Yes. The SapMachine team is actively contributing to the OpenJDK. Team individuals are holding different project and group related roles, such as Project Lead, Reviewer or Committer. We contribute new features, but also provide bug fixes and are maintainers of the JDK updates projects. 
