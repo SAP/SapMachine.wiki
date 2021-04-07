@@ -2,7 +2,7 @@
 2. [What is the release roadmap and maintenance schedule of SapMachine?](#What-is-the-release-roadmap-and-maintenance-schedule-of-SapMachine)
 3. [What is the process and schedule for security updates of SapMachine?](#What-is-the-process-and-schedule-for-security-updates-of-SapMachine)
 4. [What platforms are supported by SapMachine?](#What-platforms-are-supported-by-SapMachine)
-5. [Are SapMachine builds verified by the Java Compatibility Kit (JCK)?](#Are-SapMachine-builds-verified-by-the-Java-Compatibility-Kit-(JCK))
+5. [Are SapMachine builds verified by the Java Compatibility Kit (JCK)?](#Are-SapMachine-builds-verified-by-the-Java-Compatibility-Kit-JCK)
 6. [What are the differences between SapMachine and the OpenJDK?](#What-are-the-differences-between-SapMachine-and-the-OpenJDK)
 
 ### What is SapMachine?
