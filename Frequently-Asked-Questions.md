@@ -1,3 +1,10 @@
+1. [What is SapMachine?](#what-is-sapmachine)
+2. [What is the release roadmap and maintenance schedule of SapMachine?](#What-is-the-release-roadmap-and-maintenance-schedule-of-SapMachine)
+3. [What is the process and schedule for security updates of SapMachine?](#What-is-the-process-and-schedule-for-security-updates-of-SapMachine)
+4. [What platforms are supported by SapMachine?](#What-platforms-are-supported-by-SapMachine)
+5. [Are SapMachine builds verified by the Java Compatibility Kit (JCK)?](Are-SapMachine-builds-verified-by-the-Java-Compatibility-Kit-(JCK))
+6. [What are the differences between SapMachine and the OpenJDK?](What-are-the-differences-between-SapMachine-and-the-OpenJDK)
+
 ### What is SapMachine?
 SapMachine is a build of the OpenJDK, maintained and supported by SAP. It provides a free and open source implementation of the Java Platform, Standard Edition (Java SE).
 Read this [nice article](https://jaxenter.com/sweet-sapmachine-openjdk-155938.html) if you want to know more about the team behind SapMachine, our development processes and how it all got started. 
