@@ -26,4 +26,4 @@ Behaviorial changes to stock OpenJDK *highlighted with italics*:
 Notes:
 - Avoiding core file creation with `CrashOnOutOfMemoryError` is intentional. `CrashOnOutOfMemoryError` is by default tuned to shut the VM down with a minimum of fuzz while still giving us a useful error report. If a core file is wanted for post analysis, specify `-XX:+CreateCoreDumpOnCrash`.
 - For thread creation errors, `xxxOnOutOfMemoryError` switches are handled before the JVMTI ResourceExhausted event is posted. This means that JVMTI agents monitoring this event (e.g. CloundFoundry's `jvmkill`) may *not* get invoked. This is intentional.
-- SapMachine has another flag, `ExitVMOnOutOfMemoryError` (note the "VM" in the name, not to be confused with `ExitOnOutOfMemoryError`) which only exists for backward compatibility reasons with SAP internal products. It is functionally identical to `CrashOnOutOfMemoryError`.
+- The SapMachine-specific flag `ExitVMOnOutOfMemoryError` (note the "VM" in the name, not to be confused with `ExitOnOutOfMemoryError`) is an alias to `CrashOnOutOfMemoryError` and provided for backward compatibility reasons.
