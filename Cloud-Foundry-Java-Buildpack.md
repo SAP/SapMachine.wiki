@@ -15,7 +15,7 @@ or even specifying a concrete version, using the [version syntax](https://github
 ```
   env:
       JBP_CONFIG_COMPONENTS: '{jres: ["JavaBuildpack::Jre::SapMachineJRE"]}'
-      JBP_CONFIG_SAP_MACHINE_JRE: '{ jre: { version: 12.+ } }'
+      JBP_CONFIG_SAP_MACHINE_JRE: '{ jre: { version: 16.+ } }'
 ```
 
 For more detailed instructions pleases check out the CF [documentation](https://github.com/cloudfoundry/java-buildpack/blob/master/docs/jre-sap_machine_jre.md).
