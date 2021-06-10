@@ -1,6 +1,6 @@
 Handling of `ExitOnOutOfMemoryError`, `CrashOnOutOfMemoryError`, `OnOutOfMemoryError` and `HeapDumpOnOutOfMemoryError` in SapMachine differs from upstream OpenJDK.
 
-The switches, with behaviorial changes to stock OpenJDK *highlighted with italics*:
+Behaviorial changes to stock OpenJDK *highlighted with italics*:
 
 - `ExitOnOutOfMemoryError`
    - *also works for thread exhaustion OOMs*
