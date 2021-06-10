@@ -18,7 +18,7 @@ Behaviorial changes to stock OpenJDK *highlighted with italics*:
    - *prints stack to stdout*
    - generates heap dump
 - `OnOutOfMemoryError=command`
-   - *also works for thread exhaustion OOMs (note however that whatever resource exhaustion causes thread creation errors may very well cause the subsequent fork for `command` to fail as well)*
+   - *also works for thread exhaustion OOMs (but note that whatever resource exhaustion caused thread creation errors may cause the subsequent fork for `command` to fail as well)*
    - *prints stack to stdout*
    - invokes the given command
 
