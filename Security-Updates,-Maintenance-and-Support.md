@@ -6,11 +6,10 @@ OpenJDK provides a new feature release every six months, and a maintenance/secur
 
 In addition, every three years one feature release will be designated as the Long Term Supported (LTS) release. We will support LTS releases for at least four years. This assurance will allow you to stay on a well-defined code stream, and give you time to migrate to the next, new, stable, LTS release when it becomes available. 
 
-Based upon this roadmap, and starting with Java 10:
+The following table lists the lifecycle dates of the current SapMachine releases:
 
 | Release    | First Availability | End of Life |
 |------------|--------------------|-------------|
-| SapMachine 10 | 03/2018 | 09/2018 |
 | SapMachine 11 (LTS) | 09/2018 | 09/2022 |
 | SapMachine 12 | 03/2019 | 09/2019 |
 | SapMachine 13 | 09/2019 | 03/2020 |
@@ -18,7 +17,8 @@ Based upon this roadmap, and starting with Java 10:
 | SapMachine 15 | 09/2020 | 03/2021 |
 | SapMachine 16 | 03/2021 | 09/2021 |
 | SapMachine 17 (LTS) | 09/2021 | 09/2025 |
+| SapMachine 18 | 03/2022 | 09/2022 |
 | ...           | ...     | ...     |
 
 SapMachine supports the following platforms: linux x64, linux ppc64le, windows x64, macOS x64.
-Up to SapMachine 15 and SapMachine 11.0.11 (released 4/2021) linux ppc64 be (big endian) is supported. 
+Up to SapMachine 16 and SapMachine 11.0.12 (to be released 7/2021) linux ppc64 be (big endian) is supported. 
