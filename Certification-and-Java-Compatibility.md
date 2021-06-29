@@ -10,11 +10,10 @@ SapMachine 11:
 * ppc64le     / RHEL 7.3
 * ppc64       / SLES 11.04
 
-## Short-term Support (STS) Releases:
+## Archived Releases:
 SapMachine 13:
 * x86 (64bit) / Ubuntu 18.04
 
-## Archived Releases:
 SapMachine 12:
 * x86 (64bit) / Ubuntu 18.04
 
