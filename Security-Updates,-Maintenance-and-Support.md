@@ -8,7 +8,7 @@ In addition, every three years one feature release will be designated as the Lon
 
 The following table lists the lifecycle dates of the current SapMachine releases:
 
-| Release    | First Availability | End of Life |
+| Release    | General Availability | End of Life |
 |------------|--------------------|-------------|
 | SapMachine 11 (LTS) | 09/2018 | 09/2022 |
 | SapMachine 12 | 03/2019 | 09/2019 |
