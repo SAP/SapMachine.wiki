@@ -70,5 +70,6 @@ The following listing shows the differences in the Java system properties betwee
 
 * SapMachine has Vitals: https://bugs.openjdk.java.net/browse/JDK-8212618[8212618: A low-cost, always on statistical value history]. Since 11.0.3 / 12.
 
-* SapMachine handles `xxxOnOutOfMemoryError` switches differently than stock OpenJDK to be more useful in cloud scenarios. For details, see https://github.com/SAP/SapMachine/wiki/Handling-of-XXXOnOutOfMemoryError-switches-in-the-SapMachine[Handling of XXXOnOutOfMemoryError switches in the SapMachine
-]. Since **tbd**
+* SapMachine handles `xxxOnOutOfMemoryError` switches differently than stock OpenJDK to be more useful in cloud scenarios. For details, see https://github.com/SAP/SapMachine/wiki/Handling-of-XXXOnOutOfMemoryError-switches-in-the-SapMachine[Handling of XXXOnOutOfMemoryError switches in the SapMachine]. Since 11.0.12 / 16.0.2.
+
+* SapMachine prints all flags in hs_err files, not just the default ones. Comments are omitted, though. Since 11.0.13 / 17.0.1.
