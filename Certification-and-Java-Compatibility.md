@@ -1,6 +1,9 @@
 SapMachine releases listed here, have all passed the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). See also further information about [[security updates and maintenance & support cycles|Security-Updates,-Maintenance-and-Support]].
 
 ## Long-term Support (LTS) Releases:
+SapMachine 17:
+* ppc64le     / SLES 15
+
 SapMachine 11:
 * x86 (64bit) / Ubuntu 14.04
 * x86 (64bit) / macOS 10.14
