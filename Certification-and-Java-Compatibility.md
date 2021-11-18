@@ -2,6 +2,7 @@ SapMachine releases listed here, have all passed the [Java Compatibility Kit (JC
 
 ## Long-term Support (LTS) Releases:
 SapMachine 17:
+* x86 (64bit) / Ubuntu 20.04
 * x86 (64bit) / RHEL 8.5
 * ppc64le     / SLES 15
 
