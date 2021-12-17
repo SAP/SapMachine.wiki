@@ -5,15 +5,20 @@ This page lists features of SapMachine that were crafted by SAP to enhance the e
 ## Memory Management
 
 ### Metaspace
-
-The Metaspace memory region contains metadata for loaded java classes. It can get abnormally large and is a common cause for high memory footprint and Java OOMs, especially when running programs with many class loaders (e.g. JEE), lots of reflection or lambdas.
+The Metaspace memory region contains metadata for loaded Java classes. It may cause an abnormally high memory footprint when using many class loaders, lots of class unloading, reflection, or lambdas.
  
-SAP did significant work in improving the Metaspace allocator. We greatly reduced its memory footprint and made it more predictable. Additionally, we contributed a large number of smaller fixes and improvements.
+SAP improved the Metaspace allocator significantly over the years, reducing its memory footprint, making it more predictable and easier to monitor. The work culminated in a complete rewrite of the Metaspace with JDK 16. This work went under the flag of [JEP 387 "Elastic Metaspace"](https://openjdk.java.net/jeps/387).
+
+Individual patches are too numerous to count, but two significant milestones stick out:
 
 |    | OpenJDK | SapMachine |
 | --- | --- | --- |
 | [8198423: Improve metaspace chunk allocation](https://bugs.openjdk.java.net/browse/JDK-8198423) | **11** | **11** |
+| [8251158: Implementation of JEP 387: Elastic Metaspace](https://bugs.openjdk.java.net/browse/JDK-8251158) | **16** | **16** |
 
+Publications:
+- [JEP 387 “Elastic Metaspace”](https://blogs.sap.com/2021/07/16/jep-387-elastic-metaspace-a-new-classroom-for-the-java-virtual-machine/)
+- [Ein neues Klassenzimmer (Java Magazin 7/21, German)](https://entwickler.de/java/ein-neues-klassenzimmer)
 ### Java in Containers
 
 Applications run in Containers or the Cloud need to be optimized for small footprint.
