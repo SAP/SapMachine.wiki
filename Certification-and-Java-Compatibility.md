@@ -5,6 +5,7 @@ SapMachine 17:
 * x86 (64bit) / Ubuntu 20.04
 * x86 (64bit) / RHEL 8.5
 * x86 (64bit) / SLES 15
+* x86 (64bit) / Windows Server 2022
 * ppc64le     / SLES 15
 
 SapMachine 11:
