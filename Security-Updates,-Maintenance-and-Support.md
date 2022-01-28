@@ -11,11 +11,6 @@ The following table lists the lifecycle dates of the current and some upcoming S
 | Release    | General Availability | End of Life |
 |------------|--------------------|-------------|
 | SapMachine 11 (LTS) | 09/2018 | 09/2023 |
-| SapMachine 12 | 03/2019 | 09/2019 |
-| SapMachine 13 | 09/2019 | 03/2020 |
-| SapMachine 14 | 03/2020 | 09/2020 |
-| SapMachine 15 | 09/2020 | 03/2021 |
-| SapMachine 16 | 03/2021 | 09/2021 |
 | SapMachine 17 (LTS) | 09/2021 | 09/2026 |
 | SapMachine 18 | 03/2022 | 09/2022 |
 | SapMachine 19 | 09/2022 | 03/2023 |
@@ -23,6 +18,15 @@ The following table lists the lifecycle dates of the current and some upcoming S
 | SapMachine 21 (LTS) | 09/2023 | tbd |
 | ...           | ...     | ...     |
 
-SapMachine supports the following platforms: linux x64, linux ppc64le, windows x64, macOS x64.
-Up to SapMachine 16 and SapMachine 11.0.12 (released 7/2021) linux ppc64 be (big endian) is supported.
-Starting with SapMachine 17, macOS aarch64 is supported. 
+SapMachine supports the following platforms: linux x64, linux ppc64le, windows x64, macOS x64, macOS arm64 (since SapMachine 17).
+Up to SapMachine 16 and SapMachine 11.0.12 (released 7/2021) linux ppc64 be (big endian) was supported.
+
+This table contains an overview of releases that are out of support:
+
+| Release    | General Availability | End of Life |
+|------------|--------------------|-------------|
+| SapMachine 12 | 03/2019 | 09/2019 |
+| SapMachine 13 | 09/2019 | 03/2020 |
+| SapMachine 14 | 03/2020 | 09/2020 |
+| SapMachine 15 | 09/2020 | 03/2021 |
+| SapMachine 16 | 03/2021 | 09/2021 |
