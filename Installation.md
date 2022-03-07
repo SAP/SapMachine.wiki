@@ -13,6 +13,7 @@
 
 You might want to use our `.deb` packages if you're on Debian or Ubuntu:
 ```
+apt-get update
 sudo bash
 
 apt-get install -y --no-install-recommends wget ca-certificates gnupg2
@@ -26,7 +27,7 @@ gpgconf --kill all && rm -rf "$GNUPGHOME"
 echo "deb http://dist.sapmachine.io/debian/amd64/ ./" > /etc/apt/sources.list.d/sapmachine.list
 
 apt-get update
-apt-get install sapmachine-11-jdk
+apt-get install sapmachine-17-jdk
 ```
 
 On RPM based systems you can use our `.rpm` packages.
@@ -38,9 +39,9 @@ sudo bash
 
 dnf -y install ca-certificates curl
 
-curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4/sapmachine-jdk-11.0.4-1.x86_64.rpm
+curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.2/sapmachine-jdk-17.0.2-1.x86_64.rpm
 
-dnf -y install sapmachine-jdk-11.0.4-1.x86_64.rpm
+dnf -y install sapmachine-jdk-17.0.2-1.x86_64.rpm
 ```
 
 #### CentOS
@@ -50,9 +51,9 @@ sudo bash
 
 yum -y install ca-certificates curl
 
-curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4/sapmachine-jdk-11.0.4-1.x86_64.rpm
+curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.2/sapmachine-jdk-17.0.2-1.x86_64.rpm
 
-yum -y install sapmachine-jdk-11.0.4-1.x86_64.rpm
+yum -y install sapmachine-jdk-17.0.2-1.x86_64.rpm
 ```
 
 #### OpenSUSE
@@ -62,9 +63,9 @@ sudo bash
 
 zypper -n install ca-certificates curl
 
-curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-11.0.4/sapmachine-jdk-11.0.4-1.x86_64.rpm
+curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.2/sapmachine-jdk-17.0.2-1.x86_64.rpm
 
-zypper -n --no-gpg-checks install ./sapmachine-jdk-11.0.4-1.x86_64.rpm
+zypper -n --no-gpg-checks install ./sapmachine-jdk-17.0.2-1.x86_64.rpm
 ```
 
 
