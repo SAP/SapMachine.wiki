@@ -37,5 +37,5 @@ All known differences are detailed in this [[article|Differences between SapMach
 Yes. The SapMachine team is actively contributing to the OpenJDK. Team individuals are holding different project and group related roles, such as Project Lead, Reviewer or Committer. We contribute new features, but also provide bug fixes and are maintainers of the JDK updates projects. 
 
 ### Where can I find SapMachine Debug Symbols? 
-SapMachine debug symbols are available as a separate download archive in the release section (e.g. for SapMachine 18.0.1.1 on Linux-x64 the correct archive would be [sapmachine-jdk-18.0.1.1_linux-x64_bin-symbols.tar.gz](https://github.com/SAP/SapMachine/releases/download/sapmachine-18.0.1.1/sapmachine-jdk-18.0.1.1_linux-x64_bin-symbols.tar.gz)).
+SapMachine debug symbols are available as a separate download archive in the release section (e.g. for `SapMachine 18.0.1.1` on Linux-x64 the correct archive would be [sapmachine-jdk-18.0.1.1_linux-x64_bin-symbols.tar.gz](https://github.com/SAP/SapMachine/releases/download/sapmachine-18.0.1.1/sapmachine-jdk-18.0.1.1_linux-x64_bin-symbols.tar.gz)).
 Download the archive matching your architecture, extract it and copy the contents of the `bin` and `lib` folder to the same directory in the root directory of your SapMachine installation. 
