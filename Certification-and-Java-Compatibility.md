@@ -7,7 +7,7 @@ SapMachine 17:
 * x86 (64bit) / SLES 15
 * x86 (64bit) / Windows Server 2022
 * ppc64le     / SLES 15
-* AArch64     / macOS 11.6	
+* aarch64     / macOS 11.6	
 
 SapMachine 11:
 * x86 (64bit) / Ubuntu 14.04
