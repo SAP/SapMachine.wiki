@@ -9,15 +9,23 @@ The thresholds are staggered at 66%, 75%, and 90% of a maximum *X*. Per default,
  - For non-containerized VMs, half of the total physical memory of the host. 
 The user can override *X* with any arbitrary value with option `-XX:HiMemReportMax=<X>`
 
+----
+
+![](http://cr.openjdk.java.net/~stuefe/other/Vitals-HiMemRep/himemrep-1-normal.png)
+
+----
+
 ## What is reported
 
 The HiMemReport base report contains VM arguments, SapMachine Vitals, and NMT (for the latter, NMT has to be enabled with `-XX:NativeMemoryTracking=summary` or `=detail`). 
 
 In addition to the base report, the user can specify one or more arbitrary jcmds with `-XX:HiMemReportExec=<command>`. These jcmds will run after the base report was generated. Typical examples could be `VM.info`, `VM.metaspace` or `GC.heap_dump`.
 
-## Where it is reported
+## Where are the reports
 
-By default, all reports - base report and jcmd output - get written to stderr. With `-XX:HiMemReportDir=<directory>`, the user can specify a directory into which reports are redirected instead. In that case the base report is named `sapmachine_himemalert_pid<pid>_<timestamp>.log`. Output from additional jcmds is written into separate files as `<command>_<pid>_<timestamp>.(out|err)`.
+By default, all reports - base report and jcmd output - get written to **stderr**.
+
+The user can specify a directory into which reports are written instead (`-XX:HiMemReportDir=<directory>`). In that case the base report is named `sapmachine_himemalert_pid<pid>_<timestamp>.log`. Output from additional jcmds is written into separate files as `<command>_<pid>_<timestamp>.(out|err)`.
 
 Example for `-XX:HiMemReportDir=/tmp/himem "-XX:HiMemReportExec=VM.info;VM.flags -all"`:
 
