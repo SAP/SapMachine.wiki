@@ -13,11 +13,11 @@ The user can override *X* with any arbitrary value with option `-XX:HiMemReportM
 
 The HiMemReport base report contains VM arguments, SapMachine Vitals, and NMT (for the latter, NMT has to be enabled with `-XX:NativeMemoryTracking=summary` or `=detail`). 
 
-In addition to the base report, the user can specify arbitrary jcmds with `-`XX:HiMemReportExec=command[;command...]`. These jcmds will run after the base report was generated. Typical examples could be `VM.info`, `VM.metaspace` or `GC.heap_dump`.
+In addition to the base report, the user can specify one or more arbitrary jcmds with `-XX:HiMemReportExec=<command>`. These jcmds will run after the base report was generated. Typical examples could be `VM.info`, `VM.metaspace` or `GC.heap_dump`.
 
 ## Where it is reported
 
-By default, all reports - base report and output from optional jcmds - get written to stderr. With `-XX:HiMemReportDir=<directory>`, the user can specify a directory into which reports are redirected instead. In that case the base report is named `<report directory>/sapmachine_himemalert_pid<pid>_<timestamp>.log`. Output from additional jcmds is written into separate files as `<report directory>/<command>_<pid>_<timestamp>.(out|err)`.
+By default, all reports - base report and jcmd output - get written to stderr. With `-XX:HiMemReportDir=<directory>`, the user can specify a directory into which reports are redirected instead. In that case the base report is named `sapmachine_himemalert_pid<pid>_<timestamp>.log`. Output from additional jcmds is written into separate files as `<command>_<pid>_<timestamp>.(out|err)`.
 
 Example for `-XX:HiMemReportDir=/tmp/himem "-XX:HiMemReportExec=VM.info;VM.flags -all"`:
 
@@ -35,9 +35,9 @@ drwxrwxrwt 26 root   root   36864 Jun 17 15:56 ..
 
 ## Specifying additional jcmds
 
-Use `-XX:HiMemReportExec` to specify additional jcmds to run after the base report. Multiple commands are separated with semicolons (`;`). Commands can contain arguments. May sure to quote the argument correctly on the command line.
+Use `-XX:HiMemReportExec` to specify additional jcmds to run after the base report. Multiple commands are separated with semicolons (`;`). Commands can contain arguments. May sure to quote the argument correctly on the command line. See below for usage examples.
 
-A special case is "GC.heap_dump". If specified as a jcmd to run, and if arguments are omitted, it will write the dump file as `GC.heap_dump_pid<pid>_<timestamp>.dump` into the report directory or the current working directory if the user did not specify a report directory. 
+A special case is `GC.heap_dump`. If specified as a jcmd to run, and if arguments are omitted, it will write the dump file as `GC.heap_dump_pid<pid>_<timestamp>.dump` into the report directory or the current working directory if the user did not specify a report directory.
 
 ## Reference
 
