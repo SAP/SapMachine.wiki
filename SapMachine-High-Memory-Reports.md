@@ -60,23 +60,21 @@ specify one or more commands to run
 
 ## Examples:
 
-### `java -XX:+HiMemReport`
+`java -XX:+HiMemReport`
 
-If Rss+Swap reaches 66/75/90% of the "natural" limit (container limit or 1/2 total physical memory), write a report to stderr.
+If Rss+Swap reaches 66%, 75% or 90% of the "natural" limit (container limit or 1/2 total physical memory), write a report to stderr.
 
-### `java -XX:+HiMemReport -XX:HiMemReportExec=VM.info`
+`java -XX:+HiMemReport -XX:HiMemReportExec=VM.info`
 
 Like before, but also execute `jcmd VM.info` and write its output to stderr.
 
-### `java -XX:+HiMemReport -XX:HiMemReportDir=himem-reports -XX:HiMemReportMax=8g`
+`java -XX:+HiMemReport -XX:HiMemReportDir=himem-reports -XX:HiMemReportMax=8g`
 
-If Rss+Swap reach 66/75/90% of 8gb (so, 5.28GB, 6GB or 7.2GB), write reports to `./himem-reports-2/sapmachine_himemalert_pid<pid>_<timestamp>.log` 
+If Rss+Swap reach 66%, 75% or 90% of 8gb (which would be 5.28GB, 6GB or 7.2GB), write reports to `./himem-reports-2/sapmachine_himemalert_pid<pid>_<timestamp>.log` 
 
-### `java -XX:+HiMemReport -XX:HiMemReportDir=himem-reports '-XX:HiMemReportExec=VM.info;VM.flags -all;GC.heap_dump'`
+`java -XX:+HiMemReport -XX:HiMemReportDir=himem-reports '-XX:HiMemReportExec=VM.info;VM.flags -all;GC.heap_dump'`
 
-If Rss+Swap reach 66/75/90% of either container limit or 1/2 total physical memory, write reports to `./himem-reports-2/sapmachine_himemalert_pid<pid>_<timestamp>.log` 
-
-In addition:
+Write reports to `./himem-reports-2/sapmachine_himemalert_pid<pid>_<timestamp>.log`. In addition:
 - run `jcmd VM.info` on the VM and write the output to `./himem-reports-2/VM.info_pid<pid>_<timestamp>.out`.
 - run `jcmd VM.flags -all` on the VM and write the output to `./himem-reports-2/VM.flags_pid<pid>_<timestamp>.out`.
 - run `jcmd GC.heap_dump` on the VM and write the heap dump to `./himem-reports-2/GC.heap_dump_pid<pid>_<timestamp>.dump`.
