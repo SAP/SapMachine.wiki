@@ -1,4 +1,4 @@
-**SapMachine High Memory Reports** - HiMemReport - is a VM-internal facility that generates reports in low-memory situations. It only exists in SapMachine and SAP JVM (for now; we may still contribute it upstream).
+**SapMachine High Memory Reports** - HiMemReport - is a VM-internal facility that generates reports in low-memory situations. It only exists in SapMachine (for now, we may still contribute it upstream).
 
 High Memory Reports are enabled with `-XX:+HiMemReport`.
 
@@ -19,13 +19,11 @@ The user can override *X* with any arbitrary value with option `-XX:HiMemReportM
 
 The HiMemReport base report contains VM arguments, SapMachine Vitals, and NMT (for the latter, NMT has to be enabled with `-XX:NativeMemoryTracking=summary` or `=detail`). 
 
-In addition to the base report, the user can specify one or more arbitrary jcmds with `-XX:HiMemReportExec=<command>`. These jcmds will run after the base report was generated. Typical examples could be `VM.info`, `VM.metaspace` or `GC.heap_dump`.
+In addition to the base report, the user can specify one or more arbitrary jcmds with `-XX:HiMemReportExec=<command>`. These jcmds will run after the base report is generated. Typical examples could be `VM.info`, `VM.metaspace` or `GC.heap_dump`.
 
 ## Where are the reports
 
-By default, all reports - base report and jcmd output - get written to **stderr**.
-
-The user can specify a directory into which reports are written instead (`-XX:HiMemReportDir=<directory>`). In that case the base report is named `sapmachine_himemalert_pid<pid>_<timestamp>.log`. Output from additional jcmds is written into separate files as `<command>_<pid>_<timestamp>.(out|err)`.
+All reports - base report and jcmd output - get written to **stderr** by default. However, the user can specify a directory into which reports are written instead (`-XX:HiMemReportDir=<directory>`). In that case the base report is named `sapmachine_himemalert_pid<pid>_<timestamp>.log`. Output from additional jcmds is written into separate files as `<command>_<pid>_<timestamp>.(out|err)`.
 
 Example for `-XX:HiMemReportDir=/tmp/himem "-XX:HiMemReportExec=VM.info;VM.flags -all"`:
 
@@ -43,9 +41,9 @@ drwxrwxrwt 26 root   root   36864 Jun 17 15:56 ..
 
 ## Specifying additional jcmds
 
-Use `-XX:HiMemReportExec` to specify additional jcmds to run after the base report. Multiple commands are separated with semicolons (`;`). Commands can contain arguments. May sure to quote the argument correctly on the command line. See below for usage examples.
+Use `-XX:HiMemReportExec` to specify additional jcmds to run after the base report. Multiple commands are separated with semicolons (`;`). Commands can contain arguments (make sure to use correct quoting in bash). See below for usage examples.
 
-A special case is `GC.heap_dump`. If specified as a jcmd to run, and if arguments are omitted, it will write the dump file as `GC.heap_dump_pid<pid>_<timestamp>.dump` into the report directory or the current working directory if the user did not specify a report directory.
+A particular case is `GC.heap_dump`. If specified as a jcmd to run, and if arguments are omitted, it will write the dump file as `GC.heap_dump_pid<pid>_<timestamp>.dump` into the report directory or the current working directory if the user did not specify a report directory.
 
 ## Reference
 
@@ -66,11 +64,13 @@ If Rss+Swap reaches 66%, 75% or 90% of the "natural" limit (container limit or 1
 
 `java -XX:+HiMemReport -XX:HiMemReportExec=VM.info`
 
-Like before, but also execute `jcmd VM.info` and write its output to stderr.
+If Rss+Swap reaches 66%, 75% or 90% of the "natural" limit: 
+write a report to stderr.
+execute `jcmd VM.info` and write its output to stderr.
 
 `java -XX:+HiMemReport -XX:HiMemReportDir=himem-reports -XX:HiMemReportMax=8g`
 
-If Rss+Swap reach 66%, 75% or 90% of 8gb (which would be 5.28GB, 6GB or 7.2GB), write reports to `./himem-reports-2/sapmachine_himemalert_pid<pid>_<timestamp>.log` 
+If Rss+Swap reach 66%, 75% or 90% of 8gb (which would be 5.28GB, 6GB or 7.2GB), write report to `./himem-reports-2/sapmachine_himemalert_pid<pid>_<timestamp>.log` 
 
 `java -XX:+HiMemReport -XX:HiMemReportDir=himem-reports '-XX:HiMemReportExec=VM.info;VM.flags -all;GC.heap_dump'`
 
@@ -84,17 +84,17 @@ Write reports to `./himem-reports-2/sapmachine_himemalert_pid<pid>_<timestamp>.l
 
 ### Spike recognition
 
-If VM footprint recovers, the high memory reporting is reset, but only after a grace period of five minutes. Each report will contain a "spike number", which is the number of times the VM recovered from earlier spikes.
+If the VM footprint recovers, the high memory reporting is reset, but only after a grace period of five minutes. Each report will contain a "spike number", the number of times the VM recovered from earlier spikes.
 
-After a fixed number of resets, high memory reporting will be disabled. This prevents flooding the disk with high memory reports.
+After a fixed number of resets, high memory reporting will be disabled to prevent flooding the disk with high memory reports.
 
 ### jcmd execution
 
-`-XX:HiMemReportExec` jcmds are spawned as sub-processes (the VM calls `jcmd <pid> <command>` on itself). The reporter uses posix_spawn() for this, which should be using `vfork()` or `clone()`. So it should be cheap, low-memory friendly. Still, both the process of forking and the command itself need memory and, therefore, may misfunction in low-memory scenarios.
+`-XX:HiMemReportExec` jcmds are spawned as sub-processes (the VM calls `jcmd <pid> <command>` on itself). The reporter uses posix_spawn() for this, which should be using `vfork()` or `clone()`. So it should be cheap, low-memory friendly. Still, both the process of forking and jcmd need memory and may misfunction in low-memory scenarios.
 
 
-## Trouble Shooting
+## Troubleshooting
 
 ### I don't see the full report. Output from one or more jcmds is missing.
 
-Did the VM process live long enough to generate these reports? For example, the VM may have been killed by the OOM killer, or it may have ended naturally, or the enclosing container may have been stopped.
+The VM process may have ended before generating all reports. For example, the OOM-killer may have killed it, it may have ended naturally, or the enclosing container may have been stopped.
