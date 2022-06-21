@@ -1,14 +1,14 @@
 # SapMachine Vitals
 
-**SapMachine Vitals** are a monitoring facility inside SapMachine and SAPJVM. It keeps a long-term log of System- and VM metrics considered vital (hence the name).
+**SapMachine Vitals** is a monitoring facility for the SapMachine. It keeps a long-term log of system- and VM metrics considered vital (hence the name).
 
 ## How it works
 
-Vitals periodically poll the VM and the operating system for important ("vital") data. Per default, this happens every ten seconds.
+Vitals periodically poll the VM and the operating system for essential ("vital") data. Per default, this happens every ten seconds.
 
 These data samples are kept in a short-term high-resolution buffer for an hour; after that period, they are downsampled to a long-term low-resolution buffer that spans ten days.
 
-The Vitals are very frugal in terms of memory and cpu-costs. Therefore, they are enabled in the SapMachine and the SAP JVM by default.
+The Vitals are very frugal in terms of memory and CPU costs. Therefore, they are enabled in the SapMachine by default.
 
 ## How reports look like:
 
@@ -83,7 +83,7 @@ The Vitals are very frugal in terms of memory and cpu-costs. Therefore, they are
 (Vitals version 220600, pid: 18158)
 
 Last 60 minutes:
-                      -----------------------------------system----------------------------------- -----------------------------process----------------------------- -----------------------------------jvm------------------------------------
+                      -----------------------------------system ----------------------------------- -----------------------------process----------------------------- -----------------------------------jvm------------------------------------
                                                                 ------cpu------ ------cgroup------       --------rss---------      --cheap-- -cpu- -----io------     --heap--- ---------meta----------      ---jthr--- --cldg-- ------cls------
                       avail comm  crt swap si so p   t    tr tb us sy id  st gu lim slim usg  kusg virt  all   anon file shm  swdo usd  free us sy of  rd   wr   thr comm used comm used csc  csu gctr code num nd cr  num anon num   ld    uld 
 2022-06-17 17:04:43   56,0g 17,6g  52   0k  0  0 570 1683  2  0  6  0  93  0  0          9,3g 247m 14,3g  1,8g 1,8g  58m 100k   0k 138m 392m  6  0 135   6m  38m  94 1,1g 517m 120m 117m  14m 13m 199m  66m  47 27   8 631  376 21456    10   0 
@@ -112,13 +112,13 @@ Last 60 minutes:
 
 ## How to obtain reports
 
-Vitals can be obtained with `jcmd <pid> VM.vitals`. This command has a number of options:
+Vitals can be obtained with `jcmd <pid> VM.vitals`. This command has several options:
 
 - output the report in csv form for use in spreadsheets: `jcmd <pid> VM.vitals csv`
-- by default, values are printed in human readable form. One can specify the unit explicitly: `jcmd <pid> VM.vitals scale=M`
-- by default, values are printed newest-to-oldest. Print order can be reversed, which often makes sense for csv reports: `jcmd <pid> VM.vitals reverse csv`
+- by default, values are printed in human-readable form. One can specify the unit explicitly: `jcmd <pid> VM.vitals scale=M`
+- by default, values are printed newest-to-oldest. Print order can be reversed, which often makes sense for CSV reports: `jcmd <pid> VM.vitals reverse CSV
 
-Vitals can also be obtained with the command line options `-XX:+PrintVitalsAtExit` or `-XX:+DumpVitalsAtExit`. These will cause the VM to print the Vitals to stdout or to a file before the VM shuts down. This is a convenient way to get a report of metrics ("poor mans flight recorder") at the end of a java program, especially if the program has a very show run time. With `-XX:+DumpVitalsAtExit`, the file name can be overridden with `-XX:VitalsFile=<filename>`
+The user can obtained also via command-line options `-XX:+PrintVitalsAtExit` or `-XX:+DumpVitalsAtExit`. These will cause the VM to print the Vitals to stdout or a file before the VM shuts down. These switches are a convenient way to get metrics at the end of a java program, especially if the program has a very show run time  ("poor man's flight recorder"). With `-XX:+DumpVitalsAtExit`, the file name can be overridden with `-XX:VitalsFile=<filename>`
 
 Finally, Vitals are printed as part of error reports (`hs_err_<pid>.log`).
 
@@ -135,9 +135,9 @@ Finally, Vitals are printed as part of error reports (`hs_err_<pid>.log`).
 
 ## How to read this report
 
-Vitals are a developer tool, mainly aimed to hotspot devs and support people; interpreting the values correctly requires solid OS- and JVM-knowledge (especially for memory management). Be careful what conclusions you draw from these numbers; this is a sharp tool.
+Vitals are a developer tool, mainly aimed at hotspot devs and support people; interpreting the values requires solid OS- and JVM knowledge (especially for memory management). Be careful what conclusions you draw from these numbers; this is a sharp tool.
 
-The metrics are a selection of values which turned out to be useful for our support, hence heavily biased toward the typical problems plaguing our customers. Often these are high memory pressure scenarios, often caused by abnormal native memory usage.
+The metrics contain metrics needed for our support, hence heavily biased toward the typical problems plaguing our customers. Frequently these are high memory pressure scenarios; therefore, metrics include many memory data.
 
 The columns are grouped into three (Linux) categories: "system" (host- or container-global values), "process" (process-local values) and "jvm". The Legend shown is pretty self-explanatory, but here are some of the most important columns:
 
@@ -146,32 +146,33 @@ The columns are grouped into three (Linux) categories: "system" (host- or contai
 | Column  | Notes |
 | ------------- | ------------- |
 | heap-comm, heap-used | Java Heap Size, committed and used |
-| meta-comm, meta-used | Total Metaspace size, committed and used. Note that this includes both Class space (if active) as well as non-class metaspace. As a rule of thumb, any value up to about 5-10KB per loaded class is okay. You can see the number of loaded classes in this table (column `cls-num`). Memory sizes higher than ~10KB per class may hint at excessive metaspace fragmentation. |
+| meta-comm, meta-used | Total Metaspace size, committed and used. Note that this includes both Class space (if active) as well as non-class metaspace. As a rule of thumb, any value up to about 5-10KB per loaded class is okay. You can see the number of loaded classes in this table (column `cls-num`). Memory sizes larger than ~10KB per class may hint at excessive metaspace fragmentation. |
 | meta-csc, meta-csu | This is the portion of metaspace reserved for class space. This seldom is a problem. |
-| meta-gctr | Metaspace GC threshold. Often misunderstood: this is just a number; a threshold, if committed total metaspace grows and reaches this threshold, before allowing further grow, the VM will attempt a GC to clean out unloadable class loaders. This is affected by the VM parameter `-XX:MetaspaceSize`, which is very badly named - its not a size, just the initial value of the Metaspace GC threshold. |
+| meta-gctr | Metaspace GC threshold. Often misunderstood: this is just a number. If committed total metaspace grows beyond this threshold, the VM will attempt a GC to clean out class loaders before allowing further metaspace growth. The badly misnamed VM parameter `-XX:MetaspaceSize` sets the initial value of the Metaspace GC threshold. |
 | code | Committed code cache. |
-| nmt-mlc | How much NMT thinks the VM did malloc(3). This is just usage from within the hotspot, and just user payload sizes. Real C-heap usage may be a lot larger. |
+| nmt-mlc | How much NMT thinks the VM did malloc(3). Only shows usage from within the hotspot, and only user payload sizes. It leaves out non-hotspot usage from other libraries and C-heap overhead. See also column `cheap-usd` |
 | nmt-map | How much NMT thinks the VM did mmap(3) (committed). Includes committed portions of large areas like the java heap, code cache, and metaspace. |
-| nmt-gc | How much the VM allocated for heap-releated side structures (e.g. remembered Set or card table). This is GC-related overhead; typically in relation to the java heap size. |
+| nmt-gc | How much the VM allocated for heap-related side structures (e.g. remembered set or card table). |
 | nmt-oth | A high value here may indicate excessive DirectByteBuffer allocations. |
-| jthr-num | Number of java threads. |
+| jthr-num | number of java threads. |
 | jthr-nd | Number of non-demon java threads. |
 | jthr-cr | How many java threads were created since the last data sample (per default, in the last ten seconds). |
-| jthr-st | Total committed size of java thread stacks. Handle with care. This depends on how NMT interprets thread stacks, which is a JDK-version dependend implementation detail. |
-| cldg-num | Number of CLD structures; roughly translates to number of class loaders (including loaders created due to reflection inflation, and for JDK<16 hidden loaders caused by Lambdas). |
+| jthr-st | Total committed size of java thread stacks. |
+| cldg-num | Number of CLD structures; roughly translates to the number of class loaders (including loaders created due to reflection inflation, and for JDK<16 hidden loaders caused by Lambdas). |
 | cls-num | Total number of classes |
-| cls-ld, cls-uld | Number of classes loaded/unloaded in the last ten seconds. High load-unload churns may increase Metaspace fragmentation, though this is less of a problem since JEP 387. |
+| cls-ld, cls-uld | number of classes loaded/unloaded in the last ten seconds. High load-unload churns may increase Metaspace fragmentation, though this is less of a problem since JEP 387. |
 
 
 ### Process section (Linux-specific)
 
 | Column  | Notes |
 | ------------- | ------------- |
-| virt | Virtual process size. Don't sweat this number. With modern kernels, on 64-bit platforms, this value is pretty much meaningless. You don't pay for that. |
-| rss-all | RSS (resident set size). This, in combination with SWAP (`swdo`) is the real footprint of the process you should be concerned with. |
-| swdo | How much memory this process has swapped out. Ideally this should be zero. |
-| cheap-usd, cheap-free | How much memory this process has malloc'ed. This is the "truth", compared with NMT. It contains a lot of overhead that NMT does not. Therefore this number can be a lot higher than what the column `nmt-mlc` shows. |
-| thr | Number of native threads. This may be higher than the number of java threads if the VM shares the process space with JNI code. |
+| virt | Virtual process size. Don't sweat this number. With modern kernels on 64-bit platforms, this value is meaningless unless you plan to use >128 TB heap. In particular, this memory size does not incur any real memory cost. |
+| rss-all | RSS (resident set size). In combination with SWAP (`swdo`) this is the real footprint of the process you should be concerned about. |
+| swdo | How much memory has this process swapped out. Ideally, this should be zero. |
+| cheap-usd | How much memory this process has allocated via malloc(3). This size includes allocations from all parts of the process, not just the hotspot, and also contains glibc-internal overhead. The overhead can be significant. Compared with `nmt-mlc`, this number can be much higher. |
+| cheap-fre | memory the process did free(3), but the glibc holds on for future use. If this is significant, it can be released manually with `jcmd <pid> System.trim_native_heap`, but be aware that doing so frequently may have performance costs. |
+| thr | number of native threads. This number includes threads not associated with the JVM. |
 
 
 ### System section (Linux-specific)
@@ -179,11 +180,11 @@ The columns are grouped into three (Linux) categories: "system" (host- or contai
 | Column  | Notes |
 | ------------- | ------------- |
 | avail | How much memory is available on this host. Note that this shows the host value even when inside a container. |
-| comm | How much memory the host has committed. The maximum amount of committable memory is limited and depends on the overcommit setting of the kernel (see https://www.kernel.org/doc/Documentation/vm/overcommit-accounting). |
+| comm | How much memory the host has committed. The amount of committable memory is limited. It depends on the overcommit setting of the kernel (see https://www.kernel.org/doc/Documentation/vm/overcommit-accounting). On most machines, it is larger than the amount of physical memory but not endlessly, typically by a factor of 1.5. |
 | crt | Commit ratio, in percent. A value of 100 means we have 100% of the committable memory committed. Higher values than 100 are possible if the system allows overcommit. |
-| swap | Total spap space used on the host. |
-| si, so | Number of pages swapped in and out in the last ten seconds. High values here mean high swap activity. |
-| p, t | Number of processes and number of threads on this host or inside the container. |
+| swap | Total swap space used on the host. |
+| si, so | number of pages swapped in and out in the last ten seconds. High values here mean high swap activity. |
+| p, t | Number of processes and threads on this host or inside the container. |
 | cgroup-lim, cgroup-slim | The memory limit and the soft limit of the cgroup the process lives in. For cgroups v1, this is `memory.limit_in_bytes` and `memory.soft_limit_in_bytes`. For cgroups v2, this is "memory.max" and "memory.low". |
 | cgroup-usg | Current memory usage (v1: "memory.usage_in_bytes", v2: "memory.current") of the containing cgroup. |
 | cgroup-kusg | Current kernel memory usage of the cgroup. Only shown for v1. |
