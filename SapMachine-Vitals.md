@@ -158,10 +158,11 @@ The columns are grouped into three (Linux) categories: "system" (host- or contai
 | meta-csc, meta-csu | This is the portion of metaspace reserved for class space. This seldom is a problem. |
 | meta-gctr | Metaspace GC threshold. Often misunderstood: this is just a number. If committed total metaspace grows beyond this threshold, the VM will attempt a GC to clean out class loaders before allowing further metaspace growth. The badly misnamed VM parameter `-XX:MetaspaceSize` sets the initial value of the Metaspace GC threshold. |
 | code | Committed code cache. |
-| nmt-mlc | How much NMT thinks the VM did malloc(3). Only shows usage from within the hotspot, and only user payload sizes. It leaves out non-hotspot usage from other libraries and C-heap overhead. See also column `cheap-usd` |
+| nmt-mlc | How much NMT thinks the VM did malloc(3). Only shows usage from within the hotspot, and only user payload sizes. It includes NMT overhead. It leaves out most usage from outside the hotspot. It also leaves out overhead from within the glibc, which can be significant. See also column `cheap-usd` and `cheap-fre`. |
 | nmt-map | How much NMT thinks the VM did mmap(3) (committed). Includes committed portions of large areas like the java heap, code cache, and metaspace. |
 | nmt-gc | How much the VM allocated for heap-related side structures (e.g. remembered set or card table). |
 | nmt-oth | A high value here may indicate excessive DirectByteBuffer allocations. |
+| nmt-ovh | NMT overhead. |
 | jthr-num | number of java threads. |
 | jthr-nd | Number of non-demon java threads. |
 | jthr-cr | How many java threads were created since the last data sample (per default, in the last ten seconds). |
