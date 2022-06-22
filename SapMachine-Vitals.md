@@ -122,6 +122,12 @@ The user can obtained also via command-line options `-XX:+PrintVitalsAtExit` or 
 
 Finally, Vitals are printed as part of error reports (`hs_err_<pid>.log`).
 
+### Vitals and Native Memory Tracking
+
+Vitals use Native Memory Tracking (NMT) for some of the more useful metrics. NMT is a JVM facility that tracks native memory usage. However, it adds some memory overhead and is therefore disabled by default.
+
+If you use Vitals to track down native memory issues, we recommend enabling NMT with `-XX:NativeMemoryTracking=summary`.
+
 ## Command-Line Options
 
 | Option  | Function |
