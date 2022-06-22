@@ -112,13 +112,15 @@ Last 60 minutes:
 
 ## How to obtain reports
 
-Vitals can be obtained with `jcmd <pid> VM.vitals`. This command has several options:
+Vitals can be obtained with `jcmd <pid> VM.vitals`. Without options, a human-readable table is printed. Options include:
 
-- output the report in csv form for use in spreadsheets: `jcmd <pid> VM.vitals csv`
-- by default, values are printed in human-readable form. One can specify the unit explicitly: `jcmd <pid> VM.vitals scale=M`
-- by default, values are printed newest-to-oldest. Print order can be reversed, which often makes sense for CSV reports: `jcmd <pid> VM.vitals reverse CSV
+- output the report in CSV form to use in spreadsheets: `jcmd <pid> VM.vitals csv`
+- one can specify the memory unit explicitly: `jcmd <pid> VM.vitals scale=M`
+- by default, values are printed newest-to-oldest. Print order can be reversed, e.g. for CSV reports: `jcmd <pid> VM.vitals reverse CSV`
 
-The user can obtained also via command-line options `-XX:+PrintVitalsAtExit` or `-XX:+DumpVitalsAtExit`. These will cause the VM to print the Vitals to stdout or a file before the VM shuts down. These switches are a convenient way to get metrics at the end of a java program, especially if the program has a very show run time  ("poor man's flight recorder"). With `-XX:+DumpVitalsAtExit`, the file name can be overridden with `-XX:VitalsFile=<filename>`
+The user can obtained also via command-line options `-XX:+PrintVitalsAtExit` or `-XX:+DumpVitalsAtExit`. The VM will print Vitals to stdout or to a file on shutdown. With `-XX:+DumpVitalsAtExit`, the file name can be overridden with `-XX:VitalsFile=<filename>`. 
+
+These switches are a convenient way to get metrics at the end of a java program, especially if it has a very short run time  ("poor man's flight recorder"). 
 
 Finally, Vitals are printed as part of error reports (`hs_err_<pid>.log`).
 
