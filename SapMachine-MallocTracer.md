@@ -4,6 +4,8 @@ MallocTracer works for the whole process, for every `malloc(3)` call, regardless
 
 It only works on Linux, and not on Alpine (it requires a glibc).
 
+*Update 2022-08-01*: This facility relies on glibc malloc hooks, which have been removed from glibc with version 2.34. That affects modern Linux distros (e.g. Ubuntu 22.04).
+
 ## When to use it
 
 If you have analyzed memory consumption in the JVM:
