@@ -8,7 +8,14 @@ Vitals periodically poll the VM and the operating system for essential ("vital")
 
 These data samples are kept in a short-term high-resolution buffer for an hour; after that period, they are downsampled to a long-term low-resolution buffer that spans ten days.
 
-The Vitals are very frugal in terms of memory and CPU costs. Therefore, they are enabled in the SapMachine by default.
+## Costs
+
+The Vitals are very frugal in terms of memory and CPU costs:
+
+- memory overhead about 300KB
+- performance overhead, with the normal sample interval of 10 seconds, is not measurable (we really tried). 
+
+Since they are so low-cost, they are enabled in the SapMachine by default.
 
 ## How reports look like:
 
