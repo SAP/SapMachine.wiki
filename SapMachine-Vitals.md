@@ -187,9 +187,7 @@ The columns are grouped into three (Linux) categories: "system" (host- or contai
 | rss-all | RSS (resident set size). In combination with SWAP (`swdo`) this is the real footprint of the process you should be concerned about. |
 | swdo | How much memory has this process swapped out. Ideally, this should be zero. |
 | cheap-usd | How much memory this process has allocated via malloc(3) in the C-heap. This size includes allocations from all parts of the process, not just the hotspot, and also contains glibc-internal overhead. The overhead can be significant. Compared with `nmt-mlc`, this number can be much higher. *Note: may be imprecise on glibc versions < 2.34*. |
-| cheap-fre | memory the process did free(3), but the glibc holds on for future use in the C-heap. If this is significant, it can be released manually with `jcmd <pid> System.trim_native_heap`, but be aware that doing so frequently may have performance costs. 
-*Note: may be imprecise on glibc versions < 2.34*.
-*Note: may be imprecise after heap was trimmed*. |
+| cheap-fre | memory the process did free(3), but the glibc holds on for future use in the C-heap. If this is significant, it can be released manually with `jcmd <pid> System.trim_native_heap`, but be aware that doing so frequently may have performance costs. *Note: may be imprecise on glibc versions < 2.34, or after a C-heap trim*. |
 | thr | number of native threads. This number includes threads not associated with the JVM. |
 
 
