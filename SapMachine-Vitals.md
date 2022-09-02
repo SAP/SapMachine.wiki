@@ -47,8 +47,8 @@ Since they are so low-cost, they are enabled in the SapMachine by default.
         rss-file: Resident set size, file mappings [krn]
          rss-shm: Resident set size, shared memory [krn]
             swdo: Memory swapped out
-       cheap-usd: C-Heap, in-use allocations (may be unavailable if RSS > 4G) [glibc]
-      cheap-free: C-Heap, bytes in free blocks (may be unavailable if RSS > 4G) [glibc]
+       cheap-usd: C-Heap, in-use allocations [glibc]
+      cheap-free: C-Heap, bytes in free blocks [glibc]
           cpu-us: Process cpu user time
           cpu-sy: Process cpu system time
            io-of: Number of open files
@@ -186,8 +186,8 @@ The columns are grouped into three (Linux) categories: "system" (host- or contai
 | virt | Virtual process size. Don't sweat this number. With modern kernels on 64-bit platforms, this value is meaningless unless you plan to use >128 TB heap. In particular, this memory size does not incur any real memory cost. |
 | rss-all | RSS (resident set size). In combination with SWAP (`swdo`) this is the real footprint of the process you should be concerned about. |
 | swdo | How much memory has this process swapped out. Ideally, this should be zero. |
-| cheap-usd | How much memory this process has allocated via malloc(3). This size includes allocations from all parts of the process, not just the hotspot, and also contains glibc-internal overhead. The overhead can be significant. Compared with `nmt-mlc`, this number can be much higher. |
-| cheap-fre | memory the process did free(3), but the glibc holds on for future use. If this is significant, it can be released manually with `jcmd <pid> System.trim_native_heap`, but be aware that doing so frequently may have performance costs. |
+| cheap-usd | How much memory this process has allocated via malloc(3) in the C-heap. This size includes allocations from all parts of the process, not just the hotspot, and also contains glibc-internal overhead. The overhead can be significant. Compared with `nmt-mlc`, this number can be much higher. *Note: may be imprecise on glibc versions < 2.34*. |
+| cheap-fre | memory the process did free(3), but the glibc holds on for future use in the C-heap. If this is significant, it can be released manually with `jcmd <pid> System.trim_native_heap`, but be aware that doing so frequently may have performance costs. *Note: may be imprecise on glibc versions < 2.34*. |
 | thr | number of native threads. This number includes threads not associated with the JVM. |
 
 
