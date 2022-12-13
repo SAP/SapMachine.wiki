@@ -30,4 +30,4 @@ SapMachine 10:
 * x86 (64bit) / Ubuntu 14.04
 * x86 (64bit) / Ubuntu 16.04
 
-Information about precise Operating System support of SapMachine for your SAP Product can be found in official SAP information regarding your product as, e.g., PPMS.
+Information about precise Operating System support of SapMachine for your SAP Product can be found in official SAP information regarding your product [see platform availability matrix.](https://userapps.support.sap.com/sap/support/pam).
