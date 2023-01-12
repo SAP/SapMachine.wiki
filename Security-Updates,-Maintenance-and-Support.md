@@ -17,7 +17,7 @@ The following table lists the lifecycle dates of the current and some upcoming S
 | SapMachine 21 (LTS) | 09/2023 | tbd |
 | ...           | ...     | ...     |
 
-SapMachine supports the following platforms: linux x64, linux ppc64le, windows x64, macOS x64, macOS arm64 (since SapMachine 17).
+SapMachine supports the following platforms: linux arm64, linux ppc64le, linux x64, windows x64, macOS x64, macOS arm64 (since SapMachine 17).
 Up to SapMachine 16 and SapMachine 11.0.12 (released 7/2021) linux ppc64 be (big endian) was supported.
 
 This table contains an overview of releases that are out of support:
