@@ -10,7 +10,7 @@ The following table lists the lifecycle dates of the current and some upcoming S
 
 | Release    | General Availability | End of Life |
 |------------|--------------------|-------------|
-| SapMachine 11 (LTS) | 09/2018 | 09/2023 <span style="color: red">new:</span> extended until 12/2024 |
+| SapMachine 11 (LTS) | 09/2018 | 09/2023 <mark class="red">new:</mark> extended until 12/2024 |
 | SapMachine 17 (LTS) | 09/2021 | 09/2026 |
 | SapMachine 19 | 09/2022 | 03/2023 |
 | SapMachine 20 | 03/2023 | 09/2023 |
