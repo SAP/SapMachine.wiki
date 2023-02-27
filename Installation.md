@@ -13,8 +13,8 @@
 
 You might want to use our `.deb` packages if you're on Debian or Ubuntu:
 ```
-apt-get update
 sudo bash
+apt-get update
 
 apt-get install -y --no-install-recommends wget ca-certificates gnupg2
 
