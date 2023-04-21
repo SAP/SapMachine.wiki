@@ -24,6 +24,7 @@ Security updates, also known as Critical Patch Updates (CPU), are released every
 * macOS x64
 * macOS aarch64 (SapMachine 17 and higher)
 * Linux x64
+* Linux x64 for Alpine/musl (since SapMachine 20 and 17.0.7)
 * Linux ppc64le (little endian)
 * Linux ppc64be (big endian); only up to SapMachine 15 and SapMachine 11.0.11 (GA 04/2021) 
 
