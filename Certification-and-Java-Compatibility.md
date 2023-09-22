@@ -1,6 +1,5 @@
-SapMachine releases listed here, have all passed the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). See also further information about [[maintenance & support cycles|Maintenance-and-Support]].
+SapMachine LTS releases have all passed the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). We've certified the following platform/OS combinations:
 
-## Long-term Support (LTS) Releases:
 SapMachine 17:
 * x86 (64bit) / Ubuntu 20.04
 * x86 (64bit) / RHEL 8.5
@@ -19,15 +18,4 @@ SapMachine 11:
 * ppc64le     / RHEL 7.3
 * ppc64       / SLES 11.04
 
-## Archived Releases:
-SapMachine 13:
-* x86 (64bit) / Ubuntu 18.04
-
-SapMachine 12:
-* x86 (64bit) / Ubuntu 18.04
-
-SapMachine 10:
-* x86 (64bit) / Ubuntu 14.04
-* x86 (64bit) / Ubuntu 16.04
-
-Information about precise Operating System support of SapMachine for your SAP Product can be found in official SAP information regarding your product [see Product Availability Matrix](https://userapps.support.sap.com/sap/support/pam).
+This, however, does not mean that the mentioned OS release versions are the only versions supported for a specific SapMachine release. More information about precise Operating System support of SapMachine for your SAP Product can be found in official SAP information regarding your product [see Product Availability Matrix](https://userapps.support.sap.com/sap/support/pam).
