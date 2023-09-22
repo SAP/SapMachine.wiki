@@ -3,12 +3,12 @@
 * [Certification and Java Compatibility](Certification-and-Java-Compatibility)
 * [FAQ](Frequently-Asked-Questions)
 
-# [Consumability](Home)
+# [Consumability](Installation)
 * [Installation](Installation)
 * [Docker Images](Docker-Images)
 * [Cloud Foundry Java Buildpack](Cloud-Foundry-Java-Buildpack)
 
-# [Features](Home)
+# [Features](Differences-between-SapMachine-and-OpenJDK)
 * [Differences between SapMachine and OpenJDK](Differences-between-SapMachine-and-OpenJDK)
 * [OpenJDK Features contributed by SAP](Features-Contributed-by-SAP)
 * [OnOutOfMemoryError switches](Handling-of-OnOutOfMemoryError-switches-in-the-SapMachine)
