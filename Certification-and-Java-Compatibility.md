@@ -1,4 +1,4 @@
-SapMachine releases listed here, have all passed the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). See also further information about [[security updates and maintenance & support cycles|Security-Updates,-Maintenance-and-Support]].
+SapMachine releases listed here, have all passed the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). See also further information about [[maintenance & support cycles|Maintenance-and-Support]].
 
 ## Long-term Support (LTS) Releases:
 SapMachine 17:
