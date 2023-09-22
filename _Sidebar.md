@@ -7,3 +7,11 @@
 * [Installation](Installation)
 * [Docker Images](Docker-Images)
 * [Cloud Foundry Java Buildpack](Cloud-Foundry-Java-Buildpack)
+
+# [Features](Home)
+* [Differences between SapMachine and OpenJDK](Differences-between-SapMachine-and-OpenJDK)
+* [OpenJDK Features contributed by SAP](Features-Contributed-by-SAP)
+* [OnOutOfMemoryError switches](Handling-of-OnOutOfMemoryError-switches-in-the-SapMachine)
+* [High Memory Reports](SapMachine-High-Memory-Reports)
+* [Malloc Tracer](SapMachine-MallocTracer)
+* [Vitals](SapMachine-Vitals)
