@@ -40,3 +40,6 @@ Yes. The SapMachine team is actively contributing to the OpenJDK. Team individua
 ### Where can I find SapMachine Debug Symbols? 
 SapMachine debug symbols are available as a separate download archive in the release section (e.g. for `SapMachine 18.0.1.1` on Linux-x64 the correct archive would be [sapmachine-jdk-18.0.1.1_linux-x64_bin-symbols.tar.gz](https://github.com/SAP/SapMachine/releases/download/sapmachine-18.0.1.1/sapmachine-jdk-18.0.1.1_linux-x64_bin-symbols.tar.gz)).
 Download the archive matching your architecture, extract it and copy the contents of the `bin` and `lib` folder to the same directory in the root directory of your SapMachine installation. 
+
+### Is there a fix link to download the latest stable version of SapMachine?
+Yes, you can access it with https://sap.github.io/SapMachine/latest/<jdk-number>/<os-name>-<cpu-arch>/[jdk|jre] , for example for SapMachine 21 https://sap.github.io/SapMachine/latest/21/macos-x64/jdk or https://sap.github.io/SapMachine/latest/21/linux-x64/jre.
