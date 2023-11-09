@@ -6,6 +6,7 @@
 6. [What are the differences between SapMachine and the OpenJDK?](#What-are-the-differences-between-SapMachine-and-the-OpenJDK)
 7. [Can SAP contribute patches/fixes to the OpenJDK?](#Can-SAP-contribute-patchesfixes-to-the-OpenJDK)
 8. [Where can I find SapMachine Debug Symbols](#Where-can-I-find-SapMachine-Debug-Symbols)
+8. [Is there a fix link to download the latest stable version of SapMachine?](#Is-there-a-fix-link-to-download-the-latest-stable-version-of-SapMachine)
 
 ### What is SapMachine?
 SapMachine is a build of the OpenJDK, maintained and supported by SAP. It provides a free and open-source implementation of the Java Platform, Standard Edition (Java SE).
@@ -42,4 +43,4 @@ SapMachine debug symbols are available as a separate download archive in the rel
 Download the archive matching your architecture, extract it and copy the contents of the `bin` and `lib` folder to the same directory in the root directory of your SapMachine installation. 
 
 ### Is there a fix link to download the latest stable version of SapMachine?
-Yes, you can access it with https://sap.github.io/SapMachine/latest/<jdk-number>/<os-name>-<cpu-arch>/[jdk|jre] , for example for SapMachine 21 https://sap.github.io/SapMachine/latest/21/macos-x64/jdk or https://sap.github.io/SapMachine/latest/21/linux-x64/jre.
+Yes, you can access it with https://sap.github.io/SapMachine/latest/\<jdk-number\>/\<os-name\>-\<cpu-arch\>/[jdk|jre] , for example for SapMachine 21 https://sap.github.io/SapMachine/latest/21/macos-x64/jdk or https://sap.github.io/SapMachine/latest/21/linux-x64/jre.
