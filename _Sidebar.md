@@ -16,7 +16,7 @@
 * [Malloc Tracer](SapMachine-MallocTracer)
 * [Vitals](SapMachine-Vitals)
 
-# [Media](Media)
+# Media
 * [Presentations](Presentations)
 * [Blogs](Blogs)
 * [Twitter](https://twitter.com/SweetSapMachine)
