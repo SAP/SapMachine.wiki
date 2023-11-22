@@ -73,7 +73,7 @@ def create_blog_posts_md(posts: List[BlogArticle]) -> str:
     The table doesn't have a header if TABLE_WITH_HEADER is False.
     """
     if TABLE_WITH_HEADER:
-        header = "Date | Title | Categories and tags\n"
+        header = "Date | Title | Categories and Tags|\n"
         header += "-----|-------|-------|\n"
     else:
         header = ""
