@@ -1,11 +1,6 @@
 Our team gives many presentations at conferences and meetups all over Europe and elsewhere.
 We collect these here.
 
-But first their biographies and then their talks:
-
-***
-
-
 Johannes Bechberger ([blog](https://mostlynerdless.de))
 --------------------------
 
