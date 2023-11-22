@@ -50,8 +50,25 @@ This talk will give the fundamentals of Java profiling and how Java profilers ty
 
 _[Collection of reading material](https://mostlynerdless.de/profiling-talks/)_
 
+Do you trust profilers? I once did too
+------------
 
-Do you trust
+Profilers are great tools in your toolbox, like debuggers, when solving problems with your Java application. I'll tell you some of their problems and a technique to cope with them in this talk.
+
+There are many open-source profilers, most notably JFR/JMC, and async-profiler, that help you to find and fix performance problems. But they are just software themself, interwoven with a reasonably large project, the OpenJDK (or OpenJ9, for that matter), and thus suffer from the same problems as the typical problems of application they are used to profile.
+
+_[Related blog post](https://mostlynerdless.de/blog/2023/02/20/do-you-trust-profilers-i-once-did-too/)_
+
+[![Recording from GPN 2023](https://mostlynerdless.de/files/blog/231122-092449.png)](https://www.youtube.com/watch?v=6DbjSN-nCcY)
+
+[![Slides](https://mostlynerdless.de/files/blog/231122-093430.png)](https://speakerdeck.com/parttimenerd/do-you-trust-profilers-i-once-did-too)
+
+
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Jun 8 - 11, 2023 | Gulaschprogrammiernacht | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/VFBQ88/), [Slides](https://speakerdeck.com/parttimenerd/do-you-trust-profilers-i-once-did-too), [Recording](https://www.youtube.com/watch?v=6DbjSN-nCcY)
+
 
 Instrument to Remove: Using Java agents for fun and profit
 -------
@@ -60,6 +77,15 @@ I'll present you with all the techniques to write a Java agent and javassist bas
 Java agents and instrumentation of a few lines of code can save you a lot of effort and implementing them is great fun :)
 
 _Reading material: [Instrumenting Java Code to Find and Handle Unused Classes](https://mostlynerdless.de/blog/2023/04/06/instrumenting-java-code-to-find-and-handle-unused-classes/) and [Class Loader Hierarchies](https://mostlynerdless.de/blog/2023/06/02/class-loader-hierarchies/)_
+
+[![Recording from GPN 2023](https://mostlynerdless.de/files/blog/231122-091823.png)](https://www.youtube.com/watch?v=3cjDdXTKe1M)
+
+[![Slides](https://mostlynerdless.de/files/blog/231122-090651.png)](https://speakerdeck.com/parttimenerd/instrument-to-remove-using-java-agents-for-fun-and-profit)
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Jun 8 - 11, 2023 | Gulaschprogrammiernacht | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/QJ8DYB/), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-using-java-agents-for-fun-and-profit), [Recording](https://www.youtube.com/watch?v=3cjDdXTKe1M)
+
 
 Debugging Unveiled: Exploring Debugger Internals and Hidden Gems
 -------
