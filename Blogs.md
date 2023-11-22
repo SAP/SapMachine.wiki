@@ -13,6 +13,8 @@ Our team members are blogging actively on different platforms, sharing their kno
 
 ... and more, you can find them on [SAP Blogs](https://blogs.sap.com/tags/01200615320800003576)
 
+In the following an updated list of the last blog posts:
+
 ### Johannes Bechberger
 <!-- start Johannes -->
 <!-- end -->
