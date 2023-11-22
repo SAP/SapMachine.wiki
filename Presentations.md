@@ -12,14 +12,33 @@ _All of the following talks are his._
 
 Unleash the power of Open-Source Java Profilers
 -------
+_Alternative titles: Profiler Tools for Java | Your Java Application Is Slow? Check Out These Open-Source Profilers_
 
 Profilers help to analyze performance bottlenecks of your application –  if you know which to use and how to work with them.
 
 There are many open-source profilers, like async-profiler or JMC. This talk will give you insights into these tools, focusing on understanding the basic concepts of profiling like flame graphs and more, the usage of async-profiler and JMC, and the advantages and disadvantages of the different tools.
 
 The talk will end with personal insights into my profiler development and a successful profiling workflow that resulted from this.
+https://speakerdeck.com/parttimenerd/unleash-the-power-of-open-source-java-profilers
 
 _[Collection of reading material](https://mostlynerdless.de/profiling-talks/)_
+
+[![Slides](https://mostlynerdless.de/files/blog/231122-082951.png)](https://speakerdeck.com/parttimenerd/unleash-the-power-of-open-source-java-profilers)
+
+[![JavaZone Recording](https://mostlynerdless.de/files/blog/231122-082512.png)](https://vimeo.com/861946709)
+
+Date    | Event    |  Location   | Media
+--------|----------|-------------|--------
+Nov 21 - 23, 2023 | [JCon World](https://2023.world.jcon.one/) | Online | [Schedule](https://sched.co/1RRZ7)
+Oct 18 - 19, 2023 | [Basel One](https://baselone.ch/one) | Basel, Switzerland | [Schedule](https://baselone.ch/speech.html?id=771854C5-8D91-4397-8F2D-BDC421D3CD61)
+Sep 12, 2023 | [JavaForum Nord](https://javaforumnord.de/2023/programm/) | Hannover, Germany |
+Sep 6 - 7, 2023 | [JavaZone](https://2023.javazone.no) | Oslo, Norway | [Schedule](https://2023.javazone.no/program/d69ca0c0-fbce-4a36-8f92-21b39456c0bd), [Recording](https://vimeo.com/861946709), [Slides](https://speakerdeck.com/parttimenerd/unleash-the-power-of-open-source-java-profilers)
+Jun 14, 2023 | [Karlsruher Entwicklertag](https://entwicklertag.de/) | Karlsruhe, Germany |
+Jun 7, 2023 | [JDriven Full Stack Conference](https://jdriven.com/full-stack-conference-2023) | Nieuwegen, Netherlands |
+May 31, 2023 | [JUG Milano](http://www.jugmilano.it/meeting-145.html) | Milan, Italy | [Schedule](http://www.jugmilano.it/meeting-145.html), [Recording](https://www.youtube.com/watch?time_continue=350&v=DhYDzff6UCE)
+Mar 27 - 29, 2023 | [QCon London](https://qconlondon.com/recap/mar2023) | London, UK | [Schedule](https://qconlondon.com/presentation/mar2023/your-java-application-slow-check-out-these-open-source-profilers), [Recording](https://www.infoq.com/presentations/profilers-open-source)
+Oct 18, 2022 | [JUG Karlsruhe](https://jug-karlsruhe.de) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/java-profiling-tools/), [Recording](https://www.youtube.com/watch?v=Fglxqjcq4h0)
+
 
 Writing a Java Profiler in Pure Java
 ------
@@ -30,6 +49,9 @@ Profilers help to analyze performance bottlenecks of your application if you kno
 This talk will give the fundamentals of Java profiling and how Java profilers typically work, followed by a detailed explanation of how to develop a functioning profiler in a few lines of Java code. This talk will also explain how you can use it in production to analyze performance issues and show briefly how to work with a widely used open-source profiler based on the same principles.
 
 _[Collection of reading material](https://mostlynerdless.de/profiling-talks/)_
+
+
+Do you trust
 
 Instrument to Remove: Using Java agents for fun and profit
 -------
