@@ -7,4 +7,8 @@ Our team members are blogging actively on different platforms, sharing their kno
 - Andreas Steiner
    - [SAP Blogs](https://people.sap.com/andreas.steiner4)
 
+- Thomas Stuefe (former team member)
+  - [SAP Blogs](https://people.sap.com/tstuefe)
+  - [Personal Blog](https://stuefe.de/)
+
 ... and more, you can find them on [SAP Blogs](https://blogs.sap.com/tags/01200615320800003576)
