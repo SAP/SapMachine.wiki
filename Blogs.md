@@ -12,3 +12,5 @@ Our team members are blogging actively on different platforms, sharing their kno
   - [Personal Blog](https://stuefe.de/)
 
 ... and more, you can find them on [SAP Blogs](https://blogs.sap.com/tags/01200615320800003576)
+
+<!-- a -->
