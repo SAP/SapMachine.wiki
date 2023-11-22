@@ -145,6 +145,14 @@ This talk will give an overview of AsyncGetCallTrace and AsyncGetStackTrace, the
 
 [![Recording from FOSDEM](https://mostlynerdless.de/files/blog/231122-101217.png)](https://video.fosdem.org/2023/H.1302%20(Depage)/asyncgetstacktrace_the_improved_version_of_asyncgetcalltrace_jep_435.webm?_=1)
 
+## [Rumble in the Java Jungle](https://archive.fosdem.org/2019/schedule/event/java_jungle/) by [Volker Simonis](https://archive.fosdem.org/2019/schedule/speaker/volker_simonis/)
+
+_Feb 2 - 3, 2019; [FOSDEM](https://archive.fosdem.org/2023/); Brussels, Belgium_
+
+OracleJDK, OpenJDK, AdoptOpenJDK, OpenJ9, Zulu, IcedTea, Liberica, SapMachine, GraalVM, SubstrateVM. 8, 9, 10, 11, 12, 18.3, 18.9, short-term, mid-term, long-term support release, security updates. GPLv2, Classpath Exception, Oracle Binary Code License, Technology Network License Agreement. Field of use restriction, private and commercial use, reference implementation, substantially derived, TCK/JCK, Oracle Contribution Agreement, OpenJDK Community TCK License Agreement (OCTLA), Java Community Process (JCP), Java Specification Request (JSR), Java Enhancement Proposal (JEP), Preview Features, Incubator Modules, Java (TM), Java SE compatibility, OpenJDK trademark notice.
+
+Confused? Come and hear from Java and OpenJDK veteran Volker Simonis how the Java world has been radically turned inside out in the last year and how this impacts you as a Java user or developer. After the talk you'll have a clear understanding what's going on in the Java ecosystem and you'll be ready to plan your or your companies future Java strategy.
+
 
 
 
