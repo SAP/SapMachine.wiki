@@ -50,6 +50,22 @@ This talk will give the fundamentals of Java profiling and how Java profilers ty
 
 _[Collection of reading material](https://mostlynerdless.de/profiling-talks/)_
 
+[![Recording from Devoxx Belgium](https://mostlynerdless.de/files/blog/231122-094423.png)](https://www.youtube.com/watch?v=Mxcp2khJ4fw)
+
+[![Slides](https://mostlynerdless.de/files/blog/231122-094619.png)](https://speakerdeck.com/parttimenerd/write-your-own-java-profiler-in-240-lines-of-pure-java)
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/writing-a-java-profiler-in-pure-java)
+Nov 9, 2023 | [J-Fall](https://jfall.nl) | Ede, Netherlands |
+Oct 2 - 6, 2023 | [Devoxx Belgium](https://devoxx.be/2023-schedule/) | Antwerp, Belgium | [Schedule](https://devoxx.be/talk/?id=39109), [Slides](https://speakerdeck.com/parttimenerd/write-your-own-java-profiler-in-240-lines-of-pure-java), [Recording](https://www.youtube.com/watch?v=Mxcp2khJ4fw)
+Sep 14 - 15, 2023 | [code.talks](https://codetalks.de/) | Hamburg, Germany | [Schedule](https://codetalks.de/program#talk-1748?event=8), [Recording](https://www.youtube.com/watch?v=ihD_Cz3sK9I)
+Jul 13, 2023 | [JUG Mannheim](http://www.majug.de) | Mannheim, Germany | [Schedule](http://www.majug.de/2023/07/13/writing-a-java-profiler/)
+Jun 14, 2023 |[Karlsruher Entwicklertag](https://entwicklertag.de/) | Karlsruhe, Germany| _C++ Version with the title "Writing a Java Profiler from Scratch"_
+Jun 5, 2023 | [OpenValue München](https://www.meetup.com/openvaluemuenchen) | Munich, Germany | [Schedule](https://www.meetup.com/openvaluemuenchen/events/293736106/)
+
+
+
 Do you trust profilers? I once did too
 ------------
 
@@ -104,4 +120,31 @@ Date    | Event    |  Location   | Links
 Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/exploring-debugger-internals-to-make-you-a-better-developer)
 Nov 7, 2023 | [JUG Karlsruhe](https://jug-karlsruhe.de/) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/debugging/), [Slides](https://speakerdeck.com/parttimenerd/debugging-unveiled)
 Oct 12, 2023 | [JUG Darmstadt](https://www.jug-da.de/) | Darmstadt, Germany | [Schedule](https://www.jug-da.de/2023/10/Debugging-Unveiled/), [Slides](https://speakerdeck.com/parttimenerd/debugging-unveiled-exploring-debugger-internals-to-make-you-a-better-developer)
+
+
+One-off Short Presentations
+------------
+
+### [Firefox Profiler beyond the web](https://fosdem.org/2023/schedule/event/mozilla_firefox_profiler_beyond_the_web/)
+
+_Feb 4 - 5, 2023; [FOSDEM](https://archive.fosdem.org/2023/); Brussels, Belgium_ 
+
+Like many programming communities, the Java community lacks a simple open-source profiling UI. In the quest to build such a UI, I found the Firefox Profiler to be the closest to an adaptable polyglot profiling UI. This talk presents my Java JFR Profiler plugin for IntelliJ and gives an overview of how to adapt and integrate the Firefox Profiler to use it to view profiling data from different sources, like JDK Flight Recordings.
+
+This talk is based on my blog posts [Firefox Profiler beyond the web](https://mostlynerdless.de/blog/2023/01/31/firefox-profiler-beyond-the-web/) and [Using Firefox Profiler beyond the web](https://mostlynerdless.de/blog/2023/02/02/using-firefox-profiler-beyond-the-web/) which cover my work on my [Firefox Profiler based IntelliJ Plugin](https://plugins.jetbrains.com/plugin/20937-java-jfr-profiler).
+
+[![Recording from FOSDEM](https://mostlynerdless.de/files/blog/231122-100900.png)](https://www.youtube.com/watch?v=HWPnzbCvua0)
+
+### [AsyncGetStackTrace](https://fosdem.org/2023/schedule/event/asyncgetstacktrace_the_improved_version_of_asyncgetcalltrace_jep_435/)
+
+_Feb 4 - 5, 2023; [FOSDEM](https://archive.fosdem.org/2023/); Brussels, Belgium_ 
+
+Java profiling relies heavily on the AsyncGetCallTrace API. But this API has major drawbacks: It is unofficial, not well-tested, and omits important information. I propose AsyncGetStackTrace (JEP Candidate 435) as an improved replacement.
+
+This talk will give an overview of AsyncGetCallTrace and AsyncGetStackTrace, their implementations, differences, and use cases, it is based on my blog post [AsyncGetStackTrace: A better Stack Trace API for the JVM](https://mostlynerdless.de/blog/2023/01/19/asyncgetstacktrace-a-better-stack-trace-api-for-the-jvm/) and related to the [JEP Candidate 435](https://openjdk.org/jeps/435).
+
+[![Recording from FOSDEM](https://mostlynerdless.de/files/blog/231122-101217.png)](https://video.fosdem.org/2023/H.1302%20(Depage)/asyncgetstacktrace_the_improved_version_of_asyncgetcalltrace_jep_435.webm?_=1)
+
+
+
 
