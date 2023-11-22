@@ -17,13 +17,13 @@ In the following an updated list of the last blog posts:
 
 ### Johannes Bechberger
 <!-- start Johannes -->
-Date | Title | Categories and tags
+Date | Title | Categories and Tags|
 -----|-------|-------|
-Nov 20, 2023 | [Custom JFR Events: A Short Introduction](https://mostlynerdless.de/blog/2023/11/20/custom-jfr-events-a-short-introduction/) | Custom Events, JFR, Java Servicability, Profiling, profiling|
-Nov 01, 2023 | [Who killed the JVM? Attaching a debugger twice](https://mostlynerdless.de/blog/2023/11/01/who-killed-the-jvm-attaching-a-debugger-twice/) | Debugging, JDWP, Java Servicability, debugging on demand|
-Oct 23, 2023 | [Loom is just HyperThreading in Java](https://mostlynerdless.de/blog/2023/10/23/loom-is-just-hyperthreading-in-java/) | Java Servicability, Loom, OpenJDK, Shorts|
-Oct 19, 2023 | [Putting JFR into Context](https://mostlynerdless.de/blog/2023/10/19/putting-jfr-into-context/) | JFR, Java Servicability, OpenJDK, Profiling, profiling|
-Oct 11, 2023 | [JDWP, onthrow and a mysterious error](https://mostlynerdless.de/blog/2023/10/11/jdwp-onthrow-and-a-mysterious-error/) | Debugging, JDWP, Java Servicability, debugging on demand|
-<!-- end --><!-- end --><!-- end --><!-- end -->
+Nov 20, 2023 | [Custom JFR Events: A Short Introduction](https://mostlynerdless.de/blog/2023/11/20/custom-jfr-events-a-short-introduction/) | custom events, jfr, java servicability, profiling|
+Nov 01, 2023 | [Who killed the JVM? Attaching a debugger twice](https://mostlynerdless.de/blog/2023/11/01/who-killed-the-jvm-attaching-a-debugger-twice/) | debugging, jdwp, java servicability, debugging on demand|
+Oct 23, 2023 | [Loom is just HyperThreading in Java](https://mostlynerdless.de/blog/2023/10/23/loom-is-just-hyperthreading-in-java/) | java servicability, loom, openjdk, shorts|
+Oct 19, 2023 | [Putting JFR into Context](https://mostlynerdless.de/blog/2023/10/19/putting-jfr-into-context/) | jfr, java servicability, openjdk, profiling|
+Oct 11, 2023 | [JDWP, onthrow and a mysterious error](https://mostlynerdless.de/blog/2023/10/11/jdwp-onthrow-and-a-mysterious-error/) | debugging, jdwp, java servicability, debugging on demand|
+<!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).

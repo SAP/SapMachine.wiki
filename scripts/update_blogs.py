@@ -33,7 +33,7 @@ class BlogArticle:
 def get_last_blog_posts_from_wordpress_rss(
         rss_url: str, category_rexep: str, author_regexp: str = ".*",
         limit: int = POSTS_PER_PERSON) -> \
-    List[BlogArticle]:
+        List[BlogArticle]:
     """
     Get the last blog posts from the wordpress RSS feed.
     """
@@ -42,16 +42,21 @@ def get_last_blog_posts_from_wordpress_rss(
     feed = feedparser.parse(rss_url)
     posts = []
     for entry in feed.entries[:limit]:
+        # make first letter of every word uppercase
         categories_and_tags = [t["term"] for t in entry.tags]
         authors = [a["name"] for a in entry["authors"]]
         if (not any(re.match(category_rexep, c) for c in
                     categories_and_tags) or not any(
             re.match(author_regexp, a) for a in authors)):
             continue
+        cats = sorted(list(set(categories_and_tags)))
+        # remove duplicates, ignore case
+        cats = [x[0] for x in
+                itertools.groupby(cats, lambda x: x.lower())]
         posts.append(BlogArticle(date=datetime.fromtimestamp(
             time.mktime(entry.published_parsed)),
             title=entry["title"], link=entry["link"],
-            categories=sorted(list(set(categories_and_tags))), ))
+            categories=cats))
 
     return posts
 
@@ -109,7 +114,7 @@ def update_blogs_md(blogs_file: Path) -> bool:
             continue
         new_content = create_blog_posts_md(persons_posts)
         blogs_md = (blogs_md[:start_pos] +
-                    start + "\n" + new_content + "\n" + end +
+                    start + "\n" + new_content + "\n" +
                     blogs_md[end_pos:])
     if blogs_file.read_text() == blogs_md:
         return False
@@ -132,14 +137,22 @@ if __name__ == '__main__':
         import subprocess
 
         temp_dir = tempfile.mkdtemp()
-        subprocess.check_call("git clone https://github.com/SAP/SapMachine.wiki.git " + temp_dir, shell=True)
+        subprocess.check_call(
+            "git clone https://github.com/SAP/SapMachine.wiki.git " + temp_dir,
+            shell=True)
         update_blogs_md(Path(temp_dir) / "Blogs.md")
-        subprocess.check_call("git -C " + temp_dir + " add Blogs.md", shell=True)
-        subprocess.check_call("git -C " + temp_dir + " commit -m \"Update Blogs.md\"", shell=True)
-        subprocess.check_call("git -C " + temp_dir + " push", shell=True)
+        subprocess.check_call("git -C " + temp_dir + " add Blogs.md",
+                              shell=True)
+        subprocess.check_call(
+            "git -C " + temp_dir + " commit -m \"Update Blogs.md\"",
+            shell=True)
+        subprocess.check_call("git -C " + temp_dir + " push",
+                              shell=True)
         shutil.rmtree(temp_dir)
     else:
         # update the Blogs.md file in the current directory
-        changed = update_blogs_md(Path(__file__).parent.parent / "Blogs.md")
+        changed = update_blogs_md(
+            Path(__file__).parent.parent / "Blogs.md")
         if changed:
-            print("Blogs.md was changed. Please commit and push the changes.")
+            print(
+                "Blogs.md was changed. Please commit and push the changes.")
