@@ -16,5 +16,10 @@
 * [Malloc Tracer](SapMachine-MallocTracer)
 * [Vitals](SapMachine-Vitals)
 
+# [Media](Media)
+* [Presentations](Presentations)
+* [Blogs](Blogs)
+* [Twitter](https://twitter.com/SweetSapMachine)
+
 # [Development Process](SapMachine-Development-Process)
 * [Formal Requirements of Pull Requests](Formal-Requirements-of-Pull-Requests)
