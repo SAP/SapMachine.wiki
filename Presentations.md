@@ -27,7 +27,7 @@ _[Collection of reading material](https://mostlynerdless.de/profiling-talks/)_
 
 [![JavaZone Recording](https://mostlynerdless.de/files/blog/231122-082512.png)](https://vimeo.com/861946709)
 
-Date    | Event    |  Location   | Media
+Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 Nov 21 - 23, 2023 | [JCon World](https://2023.world.jcon.one/) | Online | [Schedule](https://sched.co/1RRZ7)
 Oct 18 - 19, 2023 | [Basel One](https://baselone.ch/one) | Basel, Switzerland | [Schedule](https://baselone.ch/speech.html?id=771854C5-8D91-4397-8F2D-BDC421D3CD61)
@@ -69,8 +69,13 @@ _Alternative title: Debugging Unveiled: Exploring Debugger Internals to Make You
 
 Join me for a deep dive into debuggers, unlocking their secrets and hidden gems to maximize their potential.
 
-_Reading material: [JDWP-related blog posts](https://mostlynerdless.de/blog/tag/jdwp/), [JDWP-tunnel](https://github.com/parttimenerd/jdwp)_
+_Reading material: [Debugging-related blog posts](https://mostlynerdless.de/blog/tag/jdwp/), [JDWP-tunnel](https://github.com/parttimenerd/jdwp), [Personal talk page](https://mostlynerdless.de/java-debugging-talk/)_
 
+[![Slides](https://mostlynerdless.de/files/blog/231122-085929.png)](https://speakerdeck.com/parttimenerd/debugging-unveiled)
 
-
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/exploring-debugger-internals-to-make-you-a-better-developer)
+Nov 7, 2023 | [JUG Karlsruhe](https://jug-karlsruhe.de/) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/debugging/), [Slides](https://speakerdeck.com/parttimenerd/debugging-unveiled)
+Oct 12, 2023 | [JUG Darmstadt](https://www.jug-da.de/) | Darmstadt, Germany | [Schedule](https://www.jug-da.de/2023/10/Debugging-Unveiled/), [Slides](https://speakerdeck.com/parttimenerd/debugging-unveiled-exploring-debugger-internals-to-make-you-a-better-developer)
 
