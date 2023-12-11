@@ -19,11 +19,11 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Dec 11, 2023 | [From C to Java Code using Panama](https://mostlynerdless.de/blog/2023/12/11/from-c-to-java-code-using-panama/) | openjdk, panama|
 Dec 04, 2023 | [Profiling Maven Projects with my IntelliJ Profiler Plugin](https://mostlynerdless.de/blog/2023/12/04/profiling-maven-projects-with-my-intellij-profiler-plugin/) | intellij, java servicability, openjdk, profiling|
 Nov 27, 2023 | [Custom Events in the Blocky World: Using JFR in Minecraft](https://mostlynerdless.de/blog/2023/11/27/custom-events-in-the-blocky-world-using-jfr-in-minecraft/) | jfr, java servicability, profiling|
 Nov 20, 2023 | [Custom JFR Events: A Short Introduction](https://mostlynerdless.de/blog/2023/11/20/custom-jfr-events-a-short-introduction/) | custom events, jfr, java servicability, profiling|
 Nov 01, 2023 | [Who killed the JVM? Attaching a debugger twice](https://mostlynerdless.de/blog/2023/11/01/who-killed-the-jvm-attaching-a-debugger-twice/) | debugging, jdwp, java servicability, debugging on demand|
-Oct 23, 2023 | [Loom is just HyperThreading in Java](https://mostlynerdless.de/blog/2023/10/23/loom-is-just-hyperthreading-in-java/) | java servicability, loom, openjdk, shorts|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
