@@ -28,6 +28,9 @@ Nov 01, 2023 | [Who killed the JVM? Attaching a debugger twice](https://mostlyne
 Oct 23, 2023 | [Loom is just HyperThreading in Java](https://mostlynerdless.de/blog/2023/10/23/loom-is-just-hyperthreading-in-java/) | java servicability, loom, openjdk, shorts|
 Oct 19, 2023 | [Putting JFR into Context](https://mostlynerdless.de/blog/2023/10/19/putting-jfr-into-context/) | jfr, java servicability, openjdk, profiling|
 Oct 11, 2023 | [JDWP, onthrow and a mysterious error](https://mostlynerdless.de/blog/2023/10/11/jdwp-onthrow-and-a-mysterious-error/) | debugging, jdwp, java servicability, debugging on demand|
+Oct 03, 2023 | [Level-up your Java Debugging Skills with on-demand Debugging](https://mostlynerdless.de/blog/2023/10/03/level-up-your-java-debugging-skills-with-on-demand-debugging/) | debugging, jdwp, openjdk, profiling, debugging on demand|
+Sep 25, 2023 | [C2 might slow down your builds](https://mostlynerdless.de/blog/2023/09/25/c2-might-slow-down-your-builds/) | java servicability|
+Aug 10, 2023 | [Taming the Bias: Unbiased Safepoint-Based Stack Walking](https://mostlynerdless.de/blog/2023/08/10/taming-the-bias-unbiased-safepoint-based-stack-walking/) | asyncgetcalltrace, java servicability, openjdk, profiling|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
