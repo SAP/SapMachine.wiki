@@ -8,9 +8,10 @@
 ## [](#Linux) Linux
 
 * Download the archive and unpack it to an arbitrary location in the file system 
-* Set environment variable `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`)
+* Set environment variable `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-21.0.2`)
 * Add `$JAVA_HOME/bin` to the environment variable `PATH` 
 
+#### Debian or Ubuntu
 You might want to use our `.deb` packages if you're on Debian or Ubuntu:
 ```
 sudo bash
@@ -24,10 +25,10 @@ gpg --batch --export --armor 'CACB 9FE0 9150 307D 1D22 D829 6275 4C3B 3ABC FE23'
 gpgconf --kill all && rm -rf "$GNUPGHOME"
 echo "deb http://dist.sapmachine.io/debian/$(dpkg --print-architecture)/ ./" > /etc/apt/sources.list.d/sapmachine.list
 apt-get update
-apt-get -y --no-install-recommends install sapmachine-17-jdk
+apt-get -y --no-install-recommends install sapmachine-21-jdk
 rm -rf /var/lib/apt/lists/*
  
-export JAVA_HOME=/usr/lib/jvm/sapmachine-17
+export JAVA_HOME=/usr/lib/jvm/sapmachine-21
 ```
 
 On RPM based systems you can use our `.rpm` packages.
@@ -39,9 +40,9 @@ sudo bash
 
 dnf -y install ca-certificates curl
 
-curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.2/sapmachine-jdk-17.0.2-1.x86_64.rpm
+curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.2/sapmachine-jdk-21.0.2-1.x86_64.rpm
 
-dnf -y install sapmachine-jdk-17.0.2-1.x86_64.rpm
+dnf -y install sapmachine-jdk-21.0.2-1.x86_64.rpm
 ```
 
 #### CentOS
@@ -51,9 +52,9 @@ sudo bash
 
 yum -y install ca-certificates curl
 
-curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.2/sapmachine-jdk-17.0.2-1.x86_64.rpm
+curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.2/sapmachine-jdk-21.0.2-1.x86_64.rpm
 
-yum -y install sapmachine-jdk-17.0.2-1.x86_64.rpm
+yum -y install sapmachine-jdk-21.0.2-1.x86_64.rpm
 ```
 
 #### OpenSUSE
@@ -63,9 +64,9 @@ sudo bash
 
 zypper -n install ca-certificates curl
 
-curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.2/sapmachine-jdk-17.0.2-1.x86_64.rpm
+curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.2/sapmachine-jdk-21.0.2-1.x86_64.rpm
 
-zypper -n --no-gpg-checks install ./sapmachine-jdk-17.0.2-1.x86_64.rpm
+zypper -n --no-gpg-checks install ./sapmachine-jdk-21.0.2-1.x86_64.rpm
 ```
 
 
@@ -108,14 +109,16 @@ SapMachine EA builds are not signed/notarized, so you will need to disable the q
 
 ```
 brew install --cask sapmachine11-jre
-brew install --cask --no-quarantine sapmachine17-ea-jdk
+brew install --cask sapmachine17-jre
+brew install --cask sapmachine21-jre
+brew install --cask --no-quarantine sapmachine23-ea-jdk
 ```
 
 ### Direct download
 
 Alternatively, you can download and unpack (double-click in finder) the SapMachine archive for macOS to an arbitrary location in the file system. You may want to move the resulting directory to `/Library/Java/JavaVirtualMachines` (admin privileges required). If you do so, `/usr/libexec/java_home -V` will show SapMachine. Moreover, if SapMachine is the most recent JDK, the `java` command in the shell will use it. You can try this with `java -version`.
 
-If you prefer not to have SapMachine integrated in macOS' Java Framework, make sure to set `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-11.0.3`) and `PATH` (i.e. `$JAVA_HOME/bin`) environment variables.
+If you prefer not to have SapMachine integrated in macOS' Java Framework, make sure to set `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-21.0.2`) and `PATH` (i.e. `$JAVA_HOME/bin`) environment variables.
 
 ## [](#Windows) Windows
 Using the Windows Installer (download the MSI package) is the simplest way to install SapMachine on Windows.
@@ -123,12 +126,12 @@ Using the Windows Installer (download the MSI package) is the simplest way to in
 Alternatively, you can:
 
 * Download the zip archive and unpack it to an arbitrary location in the file system 
-* Add the System variable `JAVA_HOME` and set it to the root directory of the extracted archive (e.g. `C:\<...>\sapmachine-jdk-11.0.3`) 
+* Add the System variable `JAVA_HOME` and set it to the root directory of the extracted archive (e.g. `C:\<...>\sapmachine-jdk-21.0.2`) 
 * Edit the System variable `PATH` and add `%JAVA_HOME%\bin` to the `PATH`variable separated from the previous path by a semicolon.
 
 ## [](#sdkman) SDKMAN!
 
 [SDKMAN!](https://sdkman.io/) now supports SapMachine. Because of the current length limit in the SDKMAN! version string, SapMachine has to be abbreviated as `sapmchn`. Installing with SDKMAN! is as simple as:
 ```
-sdk install java 17.0.2-sapmchn
+sdk install java 17.0.10-sapmchn
 ```
