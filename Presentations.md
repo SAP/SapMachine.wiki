@@ -100,6 +100,7 @@ _Reading material: [Instrumenting Java Code to Find and Handle Unused Classes](h
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+Mar 7, 2024 | [Voxxed Days Zürich](https://voxxeddays.com/zurich/) | Zürich, Switzerland | [Schedule](https://voxxeddays.com/zurich/schedule/talk/?id=1754)
 Jun 8 - 11, 2023 | Gulaschprogrammiernacht | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/QJ8DYB/), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-using-java-agents-for-fun-and-profit), [Recording](https://www.youtube.com/watch?v=3cjDdXTKe1M)
 
 
@@ -117,7 +118,7 @@ _Reading material: [Debugging-related blog posts](https://mostlynerdless.de/blog
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Apr.    | [JavaLand](https://javaland.eu) | Nürburgring, Germany | [Schedule](https://meine.doag.org/events/javaland/2024/agenda/#eventDay.all#textSearch.Debugging%20Unveiled)
+Apr. 9 - 11, 2024 | [JavaLand](https://javaland.eu) | Nürburgring, Germany | Deep-Dive, [Schedule](https://meine.doag.org/events/javaland/2024/agenda/#eventDay.all#textSearch.Debugging%20Unveiled)
 Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/exploring-debugger-internals-to-make-you-a-better-developer)
 Jan 17, 2024 | [WeAreDevelopers Java Day](https://www.wearedevelopers.com/event/java-developer-day-january-2024) | Online | [Schedule](https://www.wearedevelopers.com/event/java-developer-day-january-2024)
 Nov 7, 2023 | [JUG Karlsruhe](https://jug-karlsruhe.de/) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/debugging/), [Slides](https://speakerdeck.com/parttimenerd/debugging-unveiled)
@@ -126,6 +127,17 @@ Oct 12, 2023 | [JUG Darmstadt](https://www.jug-da.de/) | Darmstadt, Germany | [S
 
 One-off Short Presentations
 ------------
+
+### [Inner Workings of Safepoints](https://fosdem.org/2024/schedule/event/fosdem-2024-1675-inner-workings-of-safepoints/)
+_Feb 3 -4, 2024; [FOSDEM](https://fosdem.org/2024/); Brussels, Belgium_
+
+A Java thread in the JVM regularly checks whether it should do extra work besides the execution of the bytecode. This work is done during so-called safepoints. There are two types of safepoints: local and global. This allows the JVM to do activities like method deoptimizations or stop-the-world garbage collections, where the amount of concurrency should be limited. But how do they actually work?
+
+This talk covers the implementation of global and local safepoints in the OpenJDK
+
+Based on [my blog post](https://mostlynerdless.de/blog/2023/07/31/the-inner-workings-of-safepoints/) on the same topic.
+
+[![Slides](https://github.com/SAP/SapMachine/assets/490655/d20ffa98-74fb-4a10-95b4-b1958db9761b)](https://speakerdeck.com/parttimenerd/inner-workings-of-safepoints)
 
 ### [Firefox Profiler beyond the web](https://fosdem.org/2023/schedule/event/mozilla_firefox_profiler_beyond_the_web/)
 
@@ -154,7 +166,3 @@ _Feb 2 - 3, 2019; [FOSDEM](https://archive.fosdem.org/2023/); Brussels, Belgium_
 OracleJDK, OpenJDK, AdoptOpenJDK, OpenJ9, Zulu, IcedTea, Liberica, SapMachine, GraalVM, SubstrateVM. 8, 9, 10, 11, 12, 18.3, 18.9, short-term, mid-term, long-term support release, security updates. GPLv2, Classpath Exception, Oracle Binary Code License, Technology Network License Agreement. Field of use restriction, private and commercial use, reference implementation, substantially derived, TCK/JCK, Oracle Contribution Agreement, OpenJDK Community TCK License Agreement (OCTLA), Java Community Process (JCP), Java Specification Request (JSR), Java Enhancement Proposal (JEP), Preview Features, Incubator Modules, Java (TM), Java SE compatibility, OpenJDK trademark notice.
 
 Confused? Come and hear from Java and OpenJDK veteran Volker Simonis how the Java world has been radically turned inside out in the last year and how this impacts you as a Java user or developer. After the talk you'll have a clear understanding what's going on in the Java ecosystem and you'll be ready to plan your or your companies future Java strategy.
-
-
-
-
