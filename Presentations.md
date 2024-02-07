@@ -133,11 +133,11 @@ _Feb 3 -4, 2024; [FOSDEM](https://fosdem.org/2024/); Brussels, Belgium_
 
 A Java thread in the JVM regularly checks whether it should do extra work besides the execution of the bytecode. This work is done during so-called safepoints. There are two types of safepoints: local and global. This allows the JVM to do activities like method deoptimizations or stop-the-world garbage collections, where the amount of concurrency should be limited. But how do they actually work?
 
-This talk covers the implementation of global and local safepoints in the OpenJDK
+This talk covers the implementation of global and local safepoints in the OpenJDK.
 
-Based on [my blog post](https://mostlynerdless.de/blog/2023/07/31/the-inner-workings-of-safepoints/) on the same topic.
+[Slides](https://speakerdeck.com/parttimenerd/inner-workings-of-safepoints)
 
-[![Slides](https://github.com/SAP/SapMachine/assets/490655/d20ffa98-74fb-4a10-95b4-b1958db9761b)](https://speakerdeck.com/parttimenerd/inner-workings-of-safepoints)
+[![Video](https://github.com/SAP/SapMachine/assets/490655/51c07b9b-ab38-427f-b02a-1085287bffed)](https://www.youtube.com/watch?v=hbNaQHS_Urc)
 
 ### [Firefox Profiler beyond the web](https://fosdem.org/2023/schedule/event/mozilla_firefox_profiler_beyond_the_web/)
 
