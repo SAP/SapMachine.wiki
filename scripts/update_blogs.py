@@ -137,16 +137,22 @@ if __name__ == '__main__':
         import subprocess
 
         temp_dir = tempfile.mkdtemp()
+
         subprocess.check_call(
-            "git clone https://github.com/SAP/SapMachine.wiki.git " + temp_dir,
+            f"git clone https://github.com/SAP/SapMachine.wiki.git " + temp_dir,
             shell=True)
+
+        subprocess.check_call(
+            f"git -C {temp_dir} config user.name \"SapMachine Bot\"",
+            shell=True)
+
         update_blogs_md(Path(temp_dir) / "Blogs.md")
         subprocess.check_call("git -C " + temp_dir + " add Blogs.md",
                               shell=True)
         subprocess.check_call(
             "git -C " + temp_dir + " commit -m \"Update Blogs.md\"",
             shell=True)
-        subprocess.check_call("git -C " + temp_dir + " push",
+        subprocess.check_call("git -C " + temp_dir + " push origin master",
                               shell=True)
         shutil.rmtree(temp_dir)
     else:
