@@ -156,3 +156,4 @@ if __name__ == '__main__':
         if changed:
             print(
                 "Blogs.md was changed. Please commit and push the changes.")
+
