@@ -3,15 +3,13 @@ Our team members are blogging actively on different platforms, sharing their kno
 - Johannes Bechberger
    - [Personal Blog](https://mostlynerdless.de) on which he publishes all articles and some more (on Python, ...)
    - [Friends of OpenJDK](https://foojay.io/today/author/johannes-bechberger/) on which he cross-publishes all Java articles
-   - [SAP Blogs](https://people.sap.com/parttimenerd) on which he cross-publishes selected Java articles
+
 - Andreas Steiner
-   - [SAP Blogs](https://people.sap.com/andreas.steiner4)
+   - [SAP Blogs](https://community.sap.com/t5/user/viewprofilepage/user-id/179729)
 
 - Thomas Stuefe (former team member)
-  - [SAP Blogs](https://people.sap.com/tstuefe)
+  - [SAP Blogs](https://community.sap.com/t5/user/viewprofilepage/user-id/753687)
   - [Personal Blog](https://stuefe.de/)
-
-... and more, you can find them on [SAP Blogs](https://blogs.sap.com/tags/01200615320800003576)
 
 In the following an updated list of the last blog posts:
 
