@@ -62,7 +62,7 @@ def get_last_blog_posts_from_wordpress_rss(
 
 
 posts = {"Johannes": get_last_blog_posts_from_wordpress_rss(
-    "https://mostlynerdless.de/feed/", "Java.*|OpenJDK|ebpf"), }
+    "https://mostlynerdless.de/feed/", "Java.*|OpenJDK|eBPF"), }
 
 
 def create_blog_posts_md(posts: List[BlogArticle]) -> str:
