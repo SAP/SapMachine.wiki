@@ -119,6 +119,7 @@ def update_blogs_md(blogs_file: Path) -> bool:
     if blogs_file.read_text() == blogs_md:
         return False
     blogs_file.write_text(blogs_md)
+    return True
 
 
 if __name__ == '__main__':
@@ -162,4 +163,3 @@ if __name__ == '__main__':
         if changed:
             print(
                 "Blogs.md was changed. Please commit and push the changes.")
-
