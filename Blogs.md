@@ -24,7 +24,6 @@ Feb 09, 2024 | [Is JDWP’s onjcmd feature worth using?](https://mostlynerdless.
 Jan 29, 2024 | [Hello eBPF: Recording data in event buffers (3)](https://mostlynerdless.de/blog/2024/01/29/hello-ebpf-recording-data-in-event-buffers-3/) | ebpf, hello-ebpf|
 Jan 12, 2024 | [Hello eBPF: Recording data in basic eBPF maps (2)](https://mostlynerdless.de/blog/2024/01/12/hello-ebpf-recording-data-in-basic-ebpf-maps-2/) | ebpf, hello-ebpf|
 Dec 30, 2023 | [Hello eBPF: Developing eBPF Apps in Java (1)](https://mostlynerdless.de/blog/2023/12/31/hello-ebpf-developing-ebpf-apps-in-java-1/) | ebpf, hello-ebpf|
-Dec 20, 2023 | [Using AI to Create JFR Event Descriptions](https://mostlynerdless.de/blog/2023/12/20/using-ai-to-create-jfr-event-descriptions/) | ai, jfr, java servicability, profiling|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
