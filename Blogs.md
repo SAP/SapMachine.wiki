@@ -17,7 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
-Mar 22, 2024 | [Hello eBPF: Auto Layouting Structs (7)](https://mostlynerdless.de/blog/2024/03/22/hello-ebpf-auto-layouting-structs-7/) | ebpf, hello-ebpf|
+Mar 25, 2024 | [Hello eBPF: Auto Layouting Structs (7)](https://mostlynerdless.de/blog/2024/03/25/hello-ebpf-auto-layouting-structs-7/) | ebpf, hello-ebpf|
 Mar 12, 2024 | [Hello eBPF: Ring buffers in libbpf (6)](https://mostlynerdless.de/blog/2024/03/12/hello-ebpf-ring-buffers-in-libbpf-6/) | ebpf, hello-ebpf|
 Feb 26, 2024 | [Hello eBPF: First steps with libbpf (5)](https://mostlynerdless.de/blog/2024/02/26/hello-ebpf-first-steps-with-libbpf-5/) | ebpf, hello-ebpf|
 Feb 12, 2024 | [Hello eBPF: Tail calls and your first eBPF application (4)](https://mostlynerdless.de/blog/2024/02/12/hello-ebpf-tail-calls-and-your-first-ebpf-application-4/) | ebpf, hello-ebpf|
