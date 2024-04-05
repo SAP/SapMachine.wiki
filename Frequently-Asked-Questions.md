@@ -23,7 +23,7 @@ Security updates, also known as Critical Patch Updates (CPU), are released every
 ### What platforms are supported by SapMachine?
 * Windows x64
 * macOS x64
-* macOS aarch64 (SapMachine 17 and higher)
+* macOS aarch64 (since SapMachine 17)
 * Linux x64
 * Linux x64 for Alpine/musl (since SapMachine 20 and 17.0.7)
 * Linux ppc64le (little endian)
