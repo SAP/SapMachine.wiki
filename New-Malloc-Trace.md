@@ -11,7 +11,7 @@ The new implementation has the following benefits:
 * the option to track only a fraction of the allocation calls to reduce overhead (both memory and CPU time)
 
 # How to enable the trace
-The trace needs a library call libmallochooks to be preloaded at the start of the VM. This is usually done by the VM itself via the `-XX:+UseMallocHooks` flag. There are scenarios when this doesn't work. For example when the VM is not launched via `java`, but loading `libjvm.so` in a launcher. In this case the launcher has to be started with the following environment variable set:
+The trace needs a library called `libmallochooks` to be preloaded at the start of the VM. This is usually done by the VM itself via the `-XX:+UseMallocHooks` flag. There are scenarios when this doesn't work. For example when the VM is not launched via `java`, but loading `libjvm.so` in a launcher. In this case the launcher has to be started with the following environment variable set:
 * For Linux: `LD_PRELOAD=<path-to-vm>/lib/libmallochooks.so`
 * For MacOSX: `DYLD_INSERT_LIBRARIES=<path-to-vm>/lib/libmallochooks.dylib`
 
