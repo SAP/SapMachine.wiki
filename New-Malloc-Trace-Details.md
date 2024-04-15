@@ -22,3 +22,14 @@ A VM started with `-XX:+UseMallocHooks` can then be instructed to start a malloc
 * `-force`: Normally the enable command fails if the trace is already enabled. Using `-force` disables and the enables the trace in this case.
 * `-track-free`: If given, not only the allocation calls like `malloc` or `calloc` are tracked, but freeing the memory is tracked too. This means the result contains on the memory allocation still used. Note that this features consumes significantly more memory.
 * `-detailed-stats`: If given some internal statistics about the memory use and performance overhead of the trace is sampled and can later be retrieved via the `MallocTrace.dump` command. Note that this decreases the performance of the trace slightly.
+
+# How to get the results
+
+To get the collected statistics the `jcmd <pid> MallocTrace.dump` command is used. This command support several options:
+* `-dump-file`: This instructs the VM to send the output not the the jcmd, but write it to the given file instead. The special filenames `stdout` and `stderr` can be used to dump the output the the std output or error streams of the tracked VM. A side effect of using this option is, that the dump itself uses less memory, since the output has not to be cached by the VM.
+* `-filter`: This instructs the dump command to only include stack traces which contain a function, which contains the given filter string. 
+* `max-entries`: This sets the number of stacks to include in the dump. The default is 10.
+* `-percentage`: If given, the dump dump all stacks, until the given percentage of the total allocation size is reached. If the `-sort-by-count` option is set, the percentage is now related to the allocation count.
+* `-sort-by-count`: If given, the output is not sorted by allocation size, but by allocation count instead.
+* `-internal-stats`: If given, some internal statistics are included at the end of the dump. This includes information like the memory used.
+ 
