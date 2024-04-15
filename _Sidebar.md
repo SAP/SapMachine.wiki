@@ -14,6 +14,7 @@
 * [OnOutOfMemoryError switches](Handling-of-OnOutOfMemoryError-switches-in-the-SapMachine)
 * [High Memory Reports](SapMachine-High-Memory-Reports)
 * [Malloc Tracer](SapMachine-MallocTracer)
+* [New Malloc Trace](New-Malloc-Trace)
 * [Vitals](SapMachine-Vitals)
 
 # Advocacy
