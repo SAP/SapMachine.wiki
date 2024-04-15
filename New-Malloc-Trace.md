@@ -24,4 +24,4 @@ To get a list of all the options the jcmds supports, use
 
 `jcmd help MallocTrace.dump`.
 
-To get more information see [this page](New-Malloc-Trace-Details).
+For more information see [this page](New-Malloc-Trace-Details).
