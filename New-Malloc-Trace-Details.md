@@ -32,4 +32,5 @@ To get the collected statistics the `jcmd <pid> MallocTrace.dump` command is use
 * `-percentage`: If given, the dump dump all stacks, until the given percentage of the total allocation size is reached. If the `-sort-by-count` option is set, the percentage is now related to the allocation count.
 * `-sort-by-count`: If given, the output is not sorted by allocation size, but by allocation count instead.
 * `-internal-stats`: If given, some internal statistics are included at the end of the dump. This includes information like the memory used.
- 
+
+As an alternative to using `jcmd`, the trace can be enabled via [VM Flags](New-Malloc-Trace-VM-Options) too.
