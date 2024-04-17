@@ -20,8 +20,8 @@ If you only want to see the memory currently still in use, you must enable the m
 
 To get a list of all the options the jcmds supports, use
 
-`jcmd help MallocTrace.enable`.
+`jcmd <pid> help MallocTrace.enable`.
 
-`jcmd help MallocTrace.dump`.
+`jcmd <pid> help MallocTrace.dump`.
 
 For more information see [this page](New-Malloc-Trace-Details).
