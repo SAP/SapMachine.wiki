@@ -18,7 +18,7 @@ The malloc trace can be disabled via:
 
 If you only want to see the memory currently still in use, you must enable the malloc trace with the `-track-free` flag. Note that this uses more additional memory and costs some additional performance.
 
-To get a list of all the options the jcmds supports, use
+To get a list of all the jcmd options supported by the VM use
 
 `jcmd <pid> help MallocTrace.enable`.
 
