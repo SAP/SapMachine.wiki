@@ -1,6 +1,6 @@
 # Quickstart Guide
 
-The new malloc trace allows to track all native memory allocations (apart from mmap calls) in the JVM process. To be able to use the trace, the VM has to be started with the `-XX:+UseMallocHooks` flag. Then the malloc trace can be enabled via the folliwing `jcmd` (`<pid>` is the process id of the VM process):
+The new malloc trace allows to track all native memory allocations (apart from mmap calls) in the JVM process. To be able to use the trace, the VM has to be started with the `-XX:+UseMallocHooks` flag. Then the malloc trace can be enabled via the following `jcmd` (`<pid>` is the process id of the VM process):
 
 `jcmd <pid> MallocTrace.enable`
 
