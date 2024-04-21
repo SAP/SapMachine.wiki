@@ -58,6 +58,7 @@ _[Collection of reading material](https://mostlynerdless.de/profiling-talks/)_
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 Jun 28, 2024 | [KCDC](https://www.kcdc.info/) | Kansas City, US | [Schedule](https://www.kcdc.info/sessions)
+May 29, 2024 | [jPrime](https://jprime.io/) | Sofia, Bulgaria | [Schedule](https://jprime.io/agenda/202)
 Apr 4, 2024 | [JUG Vilnius](https://vilnius-jug.lt/) | Vilinus, Lithuania | [Schedule](https://www.facebook.com/events/1588857285210518
 Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/writing-a-java-profiler-in-pure-java)
 Nov 9, 2023 | [J-Fall](https://jfall.nl) | Ede, Netherlands | [Recording](https://www.youtube.com/watch?v=R1wJEhifkEo)
@@ -126,6 +127,21 @@ Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Sc
 Jan 17, 2024 | [WeAreDevelopers Java Day](https://www.wearedevelopers.com/event/java-developer-day-january-2024) | Online | [Schedule](https://www.wearedevelopers.com/event/java-developer-day-january-2024)
 Nov 7, 2023 | [JUG Karlsruhe](https://jug-karlsruhe.de/) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/debugging/), [Slides](https://speakerdeck.com/parttimenerd/debugging-unveiled)
 Oct 12, 2023 | [JUG Darmstadt](https://www.jug-da.de/) | Darmstadt, Germany | [Schedule](https://www.jug-da.de/2023/10/Debugging-Unveiled/), [Slides](https://speakerdeck.com/parttimenerd/debugging-unveiled-exploring-debugger-internals-to-make-you-a-better-developer)
+
+Building a Lightning Fast Firewall with Java & eBPF
+---------
+eBPF is buzzing all over the cloud native world, as the cutting-edge technology reshaping the way we understand performance, security, and observability within kernel space. Java, with its recent strides in modernization and optimization, from enhancing startup times to facilitating native execution and advancing machine learning applications, stands at the cusp of this transformative era.
+
+
+Join us in this journey, where we will embark on an ambitious challenge to write and build a high-throughput firewall leveraging the combined power of eBPF and Java. We'll start with a deep dive into eBPF's capabilities for kernel-level packet manipulation, then transition to how Java's latest advancements, particularly through Project Panama, enable seamless native code invocation and interoperability. Our focus will then converge to a hands-on demonstration of building a simple firewall using eBPF and Java, integrating kernel-level operations with high-level programming for real-time performance enhancements. 
+
+Attendees will gain practical insights into deploying eBPF programs from Java using the hello-ebpf library, managing packet flows efficiently, and implementing firewall rules with precision, leveraging the strengths of both worlds.
+
+_Reading material: My [blog series](https://github.com/parttimenerd/hello-ebpf) on developing [hello-ebpf](https://mostlynerdless.de/blog/tag/hello-ebpf/), a Java library for eBPF_
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Aug 28, 2024 | [Copenhagen Developer Festival](https://cphdevfest.com) | Copenhagen, Denmark | [Schedule](https://cphdevfest.com/agenda/build-a-lightning-fast-firewall-with-java-and-ebpf-0p8u/0bsmnwzqrzp)
 
 
 One-off Short Presentations
