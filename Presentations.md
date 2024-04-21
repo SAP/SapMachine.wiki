@@ -143,12 +143,34 @@ Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 Aug 28, 2024 | [Copenhagen Developer Festival](https://cphdevfest.com) | Copenhagen, Denmark | [Schedule](https://cphdevfest.com/agenda/build-a-lightning-fast-firewall-with-java-and-ebpf-0p8u/0bsmnwzqrzp)
 
+Non-Java Presentations
+-----------
+
+## Python 3.12's new monitoring and debugging API
+
+Python 3.12 introduced a new low impact monitoring API with [PEP669](https://peps.python.org/pep-0669/) which can be used to implement far faster debuggers than ever before. This talk will give you an introduction to the new API and show you how it can be used to write a simple debugger from scratch.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Apr 24, 2024 | [PyCon.DE](https://2024.pycon.de/) | Berlin, Germany | [Schedule](https://pretalx.com/pyconde-pydata-2024/talk/P7AG9A/) [Slides](https://speakerdeck.com/parttimenerd/python-3-dot-12-s-new-monitoring-and-debugging-api-pyconde-2024)
+Feb 3 - 4, 2024 | FOSDEM](https://fosdem.org/2024/) | Brussels, Belgium | [Schedule with Recording](https://fosdem.org/2024/schedule/event/fosdem-2024-1678-python-3-12-s-new-monitoring-and-debugging-api/), [Slides](https://speakerdeck.com/parttimenerd/python-3-dot-12-s-new-monitoring-and-debugging-api)
+
+## Let’s create a Python Debugger together
+
+Python long lagged a good monitoring and profiling API. It had only the simplistic sys.settrace API, which had a high overhead and couldn't be configured appropriately. The new API, released in October 2023, will change this by offering a proper fine-grained and well-designed monitoring API while also making the commonly used operations fast.
+
+This talk will give you an introduction to the new API and its design major design decisions and show you how you can use it to write a simple debugger from scratch.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Apr 4, 2024 | [PyCon Lithuania](https://pycon.lt/2024/talks/KPAPX8) | Vilnius, Lithuania | [Schedule](https://pycon.lt/2024/talks/KPAPX8), [Slides](https://speakerdeck.com/parttimenerd/lets-create-a-python-debugger-together-pyconlt-2024) 
+
 
 One-off Short Presentations
 ------------
 
 ### [Inner Workings of Safepoints](https://fosdem.org/2024/schedule/event/fosdem-2024-1675-inner-workings-of-safepoints/)
-_Feb 3 -4, 2024; [FOSDEM](https://fosdem.org/2024/); Brussels, Belgium_
+_Feb 3 - 4, 2024; [FOSDEM](https://fosdem.org/2024/); Brussels, Belgium_
 
 A Java thread in the JVM regularly checks whether it should do extra work besides the execution of the bytecode. This work is done during so-called safepoints. There are two types of safepoints: local and global. This allows the JVM to do activities like method deoptimizations or stop-the-world garbage collections, where the amount of concurrency should be limited. But how do they actually work?
 
