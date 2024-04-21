@@ -29,6 +29,7 @@ _[Collection of reading material](https://mostlynerdless.de/profiling-talks/)_
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+Apr 25, 2024 | [JUG Berlin-Brandenburg](https://www.meetup.com/de-DE/jug-bb/) | Berlin, Germany | [Schedule](https://www.meetup.com/de-DE/jug-bb/events/300367356/)
 Nov 21 - 23, 2023 | [JCon World](https://2023.world.jcon.one/) | Online | [Schedule](https://sched.co/1RRZ7)
 Oct 18 - 19, 2023 | [Basel One](https://baselone.ch/one) | Basel, Switzerland | [Schedule](https://baselone.ch/speech.html?id=771854C5-8D91-4397-8F2D-BDC421D3CD61)
 Sep 12, 2023 | [JavaForum Nord](https://javaforumnord.de/2023/programm/) | Hannover, Germany |
@@ -56,6 +57,7 @@ _[Collection of reading material](https://mostlynerdless.de/profiling-talks/)_
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+Apr 4, 2024 | [JUG Vilnius](https://vilnius-jug.lt/) | Vilinus, Lithuania | [Schedule](https://www.facebook.com/events/1588857285210518
 Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/writing-a-java-profiler-in-pure-java)
 Nov 9, 2023 | [J-Fall](https://jfall.nl) | Ede, Netherlands | [Recording](https://www.youtube.com/watch?v=R1wJEhifkEo)
 Oct 2 - 6, 2023 | [Devoxx Belgium](https://devoxx.be/2023-schedule/) | Antwerp, Belgium | [Schedule](https://devoxx.be/talk/?id=39109), [Slides](https://speakerdeck.com/parttimenerd/write-your-own-java-profiler-in-240-lines-of-pure-java), [Recording](https://www.youtube.com/watch?v=Mxcp2khJ4fw)
@@ -150,7 +152,6 @@ This talk is based on my blog posts [Firefox Profiler beyond the web](https://mo
 [![Recording from FOSDEM](https://mostlynerdless.de/files/blog/231122-100900.png)](https://www.youtube.com/watch?v=HWPnzbCvua0)
 
 ### [AsyncGetStackTrace](https://fosdem.org/2023/schedule/event/asyncgetstacktrace_the_improved_version_of_asyncgetcalltrace_jep_435/)
-
 _Feb 4 - 5, 2023; [FOSDEM](https://archive.fosdem.org/2023/); Brussels, Belgium_ 
 
 Java profiling relies heavily on the AsyncGetCallTrace API. But this API has major drawbacks: It is unofficial, not well-tested, and omits important information. I propose AsyncGetStackTrace (JEP Candidate 435) as an improved replacement.
