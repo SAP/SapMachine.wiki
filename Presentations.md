@@ -57,7 +57,7 @@ _[Collection of reading material](https://mostlynerdless.de/profiling-talks/)_
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/writing-a-java-profiler-in-pure-java)
-Nov 9, 2023 | [J-Fall](https://jfall.nl) | Ede, Netherlands |
+Nov 9, 2023 | [J-Fall](https://jfall.nl) | Ede, Netherlands | [Recording](https://www.youtube.com/watch?v=R1wJEhifkEo)
 Oct 2 - 6, 2023 | [Devoxx Belgium](https://devoxx.be/2023-schedule/) | Antwerp, Belgium | [Schedule](https://devoxx.be/talk/?id=39109), [Slides](https://speakerdeck.com/parttimenerd/write-your-own-java-profiler-in-240-lines-of-pure-java), [Recording](https://www.youtube.com/watch?v=Mxcp2khJ4fw)
 Sep 14 - 15, 2023 | [code.talks](https://codetalks.de/) | Hamburg, Germany | [Schedule](https://codetalks.de/program#talk-1748?event=8), [Recording](https://www.youtube.com/watch?v=ihD_Cz3sK9I)
 Jul 13, 2023 | [JUG Mannheim](http://www.majug.de) | Mannheim, Germany | [Schedule](http://www.majug.de/2023/07/13/writing-a-java-profiler/)
@@ -94,13 +94,13 @@ Java agents and instrumentation of a few lines of code can save you a lot of eff
 
 _Reading material: [Instrumenting Java Code to Find and Handle Unused Classes](https://mostlynerdless.de/blog/2023/04/06/instrumenting-java-code-to-find-and-handle-unused-classes/) and [Class Loader Hierarchies](https://mostlynerdless.de/blog/2023/06/02/class-loader-hierarchies/)_
 
-[![Recording from GPN 2023](https://mostlynerdless.de/files/blog/231122-091823.png)](https://www.youtube.com/watch?v=3cjDdXTKe1M)
+[![Recording from VoxxedDays 2024](https://github.com/SAP/SapMachine/assets/490655/f8cbfcef-7428-4153-b2d1-0f0f1e8f2681)](https://www.youtube.com/watch?v=3cjDdXTKe1M)
 
-[![Slides](https://mostlynerdless.de/files/blog/231122-090651.png)](https://speakerdeck.com/parttimenerd/instrument-to-remove-using-java-agents-for-fun-and-profit)
+[![Slides](https://mostlynerdless.de/files/blog/231122-090651.png)](https://speakerdeck.com/parttimenerd/instrument-to-remove-voxxeddays-zurich-2024)
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Mar 7, 2024 | [Voxxed Days Zürich](https://voxxeddays.com/zurich/) | Zürich, Switzerland | [Schedule](https://voxxeddays.com/zurich/schedule/talk/?id=1754)
+Mar 7, 2024 | [Voxxed Days Zürich](https://voxxeddays.com/zurich/) | Zürich, Switzerland | [Schedule](https://voxxeddays.com/zurich/schedule/talk/?id=1754), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-voxxeddays-zurich-2024), [Recording](https://www.youtube.com/watch?v=JnJgvcZo7b8)
 Jun 8 - 11, 2023 | Gulaschprogrammiernacht | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/QJ8DYB/), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-using-java-agents-for-fun-and-profit), [Recording](https://www.youtube.com/watch?v=3cjDdXTKe1M)
 
 
