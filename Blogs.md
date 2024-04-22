@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Apr 22, 2024 | [Hello eBPF: XDP-based Packet Filter (9)](https://mostlynerdless.de/blog/2024/04/22/hello-ebpf-xdp-based-packet-filter-9/) | ebpf, hello-ebpf|
 Apr 09, 2024 | [Hello eBPF: Generating C Code (8)](https://mostlynerdless.de/blog/2024/04/09/hello-ebpf-generating-c-code-8/) | ebpf, hello-ebpf|
 Mar 25, 2024 | [Hello eBPF: Auto Layouting Structs (7)](https://mostlynerdless.de/blog/2024/03/25/hello-ebpf-auto-layouting-structs-7/) | ebpf, hello-ebpf|
 Mar 12, 2024 | [Hello eBPF: Ring buffers in libbpf (6)](https://mostlynerdless.de/blog/2024/03/12/hello-ebpf-ring-buffers-in-libbpf-6/) | ebpf, hello-ebpf|
@@ -24,7 +25,6 @@ Feb 26, 2024 | [Hello eBPF: First steps with libbpf (5)](https://mostlynerdless.
 Feb 12, 2024 | [Hello eBPF: Tail calls and your first eBPF application (4)](https://mostlynerdless.de/blog/2024/02/12/hello-ebpf-tail-calls-and-your-first-ebpf-application-4/) | ebpf, hello-ebpf|
 Feb 09, 2024 | [Is JDWP’s onjcmd feature worth using?](https://mostlynerdless.de/blog/2024/02/09/is-jdwps-onjcmd-feature-worth-using/) | debugging, jdwp, openjdk|
 Jan 29, 2024 | [Hello eBPF: Recording data in event buffers (3)](https://mostlynerdless.de/blog/2024/01/29/hello-ebpf-recording-data-in-event-buffers-3/) | ebpf, hello-ebpf|
-Jan 12, 2024 | [Hello eBPF: Recording data in basic eBPF maps (2)](https://mostlynerdless.de/blog/2024/01/12/hello-ebpf-recording-data-in-basic-ebpf-maps-2/) | ebpf, hello-ebpf|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
