@@ -140,7 +140,7 @@ _Reading material: My [blog series](https://github.com/parttimenerd/hello-ebpf) 
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Sep 26 - 27, 2024 | [InfoQ Dev Summit](https://devsummit.infoq.com/conference/munich2024) | Munich, Germany
+Sep 26 - 27, 2024 | [InfoQ Dev Summit](https://devsummit.infoq.com/conference/munich2024) | Munich, Germany | [Schedule](https://devsummit.infoq.com/presentation/munich2024/building-lightning-fast-firewall-java-ebpf)
 Aug 28, 2024 | [Copenhagen Developer Festival](https://cphdevfest.com) | Copenhagen, Denmark | [Schedule](https://cphdevfest.com/agenda/build-a-lightning-fast-firewall-with-java-and-ebpf-0p8u/0bsmnwzqrzp)
 
 Non-Java Presentations
