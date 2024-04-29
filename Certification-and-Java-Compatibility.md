@@ -1,5 +1,12 @@
 SapMachine LTS releases pass the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). We've certified on the following platform/OS combinations:
 
+SapMachine 21:
+* x86 (64bit) / Ubuntu 22
+* x86 (64bit) / Windows Server 2022
+* ppc64le     / AIX 7.1
+* ppc64le     / SLES 15
+* aarch64     / macOS 14
+
 SapMachine 17:
 * x86 (64bit) / Ubuntu 20.04
 * x86 (64bit) / RHEL 8.5
