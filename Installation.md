@@ -71,6 +71,8 @@ zypper -n --no-gpg-checks install ./sapmachine-jdk-21.0.2-1.x86_64.rpm
 
 A very convenient way to install SapMachine versions and keep them up to date is to use the [SapMachine Manager](https://github.com/SAP/sapmachine-manager-for-macos). Install it from GitHub, then install the SapMachine version you need (default is the latest LTS) and SapMachine Manager will keep it up to date for you from there on. You can as well opt out from the autoupdate.
 
+<img width="693" alt="sapmachine" src="https://github.com/SAP/SapMachine/assets/26298889/dcc3ee1c-becd-4aa3-9715-b71ef13a0cec">
+
 ### Homebrew
 
 [Homebrew](https://brew.sh/) is another way to install SapMachine. Homebrew is a package manager for Mac. When you are familiar with it and maybe even use it already, you can manage your SapMachine installations with it as well.
