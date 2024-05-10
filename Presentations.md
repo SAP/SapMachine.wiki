@@ -121,7 +121,8 @@ _Reading material: [Debugging-related blog posts](https://mostlynerdless.de/blog
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Apr. 9 - 11, 2024 | [JavaLand](https://javaland.eu) | Nürburgring, Germany | Deep-Dive, [Schedule](https://meine.doag.org/events/javaland/2024/agenda/#eventDay.all#textSearch.Debugging%20Unveiled)
+Jun 3 - 5, 2024 | [Karlsruher Entwicklertag](https://entwicklertag.de/) | Karlsruhe, Germany | [Schedule](https://entwicklertag.de/programm/Debugging%20Unveiled:%20Exploring%20Debugger%20Internals%20and%20Hidden%20Gems) 
+Apr 9 - 11, 2024 | [JavaLand](https://javaland.eu) | Nürburgring, Germany | Deep-Dive, [Schedule](https://meine.doag.org/events/javaland/2024/agenda/#eventDay.all#textSearch.Debugging%20Unveiled)
 Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/exploring-debugger-internals-to-make-you-a-better-developer)
 Jan 17, 2024 | [WeAreDevelopers Java Day](https://www.wearedevelopers.com/event/java-developer-day-january-2024) | Online | [Schedule](https://www.wearedevelopers.com/event/java-developer-day-january-2024)
 Nov 7, 2023 | [JUG Karlsruhe](https://jug-karlsruhe.de/) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/debugging/), [Slides](https://speakerdeck.com/parttimenerd/debugging-unveiled)
@@ -163,6 +164,7 @@ This talk will give you an introduction to the new API and its design major desi
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+May 2, 2024 | [budapest.py](https://www.meetup.com/budapest-py) | Budapest, Hungary | [Event](https://www.linkedin.com/feed/update/urn:li:activity:7189168308217139201/), [Interview](https://www.linkedin.com/feed/update/urn:li:activity:7193147113516523520/)
 Apr 4, 2024 | [PyCon Lithuania](https://pycon.lt/2024/talks/KPAPX8) | Vilnius, Lithuania | [Schedule](https://pycon.lt/2024/talks/KPAPX8), [Slides](https://speakerdeck.com/parttimenerd/lets-create-a-python-debugger-together-pyconlt-2024) 
 
 
