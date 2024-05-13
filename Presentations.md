@@ -58,13 +58,13 @@ Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 Jun 28, 2024 | [KCDC](https://www.kcdc.info/) | Kansas City, US | [Schedule](https://www.kcdc.info/sessions)
 May 29, 2024 | [jPrime](https://jprime.io/) | Sofia, Bulgaria | [Schedule](https://jprime.io/agenda/202)
-Apr 4, 2024 | [JUG Vilnius](https://vilnius-jug.lt/) | Vilinus, Lithuania | [Schedule](https://www.facebook.com/events/1588857285210518
+Apr 4, 2024 | [JUG Vilnius](https://vilnius-jug.lt/) | Vilinus, Lithuania | [Schedule](https://www.facebook.com/events/1588857285210518)
 Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/writing-a-java-profiler-in-pure-java)
 Nov 9, 2023 | [J-Fall](https://jfall.nl) | Ede, Netherlands | [Recording](https://www.youtube.com/watch?v=R1wJEhifkEo)
 Oct 2 - 6, 2023 | [Devoxx Belgium](https://devoxx.be/2023-schedule/) | Antwerp, Belgium | [Schedule](https://devoxx.be/talk/?id=39109), [Slides](https://speakerdeck.com/parttimenerd/write-your-own-java-profiler-in-240-lines-of-pure-java), [Recording](https://www.youtube.com/watch?v=Mxcp2khJ4fw)
 Sep 14 - 15, 2023 | [code.talks](https://codetalks.de/) | Hamburg, Germany | [Schedule](https://codetalks.de/program#talk-1748?event=8), [Recording](https://www.youtube.com/watch?v=ihD_Cz3sK9I)
 Jul 13, 2023 | [JUG Mannheim](http://www.majug.de) | Mannheim, Germany | [Schedule](http://www.majug.de/2023/07/13/writing-a-java-profiler/)
-Jun 14, 2023 |[Karlsruher Entwicklertag](https://entwicklertag.de/) | Karlsruhe, Germany| _C++ Version with the title "Writing a Java Profiler from Scratch"_
+Jun 14, 2023 | [Karlsruher Entwicklertag](https://entwicklertag.de/) | Karlsruhe, Germany| _C++ Version with the title "Writing a Java Profiler from Scratch"_
 Jun 5, 2023 | [OpenValue München](https://www.meetup.com/openvaluemuenchen) | Munich, Germany | [Schedule](https://www.meetup.com/openvaluemuenchen/events/293736106/)
 
 
@@ -86,7 +86,7 @@ _[Related blog post](https://mostlynerdless.de/blog/2023/02/20/do-you-trust-prof
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Jun 8 - 11, 2023 | Gulaschprogrammiernacht | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/VFBQ88/), [Slides](https://speakerdeck.com/parttimenerd/do-you-trust-profilers-i-once-did-too), [Recording](https://www.youtube.com/watch?v=6DbjSN-nCcY)
+Jun 8 - 11, 2023 | [Gulaschprogrammiernacht](https://entropia.de/GPN21) | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/VFBQ88/), [Slides](https://speakerdeck.com/parttimenerd/do-you-trust-profilers-i-once-did-too), [Recording](https://www.youtube.com/watch?v=6DbjSN-nCcY)
 
 
 Instrument to Remove: Using Java agents for fun and profit
@@ -105,7 +105,7 @@ Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 Jul 31, 2024 | [Java Forum Stuttgart](https://www.java-forum-stuttgart.de/) | Stuttgart, Germany |
 Mar 7, 2024 | [Voxxed Days Zürich](https://voxxeddays.com/zurich/) | Zürich, Switzerland | [Schedule](https://voxxeddays.com/zurich/schedule/talk/?id=1754), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-voxxeddays-zurich-2024), [Recording](https://www.youtube.com/watch?v=JnJgvcZo7b8)
-Jun 8 - 11, 2023 | Gulaschprogrammiernacht | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/QJ8DYB/), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-using-java-agents-for-fun-and-profit), [Recording](https://www.youtube.com/watch?v=3cjDdXTKe1M)
+Jun 8 - 11, 2023 | [Gulaschprogrammiernacht](https://entropia.de/GPN21) | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/QJ8DYB/), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-using-java-agents-for-fun-and-profit), [Recording](https://www.youtube.com/watch?v=3cjDdXTKe1M)
 
 
 Debugging Unveiled: Exploring Debugger Internals and Hidden Gems
