@@ -165,7 +165,7 @@ This talk will give you an introduction to the new API and its design major desi
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-May 31, 2024 | [Gulaschprogrammiernacht](https://entropia.de/GPN22) | Karlsruhe, Germany |
+May 31, 2024 | [Gulaschprogrammiernacht](https://entropia.de/GPN22) | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn22/talk/DH3EHM/)
 May 2, 2024 | [budapest.py](https://www.meetup.com/budapest-py) | Budapest, Hungary | [Event](https://www.linkedin.com/feed/update/urn:li:activity:7189168308217139201/), [Interview](https://www.linkedin.com/feed/update/urn:li:activity:7193147113516523520/)
 Apr 4, 2024 | [PyCon Lithuania](https://pycon.lt/2024/talks/KPAPX8) | Vilnius, Lithuania | [Schedule](https://pycon.lt/2024/talks/KPAPX8), [Slides](https://speakerdeck.com/parttimenerd/lets-create-a-python-debugger-together-pyconlt-2024) 
 
