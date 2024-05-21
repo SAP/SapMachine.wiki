@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+May 21, 2024 | [Hello eBPF: Global Variables (10)](https://mostlynerdless.de/blog/2024/05/21/hello-ebpf-global-variables-10/) | ebpf, hello-ebpf|
 May 10, 2024 | [Who instruments the instrumenters?](https://mostlynerdless.de/blog/2024/05/10/who-instruments-the-instrumenters/) | java servicability, agent|
 Apr 22, 2024 | [Hello eBPF: XDP-based Packet Filter (9)](https://mostlynerdless.de/blog/2024/04/22/hello-ebpf-xdp-based-packet-filter-9/) | ebpf, hello-ebpf|
 Apr 09, 2024 | [Hello eBPF: Generating C Code (8)](https://mostlynerdless.de/blog/2024/04/09/hello-ebpf-generating-c-code-8/) | ebpf, hello-ebpf|
