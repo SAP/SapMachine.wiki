@@ -17,10 +17,11 @@
 * [New Malloc Trace](New-Malloc-Trace)
 * [Vitals](SapMachine-Vitals)
 
-# Advocacy
+# Advocacy(Presentations)
 * [Presentations](Presentations)
 * [Blogs](Blogs)
 * [Twitter](https://twitter.com/SweetSapMachine)
+* [Essential Information about Virtual Threads](Essential-Information-on-Virtual-Threads)
 
 # [Development Process](SapMachine-Development-Process)
 * [Formal Requirements of Pull Requests](Formal-Requirements-of-Pull-Requests)
