@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Jul 30, 2024 | [Hello eBPF: Write your eBPF application in Pure Java (12)](https://mostlynerdless.de/blog/2024/07/30/hello-ebpf-write-your-ebpf-application-in-pure-java-12/) | java servicability|
 Jul 02, 2024 | [Hello eBPF: BPF Type Format and 13 Thousand Generated Java Classes (11)](https://mostlynerdless.de/blog/2024/07/02/hello-ebpf-bpf-type-format-and-13-thousand-generated-java-classes-11/) | ebpf, hello-ebpf|
 Jun 28, 2024 | [Wait you can place Java annotations there?](https://mostlynerdless.de/blog/2024/06/28/wait-you-can-place-java-annotations-there/) | java, openjdk|
 May 21, 2024 | [Hello eBPF: Global Variables (10)](https://mostlynerdless.de/blog/2024/05/21/hello-ebpf-global-variables-10/) | ebpf, hello-ebpf|
@@ -25,7 +26,6 @@ Apr 22, 2024 | [Hello eBPF: XDP-based Packet Filter (9)](https://mostlynerdless.
 Apr 09, 2024 | [Hello eBPF: Generating C Code (8)](https://mostlynerdless.de/blog/2024/04/09/hello-ebpf-generating-c-code-8/) | ebpf, hello-ebpf|
 Mar 25, 2024 | [Hello eBPF: Auto Layouting Structs (7)](https://mostlynerdless.de/blog/2024/03/25/hello-ebpf-auto-layouting-structs-7/) | ebpf, hello-ebpf|
 Mar 12, 2024 | [Hello eBPF: Ring buffers in libbpf (6)](https://mostlynerdless.de/blog/2024/03/12/hello-ebpf-ring-buffers-in-libbpf-6/) | ebpf, hello-ebpf|
-Feb 26, 2024 | [Hello eBPF: First steps with libbpf (5)](https://mostlynerdless.de/blog/2024/02/26/hello-ebpf-first-steps-with-libbpf-5/) | ebpf, hello-ebpf|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
