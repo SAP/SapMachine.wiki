@@ -161,7 +161,9 @@ Python 3.12 introduced a new low impact monitoring API with [PEP669](https://pep
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Apr 24, 2024 | [PyCon.DE](https://2024.pycon.de/) | Berlin, Germany | [Schedule](https://pretalx.com/pyconde-pydata-2024/talk/P7AG9A/) [Slides](https://speakerdeck.com/parttimenerd/python-3-dot-12-s-new-monitoring-and-debugging-api-pyconde-2024)
+Oct 31 - Nov 3, 2024 | [PyCon France](https://www.pycon.fr/2024/) | Strasbourg, France |
+Sep 25 - 26, 2024 | [PyData Paris](https://pydata.org/paris2024/) | Paris, France | [Schedule](https://pretalx.com/pydata-paris-2024/talk/ZQTCPC/)
+Apr 22 - 24, 2024 | [PyCon.DE](https://2024.pycon.de/) | Berlin, Germany | [Schedule](https://pretalx.com/pyconde-pydata-2024/talk/P7AG9A/) [Slides](https://speakerdeck.com/parttimenerd/python-3-dot-12-s-new-monitoring-and-debugging-api-pyconde-2024)
 Feb 3 - 4, 2024 | [FOSDEM](https://fosdem.org/2024/) | Brussels, Belgium | [Schedule with Recording](https://fosdem.org/2024/schedule/event/fosdem-2024-1678-python-3-12-s-new-monitoring-and-debugging-api/), [Slides](https://speakerdeck.com/parttimenerd/python-3-dot-12-s-new-monitoring-and-debugging-api)
 
 ## Let’s create a Python Debugger together
@@ -190,7 +192,7 @@ This talk covers the implementation of global and local safepoints in the OpenJD
 [Slides](https://speakerdeck.com/parttimenerd/inner-workings-of-safepoints)
 
 [![Video](https://github.com/SAP/SapMachine/assets/490655/51c07b9b-ab38-427f-b02a-1085287bffed)](https://www.youtube.com/watch?v=hbNaQHS_Urc)
-
+n
 ### [Firefox Profiler beyond the web](https://fosdem.org/2023/schedule/event/mozilla_firefox_profiler_beyond_the_web/)
 
 _Feb 4 - 5, 2023; [FOSDEM](https://archive.fosdem.org/2023/); Brussels, Belgium_ 
@@ -209,6 +211,20 @@ Java profiling relies heavily on the AsyncGetCallTrace API. But this API has maj
 This talk will give an overview of AsyncGetCallTrace and AsyncGetStackTrace, their implementations, differences, and use cases, it is based on my blog post [AsyncGetStackTrace: A better Stack Trace API for the JVM](https://mostlynerdless.de/blog/2023/01/19/asyncgetstacktrace-a-better-stack-trace-api-for-the-jvm/) and related to the [JEP Candidate 435](https://openjdk.org/jeps/435).
 
 [![Recording from FOSDEM](https://mostlynerdless.de/files/blog/231122-101217.png)](https://video.fosdem.org/2023/H.1302%20(Depage)/asyncgetstacktrace_the_improved_version_of_asyncgetcalltrace_jep_435.webm?_=1)
+
+### [Writing a Linux scheduler in Java with eBPF](https://ebpf.io/summit-2024-schedule/)
+_Sep 11, 2024; [eBPF Summit](https://ebpf.io/summit-2024-schedule/); Online_
+
+Sched_ext allows you to write a Linux scheduler with eBPF. Now that it finally comes to the mainline kernel, we want to make it accessible to a new group of people: Java developers. With our prototypical hello-ebpf library, it's now possible to write Linux schedulers and more using Java.
+
+Join me in learning about sched_ext and how to write a basic scheduler implementation in "pure" Java.
+
+### [hello-ebpf: Writing eBPF programs directly in Java](https://lpc.events/event/18/contributions/1951/)
+_Sep 18 - 20, 2024; [Linux Plumbers Conference](https://lpc.events/event/18/); Vienna, Austria_
+
+While there are eBPF libraries for languages like Rust and Go, there are none for Java, one of the most popular programming languages. We developed the hello-ebpf Java library to change this. Its aim is to integrate eBPF programs seamlessly into Java applications, making it possible to write the eBPF programs themselves directly in Java.
+
+In this talk, we show the technology behind the library, its use, and how to use it to easily implement a basic packet filter and a simple Linux scheduler without writing a single line of C code.
 
 ## [Rumble in the Java Jungle](https://archive.fosdem.org/2019/schedule/event/java_jungle/) by [Volker Simonis](https://archive.fosdem.org/2019/schedule/speaker/volker_simonis/)
 
