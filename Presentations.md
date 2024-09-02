@@ -103,7 +103,7 @@ _Reading material: [Instrumenting Java Code to Find and Handle Unused Classes](h
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Jul 31, 2024 | [Java Forum Stuttgart](https://www.java-forum-stuttgart.de/) | Stuttgart, Germany |
+Jul 31, 2024 | [Java Forum Stuttgart](https://www.java-forum-stuttgart.de/) | Stuttgart, Germany | [Schedule](https://www.java-forum-stuttgart.de/vortraege/instrument-to-remove/), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-javaforum-stuttgart-2024)
 Mar 7, 2024 | [Voxxed Days Zürich](https://voxxeddays.com/zurich/) | Zürich, Switzerland | [Schedule](https://voxxeddays.com/zurich/schedule/talk/?id=1754), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-voxxeddays-zurich-2024), [Recording](https://www.youtube.com/watch?v=JnJgvcZo7b8)
 Jun 8 - 11, 2023 | [Gulaschprogrammiernacht](https://entropia.de/GPN21) | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/QJ8DYB/), [Slides](https://speakerdeck.com/parttimenerd/instrument-to-remove-using-java-agents-for-fun-and-profit), [Recording](https://www.youtube.com/watch?v=3cjDdXTKe1M)
 
@@ -122,6 +122,7 @@ _Reading material: [Debugging-related blog posts](https://mostlynerdless.de/blog
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+Jul 2, 2024 | [NYJavaSIG](https://www.javasig.com/) | New York City, USA | [Schedule](https://nyjavasig.groups.io/g/main/topic/july_2_tues_exploring/106850746)
 Jun 3 - 5, 2024 | [Karlsruher Entwicklertag](https://entwicklertag.de/) | Karlsruhe, Germany | [Schedule](https://entwicklertag.de/programm/Debugging%20Unveiled:%20Exploring%20Debugger%20Internals%20and%20Hidden%20Gems) 
 Apr 9 - 11, 2024 | [JavaLand](https://javaland.eu) | Nürburgring, Germany | Deep-Dive, [Schedule](https://meine.doag.org/events/javaland/2024/agenda/#eventDay.all#textSearch.Debugging%20Unveiled)
 Feb 21 - 23, 2024 | [ConFoo](https://confoo.ca/en/2024) | Montreal, Canada | [Schedule](https://confoo.ca/en/2024/session/exploring-debugger-internals-to-make-you-a-better-developer)
@@ -138,12 +139,18 @@ Join us in this journey, where we will embark on an ambitious challenge to write
 
 Attendees will gain practical insights into deploying eBPF programs from Java using the hello-ebpf library, managing packet flows efficiently, and implementing firewall rules with precision, leveraging the strengths of both worlds.
 
-_Reading material: My [blog series](https://github.com/parttimenerd/hello-ebpf) on developing [hello-ebpf](https://mostlynerdless.de/blog/tag/hello-ebpf/), a Java library for eBPF_
+_Reading material: My [blog series](https://github.com/parttimenerd/hello-ebpf) on developing [hello-ebpf](https://mostlynerdless.de/blog/tag/hello-ebpf/), a Java library for eBPF. More resources [here](https://gist.github.com/parttimenerd/333709035aab9734df8db1721708afc3)_
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+Nov 6 - 8 | [Øredev](https://oredev.org/) | Malmö, Sweden | [Schedule](https://oredev.org/program), joint talk with Mohammed Aboullaite
+Oct 22 - 24 | [Open Community Experience](https://www.ocxconf.org) | Mainz, Germany | [Schedule](https://www.ocxconf.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/websitePage:26bc9d91-446a-49e1-9f08-8fcc4680073e?session=ed8d65e0-96c7-433e-bd78-bf42a77ef9f4)
+Oct 7 - 11 | [Devoxx Belgium](https://devoxx.be) | Antwerp, Netherlands | [Schedule](https://devoxx.be/talk/?id=16063), joint talk with Mohammed Aboullaite
 Sep 26 - 27, 2024 | [InfoQ Dev Summit](https://devsummit.infoq.com/conference/munich2024) | Munich, Germany | [Schedule](https://devsummit.infoq.com/presentation/munich2024/building-lightning-fast-firewall-java-ebpf)
+Sep 3 - 5, 2024 | [JavaZone](https://2024.javazone.no/) | Oslo, Norway | [Schedule](https://2024.javazone.no/program/60571529-7dcf-4613-9441-361cdb50545e), [Slides](https://speakerdeck.com/parttimenerd/building-a-lightning-fast-firewall-with-java-and-ebpf-javazone-2024), joint talk with Mohammed Aboullaite
 Aug 28, 2024 | [Copenhagen Developer Festival](https://cphdevfest.com) | Copenhagen, Denmark | [Schedule](https://cphdevfest.com/agenda/build-a-lightning-fast-firewall-with-java-and-ebpf-0p8u/0bsmnwzqrzp)
+Aug 23, 2024 | [Suisse JUG](https://jug.ch) | Luzern, Switzerland | [Schedule](https://www.jug.ch/html/events/2024/fast_firewall_with_java_and_ebpf_lu.html), [Slides](https://www.jug.ch/events/slides/240822_Firewalls_in_eBPF.pdf)
+Aug 22, 2024 | [Suisse JUG](https://jug.ch) | Zürich, Switzerland | [Schedule](https://www.jug.ch/html/events/2024/fast_firewall_with_java_and_ebpf_zh.html), [Slides](https://www.jug.ch/events/slides/240822_Firewalls_in_eBPF.pdf)
 
 Non-Java Presentations
 -----------
