@@ -219,6 +219,9 @@ Sched_ext allows you to write a Linux scheduler with eBPF. Now that it finally c
 
 Join me in learning about sched_ext and how to write a basic scheduler implementation in "pure" Java.
 
+<a href="https://speakerdeck.com/parttimenerd/writing-a-linux-scheduler-in-java-with-ebpf"><img width="960" alt="image" src="https://github.com/user-attachments/assets/d78aeb7e-c554-419f-9d59-964cb3198f23"></a>
+
+
 ### [hello-ebpf: Writing eBPF programs directly in Java](https://lpc.events/event/18/contributions/1951/)
 _Sep 18 - 20, 2024; [Linux Plumbers Conference](https://lpc.events/event/18/); Vienna, Austria_
 
