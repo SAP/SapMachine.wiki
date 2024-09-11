@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Sep 10, 2024 | [Hello eBPF: Writing a Linux scheduler in Java with eBPF (15)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-writing-a-linux-scheduler-in-java-with-ebpf-15/) | ebpf, hello-ebpf|
 Sep 10, 2024 | [Hello eBPF: Collection of Resources for eBPF (14.5)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-collection-of-resources-for-ebpf-14-5/) | ebpf, hello-ebpf|
 Aug 27, 2024 | [Hello eBPF: Building a Lightning Fast Firewall with Java & eBPF (14)](https://mostlynerdless.de/blog/2024/08/27/hello-ebpf-building-a-lightning-fast-firewall-with-java-ebpf-14/) | ebpf, hello-ebpf|
 Aug 13, 2024 | [Hello eBPF: A Packet Logger in Pure Java using TC and XDP Hooks (13)](https://mostlynerdless.de/blog/2024/08/13/hello-ebpf-a-packet-logger-in-pure-java-using-tc-and-xdp-hooks-13/) | ebpf, hello-ebpf|
@@ -26,7 +27,6 @@ Jun 28, 2024 | [Wait you can place Java annotations there?](https://mostlynerdle
 May 21, 2024 | [Hello eBPF: Global Variables (10)](https://mostlynerdless.de/blog/2024/05/21/hello-ebpf-global-variables-10/) | ebpf, hello-ebpf|
 May 10, 2024 | [Who instruments the instrumenters?](https://mostlynerdless.de/blog/2024/05/10/who-instruments-the-instrumenters/) | java servicability, agent|
 Apr 22, 2024 | [Hello eBPF: XDP-based Packet Filter (9)](https://mostlynerdless.de/blog/2024/04/22/hello-ebpf-xdp-based-packet-filter-9/) | ebpf, hello-ebpf|
-Apr 09, 2024 | [Hello eBPF: Generating C Code (8)](https://mostlynerdless.de/blog/2024/04/09/hello-ebpf-generating-c-code-8/) | ebpf, hello-ebpf|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
