@@ -8,24 +8,43 @@
 
 ### Debian or Ubuntu
 
-You might want to use our `.deb` packages, if you're on Debian or Ubuntu:
+1. Add the SapMachine GPG key
 
-```sh
-sudo bash
-apt-get update
-apt-get install -y --no-install-recommends ca-certificates gnupg2 
-rm -rf /var/lib/apt/lists/*
+```
+wget -qO- https://dist.sapmachine.io/debian/sapmachine.key | sudo tee /etc/apt/trusted.gpg.d/sapmachine.asc > /dev/null
+```
 
-export GNUPGHOME="$(mktemp -d)"
-gpg --batch --keyserver hkps://keys.openpgp.org --recv-keys CACB9FE09150307D1D22D82962754C3B3ABCFE23
-gpg --batch --export --armor 'CACB 9FE0 9150 307D 1D22 D829 6275 4C3B 3ABC FE23' > /etc/apt/trusted.gpg.d/sapmachine.gpg.asc
-gpgconf --kill all && rm -rf "$GNUPGHOME"
-echo "deb http://dist.sapmachine.io/debian/$(dpkg --print-architecture)/ ./" > /etc/apt/sources.list.d/sapmachine.list
+2. Add the SapMachine repository
+
+```
+echo "deb https://dist.sapmachine.io/debian/$(dpkg --print-architecture)/ ./" | sudo tee /etc/apt/sources.list.d/sapmachine.list >/dev/null
+```
+
+3. Install the desired SapMachine version(s)
+
+```
 apt-get update
-apt-get -y --no-install-recommends install sapmachine-21-jdk
-rm -rf /var/lib/apt/lists/*
- 
-export JAVA_HOME=/usr/lib/jvm/sapmachine-21
+apt-get install sapmachine-21-jdk
+```
+
+### Alpine
+
+1. Add the SapMachine RSA key
+
+```
+wget -qO /etc/apk/keys/sapmachine-apk.rsa.pub https://dist.sapmachine.io/alpine/sapmachine-apk.rsa.pub
+```
+
+2. Add the SapMachine APK repository
+
+```
+echo "https://dist.sapmachine.io/alpine" >> /etc/apk/repositories
+```
+
+3. Install the desired SapMachine version(s)
+
+```
+apk add sapmachine-21-jdk
 ```
 
 ### RPM
