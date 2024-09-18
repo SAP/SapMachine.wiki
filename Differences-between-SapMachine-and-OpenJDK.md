@@ -73,3 +73,5 @@ The following listing shows the differences in the Java system properties betwee
 * SapMachine handles `xxxOnOutOfMemoryError` switches differently than stock OpenJDK to be more useful in cloud scenarios. For details, see [Handling of OnOutOfMemoryError switches in the SapMachine](https://github.com/SAP/SapMachine/wiki/Handling-of-OnOutOfMemoryError-switches-in-the-SapMachine). Since 11.0.12 / 16.0.2.
 
 * SapMachine prints all flags in hs_err files, not just the default ones. Comments are omitted, though. Since 11.0.13 / 17.0.1.
+
+* SapMachine has two additional JFR configurations especially for GC profiling(gc.jfc and gc_details.jfc). 
