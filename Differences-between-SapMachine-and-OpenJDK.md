@@ -74,4 +74,4 @@ The following listing shows the differences in the Java system properties betwee
 
 * SapMachine prints all flags in hs_err files, not just the default ones. Comments are omitted, though. Since 11.0.13 / 17.0.1.
 
-* SapMachine has two additional JFR configurations especially for GC profiling(gc.jfc and gc_details.jfc). 
+* SapMachine has two additional JFR configurations especially for GC profiling(gc.jfc and gc_details.jfc). Since 11.0.19 / 17.0.7.
