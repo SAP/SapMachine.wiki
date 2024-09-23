@@ -14,7 +14,7 @@ The following table lists the lifecycle dates of the current and some upcoming S
 | SapMachine 17 (LTS) | 09/2021 | 09/2026 |
 | SapMachine 21 (LTS) | 09/2023 | 09/2028 |
 | SapMachine 22 | 03/2024 | 09/2024 |
-| SapMachine 23 | 09/2024 | 03/2024 |
+| SapMachine 23 | 09/2024 | 03/2025 |
 | ...           | ...     | ...     |
 
 SapMachine supports the following platforms: linux musl(alpine), linux arm64, linux ppc64le, linux x64, windows x64, macOS x64, macOS arm64.
