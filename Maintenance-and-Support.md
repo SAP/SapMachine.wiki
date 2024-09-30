@@ -13,7 +13,6 @@ The following table lists the lifecycle dates of the current and some upcoming S
 | SapMachine 11 (LTS) | 09/2018 | 09/2023 <mark class="red">new:</mark> extended until 12/2024 |
 | SapMachine 17 (LTS) | 09/2021 | 09/2026 |
 | SapMachine 21 (LTS) | 09/2023 | 09/2028 |
-| SapMachine 22 | 03/2024 | 09/2024 |
 | SapMachine 23 | 09/2024 | 03/2025 |
 | ...           | ...     | ...     |
 
@@ -31,5 +30,6 @@ This table contains an overview of releases that are out of support:
 | SapMachine 18 | 03/2022 | 09/2022 |
 | SapMachine 19 | 09/2022 | 03/2023 |
 | SapMachine 20 | 03/2023 | 09/2023 |
+| SapMachine 22 | 03/2024 | 09/2024 |
 
 Up to SapMachine 16 and SapMachine 11.0.12 (released 7/2021) linux ppc64 be (big endian) was supported.
