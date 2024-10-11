@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Oct 11, 2024 | [The slow Death of the onjcmd Debugger Feature](https://mostlynerdless.de/blog/2024/10/11/the-slow-death-of-the-onjcmd-debugger-feature/) | debugging, jdwp, java servicability, openjdk|
 Sep 26, 2024 | [Mapping Java Thread Ids to OS Thread Ids](https://mostlynerdless.de/blog/2024/09/26/mapping-java-thread-ids-to-os-thread-ids/) | java, openjdk|
 Sep 10, 2024 | [Hello eBPF: Writing a Linux scheduler in Java with eBPF (15)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-writing-a-linux-scheduler-in-java-with-ebpf-15/) | ebpf, hello-ebpf|
 Sep 10, 2024 | [Hello eBPF: Collection of Resources for eBPF (14.5)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-collection-of-resources-for-ebpf-14-5/) | ebpf, hello-ebpf|
@@ -26,7 +27,6 @@ Jul 30, 2024 | [Hello eBPF: Write your eBPF application in Pure Java (12)](https
 Jul 02, 2024 | [Hello eBPF: BPF Type Format and 13 Thousand Generated Java Classes (11)](https://mostlynerdless.de/blog/2024/07/02/hello-ebpf-bpf-type-format-and-13-thousand-generated-java-classes-11/) | ebpf, hello-ebpf|
 Jun 28, 2024 | [Wait you can place Java annotations there?](https://mostlynerdless.de/blog/2024/06/28/wait-you-can-place-java-annotations-there/) | java, openjdk|
 May 21, 2024 | [Hello eBPF: Global Variables (10)](https://mostlynerdless.de/blog/2024/05/21/hello-ebpf-global-variables-10/) | ebpf, hello-ebpf|
-May 10, 2024 | [Who instruments the instrumenters?](https://mostlynerdless.de/blog/2024/05/10/who-instruments-the-instrumenters/) | java servicability, agent|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
