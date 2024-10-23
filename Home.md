@@ -6,7 +6,9 @@ We want to stress that this is clearly a "*friendly fork*". SAP is committed to 
 
 * Among the biggest external contributors to the OpenJDK project (see fix ratio for OpenJDK [11](https://blogs.oracle.com/java-platform-group/building-jdk-11-together), [12](https://blogs.oracle.com/java-platform-group/the-arrival-of-java-12), [13](https://blogs.oracle.com/java-platform-group/the-arrival-of-java-13), [14](https://blogs.oracle.com/java-platform-group/the-arrival-of-java-14), [15](https://blogs.oracle.com/java-platform-group/the-arrival-of-java-15), [16](https://inside.java/2021/03/16/the-arrival-of-java16/), [17](https://inside.java/2021/09/14/the-arrival-of-java17/), [18](https://inside.java/2022/03/22/the-arrival-of-java18/), [19](https://inside.java/2022/09/20/the-arrival-of-java-19/), [20](https://inside.java/2023/03/21/the-arrival-of-java-20/), [21](https://inside.java/2023/09/19/the-arrival-of-java-21/), [22](https://inside.java/2024/03/19/the-arrival-of-java-22/)).
 
-* Leading the [OpenJDK 17 updates project](https://wiki.openjdk.java.net/display/JDKUpdates/JDK+17u) and heavily supporting the [OpenJDK 11 updates project](https://wiki.openjdk.java.net/display/JDKUpdates/JDK11u).
+* Leading the [OpenJDK 17 updates project](https://wiki.openjdk.java.net/display/JDKUpdates/JDK+17u), and heavily supporting the [OpenJDK 11 updates project](https://wiki.openjdk.java.net/display/JDKUpdates/JDK11u) and [OpenJDK 21 updates project](https://wiki.openjdk.java.net/display/JDKUpdates/JDK21u)
+
+* Creator of the helpful [NullPointerExceptions JEP](https://openjdk.org/jeps/358): the exceptions now tell you what was null
 
 * Leading the [PowerPC/AIX porting project](http://openjdk.java.net/projects/ppc-aix-port/).
 
@@ -15,4 +17,7 @@ We want to stress that this is clearly a "*friendly fork*". SAP is committed to 
 * Creating tools for developers
     * [JFR Event Collection](https://sapmachine.io/jfrevents/): Information on all JFR events for a specific JDK
     * [AP-Loader](https://github.com/jvm-profiling-tools/ap-loader): AsyncProfiler in a single cross-platform JAR
+    * [Java JFR Profiler Plugin](https://plugins.jetbrains.com/plugin/20937-java-jfr-profiler): A profiler plugin for IntelliJ
+    * Contributing to [async-profiler](https://github.com/jvm-profiling-tools/async-profiler) and [JMC](https://github.com/openjdk/jmc)
+
 * [Blogging](Blogs) and [Presenting](Presentations) at Java conferences all over the globe
