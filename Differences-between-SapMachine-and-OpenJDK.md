@@ -6,6 +6,10 @@ Features not accepted via the OpenJDK reviewing process may still find their way
 
 Features which require functional changes in the code may still be acceptable. However, this will have to be decided for each particular case.
 
+## Additionally Included Software
+
+We started including [async-profiler](https://github.com/jvm-profiling-tools/async-profiler) in our distribution.
+
 ## Version numbers
 
 You can easily identify SapMachine from the output of the `java -version` command (see below). Although the version information of SapMachine and OpenJDK/OracleJDK are slightly different, the SapMachine version output still fully conforms to the format specified in the [JEP 322: Time-Based Release Versioning](http://openjdk.java.net/jeps/322) and [JEP 223: New Version-String Scheme](http://openjdk.java.net/jeps/223).
