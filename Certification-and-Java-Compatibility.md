@@ -6,7 +6,7 @@ SapMachine LTS releases pass the [Java Compatibility Kit (JCK)](http://openjdk.j
 
 * x86 (64bit) / Ubuntu 22
 * x86 (64bit) / Windows Server 2022
-* ppc64le     / AIX 7.2
+* ppc64.      / AIX 7.2
 * ppc64le     / SLES 15
 * aarch64     / macOS 14
 
