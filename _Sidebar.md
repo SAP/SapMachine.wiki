@@ -9,7 +9,6 @@
 * [Cloud Foundry Java Buildpack](Cloud-Foundry-Java-Buildpack)
 
 # [Features](Differences-between-SapMachine-and-OpenJDK)
-* [Differences between SapMachine and OpenJDK](Differences-between-SapMachine-and-OpenJDK)
 * [OpenJDK Features contributed by SAP](Features-Contributed-by-SAP)
 * [OnOutOfMemoryError switches](Handling-of-OnOutOfMemoryError-switches-in-the-SapMachine)
 * [High Memory Reports](SapMachine-High-Memory-Reports)
