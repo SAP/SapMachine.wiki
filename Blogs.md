@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Dec 03, 2024 | [hello-ebpf: Control task scheduling with a custom scheduler written in Java (16)](https://mostlynerdless.de/blog/2024/12/03/hello-ebpf-control-task-scheduling-with-a-custom-scheduler-written-in-java-16/) | ebpf, hello-ebpf, sched_ext|
 Oct 25, 2024 | [A Minimal Scheduler with eBPF, sched_ext and C](https://mostlynerdless.de/blog/2024/10/25/a-minimal-scheduler-with-ebpf-sched_ext-and-c/) | ebpf, sched_ext|
 Oct 11, 2024 | [The slow Death of the onjcmd Debugger Feature](https://mostlynerdless.de/blog/2024/10/11/the-slow-death-of-the-onjcmd-debugger-feature/) | debugging, jdwp, java servicability, openjdk|
 Sep 26, 2024 | [Mapping Java Thread Ids to OS Thread Ids](https://mostlynerdless.de/blog/2024/09/26/mapping-java-thread-ids-to-os-thread-ids/) | java, openjdk|
@@ -26,7 +27,6 @@ Aug 27, 2024 | [Hello eBPF: Building a Lightning Fast Firewall with Java & eBPF 
 Aug 13, 2024 | [Hello eBPF: A Packet Logger in Pure Java using TC and XDP Hooks (13)](https://mostlynerdless.de/blog/2024/08/13/hello-ebpf-a-packet-logger-in-pure-java-using-tc-and-xdp-hooks-13/) | ebpf, hello-ebpf|
 Jul 30, 2024 | [Hello eBPF: Write your eBPF application in Pure Java (12)](https://mostlynerdless.de/blog/2024/07/30/hello-ebpf-write-your-ebpf-application-in-pure-java-12/) | ebpf, hello-ebpf|
 Jul 02, 2024 | [Hello eBPF: BPF Type Format and 13 Thousand Generated Java Classes (11)](https://mostlynerdless.de/blog/2024/07/02/hello-ebpf-bpf-type-format-and-13-thousand-generated-java-classes-11/) | ebpf, hello-ebpf|
-Jun 28, 2024 | [Wait you can place Java annotations there?](https://mostlynerdless.de/blog/2024/06/28/wait-you-can-place-java-annotations-there/) | java, openjdk|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
