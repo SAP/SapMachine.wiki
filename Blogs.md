@@ -17,7 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
-Dec 03, 2024 | [hello-ebpf: Control task scheduling with a custom scheduler written in Java (16)](https://mostlynerdless.de/blog/2024/12/03/hello-ebpf-control-task-scheduling-with-a-custom-scheduler-written-in-java-16/) | ebpf, hello-ebpf, sched_ext|
+Dec 03, 2024 | [Hello eBPF: Control task scheduling with a custom scheduler written in Java (16)](https://mostlynerdless.de/blog/2024/12/03/hello-ebpf-control-task-scheduling-with-a-custom-scheduler-written-in-java-16/) | ebpf, hello-ebpf, sched_ext|
 Oct 25, 2024 | [A Minimal Scheduler with eBPF, sched_ext and C](https://mostlynerdless.de/blog/2024/10/25/a-minimal-scheduler-with-ebpf-sched_ext-and-c/) | ebpf, sched_ext|
 Oct 11, 2024 | [The slow Death of the onjcmd Debugger Feature](https://mostlynerdless.de/blog/2024/10/11/the-slow-death-of-the-onjcmd-debugger-feature/) | debugging, jdwp, java servicability, openjdk|
 Sep 26, 2024 | [Mapping Java Thread Ids to OS Thread Ids](https://mostlynerdless.de/blog/2024/09/26/mapping-java-thread-ids-to-os-thread-ids/) | java, openjdk|
