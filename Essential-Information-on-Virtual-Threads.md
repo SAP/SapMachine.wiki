@@ -65,6 +65,8 @@ The limitations can become bottlenecks and cause even deadlocks if all *carriers
 
 #### Pinned: Java Object Monitor (*synchronized* Statement)
 
+##### Fixed in JDK 24 by [JEP 491: Synchronize Virtual Threads without Pinning](https://openjdk.org/jeps/491)
+
 A thread is *pinned* if a thread is executing inside a *synchronized* block or method or if it is waiting to enter a *synchronized* block or method.
 
 Should this become an issue it is recommended to replace the synchronization with classes from [*java.util.concurrent*](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/package-summary.html) if possible.
@@ -76,6 +78,8 @@ Work has been done to overcome this limitation. It is still experimental but you
 Active JNI calls *pin* a virtual thread to its *carrier*. This, for instance, can happen with classloading. If the loading class has a static initializer then the vm will call it with active JNI calls on the stack. The thread will be pinned while the static initializer is running.
 
 #### *Object::wait* and Other 'Compensating' Operations
+
+##### Fixed in JDK 24 by [JEP 491: Synchronize Virtual Threads without Pinning](https://openjdk.org/jeps/491)
 
 A virtual thread blocked in *Object::wait* cannot unmout. The scheduler compensates for this by adding a temporary *carrier* to the pool if needed (see [*Object::wait*](https://github.com/openjdk/jdk/blob/0b9350e8b619bc556f36652cde6f73211be5b85b/src/java.base/share/classes/java/lang/Object.java#L373) and [*Block::begin*](https://github.com/openjdk/jdk/blob/0b9350e8b619bc556f36652cde6f73211be5b85b/src/java.base/share/classes/jdk/internal/misc/Blocker.java#L74)).
 
@@ -206,8 +210,10 @@ A *carrier* is blocked while a virtual thread is *mounted*. A virtual thread is 
 
 A virtual thread is said to be *pinned* to its *carrier thread* if
 
-* it is executing in a *synchronized* method or block
-* waiting to enter a *synchronized* method or block
+* it is executing in a *synchronized* method or block  
+  (fixed in JDK 24 by [JEP 491](https://openjdk.org/jeps/491))
+* waiting to enter a *synchronized* method or block  
+  (fixed in JDK 24 by [JEP 491](https://openjdk.org/jeps/491))
 * or has a JNI call on stack.
 
 The virtual thread cannot *unmount* when executing a blocking operation while *pinned*, i.e. it blocks its *carrier*.
