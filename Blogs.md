@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Dec 27, 2024 | [Hello eBPF: Writing a Lottery Scheduler in Pure Java with bpf_for_each Support (18)](https://mostlynerdless.de/blog/2024/12/27/hello-ebpf-writing-a-lottery-scheduler-in-pure-java-with-bpf-for-each-support-18/) | ebpf, hello-ebpf, lottery scheduling, sched_ext|
 Dec 17, 2024 | [Hello eBPF: Writing a Lottery Scheduler in Java with sched-ext (17)](https://mostlynerdless.de/blog/2024/12/17/hello-ebpf-writing-a-lottery-scheduler-in-java-with-sched-ext-17/) | ebpf, hello-ebpf, lottery scheduling, sched_ext|
 Dec 03, 2024 | [Hello eBPF: Control task scheduling with a custom scheduler written in Java (16)](https://mostlynerdless.de/blog/2024/12/03/hello-ebpf-control-task-scheduling-with-a-custom-scheduler-written-in-java-16/) | ebpf, hello-ebpf, sched_ext|
 Oct 25, 2024 | [A Minimal Scheduler with eBPF, sched_ext and C](https://mostlynerdless.de/blog/2024/10/25/a-minimal-scheduler-with-ebpf-sched_ext-and-c/) | ebpf, sched_ext|
@@ -26,7 +27,6 @@ Sep 10, 2024 | [Hello eBPF: Writing a Linux scheduler in Java with eBPF (15)](ht
 Sep 10, 2024 | [Hello eBPF: Collection of Resources for eBPF (14.5)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-collection-of-resources-for-ebpf-14-5/) | ebpf, hello-ebpf|
 Aug 27, 2024 | [Hello eBPF: Building a Lightning Fast Firewall with Java & eBPF (14)](https://mostlynerdless.de/blog/2024/08/27/hello-ebpf-building-a-lightning-fast-firewall-with-java-ebpf-14/) | ebpf, hello-ebpf|
 Aug 13, 2024 | [Hello eBPF: A Packet Logger in Pure Java using TC and XDP Hooks (13)](https://mostlynerdless.de/blog/2024/08/13/hello-ebpf-a-packet-logger-in-pure-java-using-tc-and-xdp-hooks-13/) | ebpf, hello-ebpf|
-Jul 30, 2024 | [Hello eBPF: Write your eBPF application in Pure Java (12)](https://mostlynerdless.de/blog/2024/07/30/hello-ebpf-write-your-ebpf-application-in-pure-java-12/) | ebpf, hello-ebpf|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
