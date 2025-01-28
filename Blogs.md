@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Jan 28, 2025 | [Sched-ext Scheduler Contest FOSDEM’25](https://mostlynerdless.de/blog/2025/01/28/sched-ext-scheduler-contest-fosdem25/) | ebpf, sched_ext|
 Jan 14, 2025 | [The eBPF Verifier Errors Project](https://mostlynerdless.de/blog/2025/01/14/the-ebpf-verifier-errors-project/) | ebpf|
 Dec 27, 2024 | [Hello eBPF: Writing a Lottery Scheduler in Pure Java with bpf_for_each Support (18)](https://mostlynerdless.de/blog/2024/12/27/hello-ebpf-writing-a-lottery-scheduler-in-pure-java-with-bpf-for-each-support-18/) | ebpf, hello-ebpf, lottery scheduling, sched_ext|
 Dec 17, 2024 | [Hello eBPF: Writing a Lottery Scheduler in Java with sched-ext (17)](https://mostlynerdless.de/blog/2024/12/17/hello-ebpf-writing-a-lottery-scheduler-in-java-with-sched-ext-17/) | ebpf, hello-ebpf, lottery scheduling, sched_ext|
@@ -26,7 +27,6 @@ Oct 11, 2024 | [The slow Death of the onjcmd Debugger Feature](https://mostlyner
 Sep 26, 2024 | [Mapping Java Thread Ids to OS Thread Ids](https://mostlynerdless.de/blog/2024/09/26/mapping-java-thread-ids-to-os-thread-ids/) | java, openjdk|
 Sep 10, 2024 | [Hello eBPF: Writing a Linux scheduler in Java with eBPF (15)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-writing-a-linux-scheduler-in-java-with-ebpf-15/) | ebpf, hello-ebpf|
 Sep 10, 2024 | [Hello eBPF: Collection of Resources for eBPF (14.5)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-collection-of-resources-for-ebpf-14-5/) | ebpf, hello-ebpf|
-Aug 27, 2024 | [Hello eBPF: Building a Lightning Fast Firewall with Java & eBPF (14)](https://mostlynerdless.de/blog/2024/08/27/hello-ebpf-building-a-lightning-fast-firewall-with-java-ebpf-14/) | ebpf, hello-ebpf|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
