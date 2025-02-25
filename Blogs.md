@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Feb 25, 2025 | [Helle eBPF: Concurrency Testing using Custom Linux Schedulers (19)](https://mostlynerdless.de/blog/2025/02/25/helle-ebpf-concurrency-testing-using-custom-linux-schedulers-19/) | ebpf, hello-ebpf, sched_ext|
 Feb 11, 2025 | [A Glance into JFR Class and Method Tagging](https://mostlynerdless.de/blog/2025/02/11/a-glance-into-jfr-class-and-method-tagging/) | jfr, java servicability, openjdk, profiling|
 Jan 28, 2025 | [Sched-ext Scheduler Contest FOSDEM’25](https://mostlynerdless.de/blog/2025/01/28/sched-ext-scheduler-contest-fosdem25/) | ebpf, sched_ext|
 Jan 14, 2025 | [The eBPF Verifier Errors Project](https://mostlynerdless.de/blog/2025/01/14/the-ebpf-verifier-errors-project/) | ebpf|
@@ -26,7 +27,6 @@ Dec 03, 2024 | [Hello eBPF: Control task scheduling with a custom scheduler writ
 Oct 25, 2024 | [A Minimal Scheduler with eBPF, sched_ext and C](https://mostlynerdless.de/blog/2024/10/25/a-minimal-scheduler-with-ebpf-sched_ext-and-c/) | ebpf, sched_ext|
 Oct 11, 2024 | [The slow Death of the onjcmd Debugger Feature](https://mostlynerdless.de/blog/2024/10/11/the-slow-death-of-the-onjcmd-debugger-feature/) | debugging, jdwp, java servicability, openjdk|
 Sep 26, 2024 | [Mapping Java Thread Ids to OS Thread Ids](https://mostlynerdless.de/blog/2024/09/26/mapping-java-thread-ids-to-os-thread-ids/) | java, openjdk|
-Sep 10, 2024 | [Hello eBPF: Writing a Linux scheduler in Java with eBPF (15)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-writing-a-linux-scheduler-in-java-with-ebpf-15/) | ebpf, hello-ebpf|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
