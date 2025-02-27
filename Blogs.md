@@ -17,7 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
-Feb 25, 2025 | [Helle eBPF: Concurrency Testing using Custom Linux Schedulers (19)](https://mostlynerdless.de/blog/2025/02/25/helle-ebpf-concurrency-testing-using-custom-linux-schedulers-19/) | ebpf, hello-ebpf, sched_ext|
+Feb 25, 2025 | [Hello eBPF: Concurrency Testing using Custom Linux Schedulers (19)](https://mostlynerdless.de/blog/2025/02/25/helle-ebpf-concurrency-testing-using-custom-linux-schedulers-19/) | ebpf, hello-ebpf, sched_ext|
 Feb 11, 2025 | [A Glance into JFR Class and Method Tagging](https://mostlynerdless.de/blog/2025/02/11/a-glance-into-jfr-class-and-method-tagging/) | jfr, java servicability, openjdk, profiling|
 Jan 28, 2025 | [Sched-ext Scheduler Contest FOSDEM’25](https://mostlynerdless.de/blog/2025/01/28/sched-ext-scheduler-contest-fosdem25/) | ebpf, sched_ext|
 Jan 14, 2025 | [The eBPF Verifier Errors Project](https://mostlynerdless.de/blog/2025/01/14/the-ebpf-verifier-errors-project/) | ebpf|
