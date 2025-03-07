@@ -31,7 +31,7 @@ Date    | Event    |  Location   | Links
 Apr 25, 2024 | [JUG Berlin-Brandenburg](https://www.meetup.com/de-DE/jug-bb/) | Berlin, Germany | [Schedule](https://www.meetup.com/de-DE/jug-bb/events/300367356/)
 Nov 21 - 23, 2023 | [JCon World](https://2023.world.jcon.one/) | Online | [Schedule](https://sched.co/1RRZ7)
 Oct 18 - 19, 2023 | [Basel One](https://baselone.ch/one) | Basel, Switzerland | [Schedule](https://baselone.ch/speech.html?id=771854C5-8D91-4397-8F2D-BDC421D3CD61)
-Sep 12, 2023 | [JavaForum Nord](https://javaforumnord.de/2023/programm/) | Hannover, Germany |
+Sep 12, 2023 | [JavaForum Nord](https://javaforumnord.de/2023/programm/) | Hannover, Germany | [Schedule](https://javaforumnord.de/2023/programm)
 Sep 6 - 7, 2023 | [JavaZone](https://2023.javazone.no) | Oslo, Norway | [Schedule](https://2023.javazone.no/program/d69ca0c0-fbce-4a36-8f92-21b39456c0bd), [Recording](https://vimeo.com/861946709), [Slides](https://speakerdeck.com/parttimenerd/unleash-the-power-of-open-source-java-profilers)
 Jun 14, 2023 | [Karlsruher Entwicklertag](https://entwicklertag.de/) | Karlsruhe, Germany |
 Jun 7, 2023 | [JDriven Full Stack Conference](https://jdriven.com/full-stack-conference-2023) | Nieuwegen, Netherlands |
@@ -86,6 +86,7 @@ _[Related blog post](https://mostlynerdless.de/blog/2023/02/20/do-you-trust-prof
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+Feb 26 - 28, 2025 | [ConFoo](https://confoo.ca/en/2025) | Montreal, Canada | [Schedule](https://confoo.ca/en/2025/session/do-you-trust-profilers-i-once-did-too)
 Jun 8 - 11, 2023 | [Gulaschprogrammiernacht](https://entropia.de/GPN21) | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn21/talk/VFBQ88/), [Slides](https://speakerdeck.com/parttimenerd/do-you-trust-profilers-i-once-did-too), [Recording](https://www.youtube.com/watch?v=6DbjSN-nCcY)
 
 
@@ -143,14 +144,43 @@ _Reading material: My [blog series](https://github.com/parttimenerd/hello-ebpf) 
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Nov 6 - 8 | [Øredev](https://oredev.org/) | Malmö, Sweden | [Schedule](https://oredev.org/program), joint talk with Mohammed Aboullaite
-Oct 22 - 24 | [Open Community Experience](https://www.ocxconf.org) | Mainz, Germany | [Schedule](https://www.ocxconf.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/websitePage:26bc9d91-446a-49e1-9f08-8fcc4680073e?session=ed8d65e0-96c7-433e-bd78-bf42a77ef9f4)
-Oct 7 - 11 | [Devoxx Belgium](https://devoxx.be) | Antwerp, Netherlands | [Schedule](https://devoxx.be/talk/?id=16063), joint talk with Mohammed Aboullaite
-Sep 26 - 27, 2024 | [InfoQ Dev Summit](https://devsummit.infoq.com/conference/munich2024) | Munich, Germany | [Schedule](https://devsummit.infoq.com/presentation/munich2024/building-lightning-fast-firewall-java-ebpf)
+Jan 20 - 23, 2025 | [NDC Security](https://ndc-security.com/) | Oslo, Norway | [Schedule](https://ndc-security.com/agenda/building-a-lightning-fast-firewall-with-java-and-ebpf-0tjj/0pbcs4nkx7s)
+Nov 6 - 8, 2024 | [Øredev](https://oredev.org/) | Malmö, Sweden | [Schedule](https://oredev.org/program), joint talk with Mohammed Aboullaite, [Recording](https://www.youtube.com/watch?v=fhioB5DSh14&list=PLOUKmSqExtAFpg3krEd6CXr3uIyUgP97b)
+Oct 22 - 24, 2024 | [Open Community Experience](https://www.ocxconf.org) | Mainz, Germany | [Schedule](https://www.ocxconf.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/websitePage:26bc9d91-446a-49e1-9f08-8fcc4680073e?session=ed8d65e0-96c7-433e-bd78-bf42a77ef9f4)
+Oct 7 - 11, 2024 | [Devoxx Belgium](https://devoxx.be) | Antwerp, Netherlands | [Schedule](https://devoxx.be/talk/?id=16063), joint talk with Mohammed Aboullaite, [Recording](https://www.youtube.com/watch?v=bbvDK4U9cqI)
+Sep 26 - 27, 2024 | [InfoQ Dev Summit](https://devsummit.infoq.com/conference/munich2024) | Munich, Germany | [Schedule and Recording](https://devsummit.infoq.com/presentation/munich2024/building-lightning-fast-firewall-java-ebpf)
 Sep 3 - 5, 2024 | [JavaZone](https://2024.javazone.no/) | Oslo, Norway | [Schedule](https://2024.javazone.no/program/60571529-7dcf-4613-9441-361cdb50545e), [Slides](https://speakerdeck.com/parttimenerd/building-a-lightning-fast-firewall-with-java-and-ebpf-javazone-2024), [Recording](https://vimeo.com/1006550543), joint talk with Mohammed Aboullaite
-Aug 28, 2024 | [Copenhagen Developer Festival](https://cphdevfest.com) | Copenhagen, Denmark | [Schedule](https://cphdevfest.com/agenda/build-a-lightning-fast-firewall-with-java-and-ebpf-0p8u/0bsmnwzqrzp)
+Aug 28, 2024 | [Copenhagen Developer Festival](https://cphdevfest.com) | Copenhagen, Denmark | [Schedule](https://cphdevfest.com/agenda/build-a-lightning-fast-firewall-with-java-and-ebpf-0p8u/0bsmnwzqrzp), [Recording](https://www.youtube.com/watch?v=WYwHiDyMK68)
 Aug 23, 2024 | [Suisse JUG](https://jug.ch) | Luzern, Switzerland | [Schedule](https://www.jug.ch/html/events/2024/fast_firewall_with_java_and_ebpf_lu.html), [Slides](https://www.jug.ch/events/slides/240822_Firewalls_in_eBPF.pdf)
 Aug 22, 2024 | [Suisse JUG](https://jug.ch) | Zürich, Switzerland | [Schedule](https://www.jug.ch/html/events/2024/fast_firewall_with_java_and_ebpf_zh.html), [Slides](https://www.jug.ch/events/slides/240822_Firewalls_in_eBPF.pdf)
+
+Sound of Scheduling: Writing Linux Schedulers in Java with eBPF
+-------
+eBPF is transforming Linux system capabilities, enabling the extension of  the kernel with custom process schedulers, firewalls, and more. Thanks to Java's recent native integration and a bit of compiler magic, we can now create these extensions directly in Java — and that's exactly what this talk is all about.
+
+We'll cover the fundamentals of eBPF and scheduling and how to implement a custom scheduler in Java. The session will showcase a scheduler that visualizes scheduling through sound —  each process is mapped to a musical note, offering a fun and intuitive way to understand system activity. You’ll even get the chance to control the scheduling yourself using a MIDI keyboard.
+
+Join us to learn how to craft small eBPF programs in Java that you'll really like the sound of.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+May 7, 2025 | [JUG Karlsruhe](https://jug-karlsruhe.de) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/sounds-of-scheduling/)
+Jan 20, 2025 | [Java Forum Malmö](https://foocafe.org/group/java-forum-malmo) | Malmö, Sweden | [Schedule](https://foocafe.org/event/sound-scheduling-writing-linux-schedulers-java-ebpf)
+
+### Who Instruments the Instrumenters?
+_Alternative title: Who Instruments the Instrumenters? A Practical Look at Class Generation and Transformation in Java_
+
+Ever wonder how libraries like Spring, Mockito, and JaCoCo add arbitrary behavior to existing objects or even modify them altogether? We'll demystify class generation and transformation in Java and explore how the JVM allows us to dynamically generate and modify code for instrumentation.
+
+We do this by instrumenting the code that instruments the code itself, so we can observe how, for example, Mockito alters the code to implement mocking.
+
+Through concrete examples from real-world applications, we'll uncover how these techniques enhance and instrument Java code, from creating dynamic proxies to altering bytecode at runtime. You'll gain an inside look at decompiled bytecode to understand the magic behind the scenes.
+
+By the end of this session, you'll see how Java agents and instrumentation can streamline your development process and make code manipulation both effective and enjoyable.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Apr 3, 2025 | [VoxxedDays Amsterdam](https://amsterdam.voxxeddays.com/) | Amsterdam, Netherlands | [Schedule](https://amsterdam.voxxeddays.com/talk/?id=4340)
 
 Non-Java Presentations
 -----------
@@ -161,8 +191,8 @@ Python 3.12 introduced a new low impact monitoring API with [PEP669](https://pep
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Oct 31 - Nov 3, 2024 | [PyCon France](https://www.pycon.fr/2024/) | Strasbourg, France |
-Sep 25 - 26, 2024 | [PyData Paris](https://pydata.org/paris2024/) | Paris, France | [Schedule](https://pretalx.com/pydata-paris-2024/talk/ZQTCPC/)
+Oct 31 - Nov 3, 2024 | [PyCon France](https://www.pycon.fr/2024/) | Strasbourg, France | [Schedule](https://www.pycon.fr/2024/en/talks/long-talk.html#talk-YFKQHF)
+Sep 25 - 26, 2024 | [PyData Paris](https://pydata.org/paris2024/) | Paris, France | [Schedule](https://pydata.org/paris2024/schedule#session/ZQTCPC/), [Recording](https://www.youtube.com/watch?v=H90Sf5L_FHE)
 Apr 22 - 24, 2024 | [PyCon.DE](https://2024.pycon.de/) | Berlin, Germany | [Schedule](https://pretalx.com/pyconde-pydata-2024/talk/P7AG9A/) [Slides](https://speakerdeck.com/parttimenerd/python-3-dot-12-s-new-monitoring-and-debugging-api-pyconde-2024)
 Feb 3 - 4, 2024 | [FOSDEM](https://fosdem.org/2024/) | Brussels, Belgium | [Schedule with Recording](https://fosdem.org/2024/schedule/event/fosdem-2024-1678-python-3-12-s-new-monitoring-and-debugging-api/), [Slides](https://speakerdeck.com/parttimenerd/python-3-dot-12-s-new-monitoring-and-debugging-api)
 
@@ -174,12 +204,32 @@ This talk will give you an introduction to the new API and its design major desi
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+Feb 26 - 28, 2025 | [ConFoo](https://confoo.ca/en/2025) | Montreal, Canada | [Schedule](https://confoo.ca/en/2025/session/do-you-trust-profilers-i-once-did-too)
 May 31, 2024 | [Gulaschprogrammiernacht](https://entropia.de/GPN22) | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn22/talk/DH3EHM/)
 May 2, 2024 | [budapest.py](https://www.meetup.com/budapest-py) | Budapest, Hungary | [Event](https://www.linkedin.com/feed/update/urn:li:activity:7189168308217139201/), [Interview](https://www.linkedin.com/feed/update/urn:li:activity:7193147113516523520/)
 Apr 4, 2024 | [PyCon Lithuania](https://pycon.lt/2024/talks/KPAPX8) | Vilnius, Lithuania | [Schedule](https://pycon.lt/2024/talks/KPAPX8), [Slides](https://speakerdeck.com/parttimenerd/lets-create-a-python-debugger-together-pyconlt-2024), [Recording](https://www.youtube.com/watch?v=2AWZuFPoIpI) 
 
+## Writing a Minimal Scheduler with eBPF, sched_ext, and C
 
-One-off Short Presentations
+Today, eBPF is used for software-defined networking, observability, monitoring tools, and more. Previously, creating these was labor-intensive and had a high barrier to entry. With the new scheduler extensions, we can now add custom schedulers to this list. Sched_ext allows us to write schedulers with custom policies directly in eBPF. In this talk, we’ll develop a basic FIFO (First-In-First-Out) scheduler in C to show you how to get started with writing your own. If you’re interested in diving deeper into eBPF, join us for a quick hands-on intro to custom scheduling!
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Mar 22 - 23, 2025 | [Chemnitz Linux Days](https://chemnitzer.linux-tage.de/2025/en) | Chemnitz, Germany | [Schedule](https://chemnitzer.linux-tage.de/2025/en/programm/beitrag/221)
+Feb 1 - 2, 2025 | [FOSDEM](https://archive.fosdem.org/2025/) | Brussels, Germany | [Schedule and Recording](https://fosdem.org/2025/schedule/event/fosdem-2025-4458-writing-a-minimal-scheduler-with-ebpf-schedext-and-c/)
+
+### hello-ebpf: Writing eBPF programs directly in Java
+
+While there are eBPF libraries for languages like Rust and Go, there are none for Java, one of the most popular programming languages. We developed the hello-ebpf Java library to change this. Its aim is to integrate eBPF programs seamlessly into Java applications, making it possible to write the eBPF programs themselves directly in Java.
+
+In this talk, we show the technology behind the library, its use, and how to use it to easily implement a basic packet filter and a simple Linux scheduler without writing a single line of C code.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+May 12 - 15, 2025 | [JCon Europe](https://2025.europe.jcon.one/) | Cologne, Germany | [Schedule](https://schedule.jcon.one/session/771555)
+Sep 18 - 20, 2024 | [Linux Plumbers Conference](https://lpc.events/event/18/) | Vienna, Austria | [Recording](https://www.youtube.com/watch?v=bWs5GHYpYxg)
+
+One-off Short Presentations by Johannes Bechberger
 ------------
 
 ### [Inner Workings of Safepoints](https://fosdem.org/2024/schedule/event/fosdem-2024-1675-inner-workings-of-safepoints/)
@@ -192,7 +242,7 @@ This talk covers the implementation of global and local safepoints in the OpenJD
 [Slides](https://speakerdeck.com/parttimenerd/inner-workings-of-safepoints)
 
 [![Video](https://github.com/SAP/SapMachine/assets/490655/51c07b9b-ab38-427f-b02a-1085287bffed)](https://www.youtube.com/watch?v=hbNaQHS_Urc)
-n
+
 ### [Firefox Profiler beyond the web](https://fosdem.org/2023/schedule/event/mozilla_firefox_profiler_beyond_the_web/)
 
 _Feb 4 - 5, 2023; [FOSDEM](https://archive.fosdem.org/2023/); Brussels, Belgium_ 
@@ -221,17 +271,33 @@ Join me in learning about sched_ext and how to write a basic scheduler implement
 
 <a href="https://speakerdeck.com/parttimenerd/writing-a-linux-scheduler-in-java-with-ebpf"><img width="960" alt="image" src="https://github.com/user-attachments/assets/d78aeb7e-c554-419f-9d59-964cb3198f23"></a>
 
+### [Concurrency Testing using Custom Linux Schedulers](https://fosdem.org/2025/schedule/event/fosdem-2025-4489-concurrency-testing-using-custom-linux-schedulers/)
+_Feb 1 - 2, 2025; [FOSDEM](https://archive.fosdem.org/2025/); Joint talk with Jake Hillion; Brussels, Belgium_
 
-### [hello-ebpf: Writing eBPF programs directly in Java](https://lpc.events/event/18/contributions/1951/)
-_Sep 18 - 20, 2024; [Linux Plumbers Conference](https://lpc.events/event/18/); Vienna, Austria_
+Consider you have a concurrency bug that requires threads to run in a specific order. Wouldn't it be great if you could stop and start threads at random? Prevent them from being scheduled onto the CPU? And the best part: Without the application being able to prevent this, like it could do with POSIX STOP and START signals? In come the scheduler extensions for the Linux Kernel. Introduced in version 6.12, they allow you to quickly write your own schedulers with eBPF, and can be the base for simple libraries that enable you to start and stop threads directly in the Linux kernel. This opens the possibility of creating complex scheduler scenarios at a whim.
 
-While there are eBPF libraries for languages like Rust and Go, there are none for Java, one of the most popular programming languages. We developed the hello-ebpf Java library to change this. Its aim is to integrate eBPF programs seamlessly into Java applications, making it possible to write the eBPF programs themselves directly in Java.
+In this talk, we'll show you a prototypical sched_ext-based library for concurrency testing.
 
-In this talk, we show the technology behind the library, its use, and how to use it to easily implement a basic packet filter and a simple Linux scheduler without writing a single line of C code.
+### [Advancing Java Profiling: Achieving Precision and Stability with JFR , eBPF and user context](https://fosdem.org/2025/schedule/event/fosdem-2025-4848-advancing-java-profiling-achieving-precision-and-stability-with-jfr-ebpf-and-user-context/)
+_Feb 1 - 2, 2025; [FOSDEM](https://archive.fosdem.org/2025/); Joint talk with Jaroslav Bachorik; Brussels, Belgium_
+
+Java developers struggle with the trade-off between precise profiling and application stability. Unofficial methods like AsyncGetCallTrace offer precision but risk crashes, while official APIs such as JVMTI, JMX, and StackWalker are stable but biased due to safepoint polling. Java Flight Recorder (JFR) reduces this bias but introduces interpolation errors.
+
+This talk addresses these challenges with three key topics: • Combining precise sampling with JFR’s stability to remove biases without sacrificing reliability. • Using eBPF probes and examining JVM internals for safer, detailed profiling. • Enhancing precision with user-supplied profiling contexts.
+
+We will review the history of Java profilers and discuss the future of JVM profiling, with a focus on CPU profiling. Attendees will gain insights into new methods aimed at achieving accurate, stable performance analysis in Java applications, comparing them with async-profiler and existing tools.
+
+## [Inner Workings of the FFI API in the JVM](https://fosdem.org/2025/schedule/event/fosdem-2025-5647-inner-workings-of-the-ffi-api-in-the-jvm/) by Martin Dörr
+_Feb 1 - 2, 2025; [FOSDEM](https://archive.fosdem.org/2025/); Brussels, Belgium_
+
+![Screenshot of the recording](images/ffi_fosdem_talk.png)
+
+The Foreign Function & Memory API (JEP 454) introduced a new way of interacting with libraries written in other languages. It can be used as replacement for JNI. This talk examines the inner workings of the Foreign Function Interface (FFI) API. After having it implemented for PowerPC, I'd like to discuss how the JVM handles native function calls and Java callbacks, focusing on key concepts like stack layouts, calling conventions, and cross-platform challenges. The session is intended for developers curious about the technical foundations of free and open Java technologies and how JVM enhancements like the FFI API are realized. It will shed light on the low-level mechanisms that enable seamless integration of Java with native code while maintaining the performance and safety Java developers expect.
+
 
 ## [Rumble in the Java Jungle](https://archive.fosdem.org/2019/schedule/event/java_jungle/) by [Volker Simonis](https://archive.fosdem.org/2019/schedule/speaker/volker_simonis/)
 
-_Feb 2 - 3, 2019; [FOSDEM](https://archive.fosdem.org/2023/); Brussels, Belgium_
+_Feb 2 - 3, 2019; [FOSDEM](https://archive.fosdem.org/2019/); Brussels, Belgium_
 
 OracleJDK, OpenJDK, AdoptOpenJDK, OpenJ9, Zulu, IcedTea, Liberica, SapMachine, GraalVM, SubstrateVM. 8, 9, 10, 11, 12, 18.3, 18.9, short-term, mid-term, long-term support release, security updates. GPLv2, Classpath Exception, Oracle Binary Code License, Technology Network License Agreement. Field of use restriction, private and commercial use, reference implementation, substantially derived, TCK/JCK, Oracle Contribution Agreement, OpenJDK Community TCK License Agreement (OCTLA), Java Community Process (JCP), Java Specification Request (JSR), Java Enhancement Proposal (JEP), Preview Features, Incubator Modules, Java (TM), Java SE compatibility, OpenJDK trademark notice.
 
