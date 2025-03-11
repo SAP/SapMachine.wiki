@@ -123,12 +123,12 @@ Install a cask by name:
 | SapMachine <MAJOR>  Released | `sapmachine<MAJOR>-jdk` | `sapmachine<MAJOR>-jre` |
 | SapMachine <MAJOR> Early Access | `sapmachine<MAJOR>-ea-jdk` | `sapmachine<MAJOR>-ea-jre` |
 
-SapMachine EA builds are not signed/notarized, so you must disable the quarantine flag during installation via the `--no-quarantine` option. Examples:
+Examples:
 
 ```sh
 brew install --cask sapmachine17-jre
 brew install --cask sapmachine21-jre
-brew install --cask --no-quarantine sapmachine23-ea-jdk
+brew install --cask sapmachine23-ea-jdk
 ```
 
 ### Direct download
