@@ -215,7 +215,7 @@ Today, eBPF is used for software-defined networking, observability, monitoring t
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Mar 22 - 23, 2025 | [Chemnitz Linux Days](https://chemnitzer.linux-tage.de/2025/en) | Chemnitz, Germany | [Schedule](https://chemnitzer.linux-tage.de/2025/en/programm/beitrag/221)
+Mar 22 - 23, 2025 | [Chemnitz Linux Days](https://chemnitzer.linux-tage.de/2025/en) | Chemnitz, Germany | [Schedule](https://chemnitzer.linux-tage.de/2025/en/programm/beitrag/221), [Recording](https://media.ccc.de/v/clt25-221-writing-a-minimal-scheduler-with-ebpf-sched_ext-and-c), [Slides](https://speakerdeck.com/parttimenerd/writing-a-minimal-scheduler-with-ebpf-sched-ext-and-c)
 Feb 1 - 2, 2025 | [FOSDEM](https://archive.fosdem.org/2025/) | Brussels, Germany | [Schedule and Recording](https://fosdem.org/2025/schedule/event/fosdem-2025-4458-writing-a-minimal-scheduler-with-ebpf-schedext-and-c/)
 
 ### hello-ebpf: Writing eBPF programs directly in Java
