@@ -6,6 +6,7 @@ OpenJDK provides a new feature release every six months, and a maintenance/secur
 
 In addition, every two years one feature release will be designated as Long Term Supported (LTS) release. We will support LTS releases for at least four years. This assurance will allow you to stay on a well-defined code stream, and give you time to migrate to the next, new, stable, LTS release when it becomes available. 
 
+## Supported Releases
 The following table lists the lifecycle dates of the current and some upcoming SapMachine releases:
 
 | Release    | General Availability | End of Life |
@@ -15,8 +16,18 @@ The following table lists the lifecycle dates of the current and some upcoming S
 | SapMachine 24 | 03/2025 | 09/2025 |
 | ...           | ...     | ...     |
 
-SapMachine supports the following platforms: linux musl(alpine), linux arm64, linux ppc64le, linux x64, windows x64, macOS x64, macOS arm64.
+## Supported Platforms
+SapMachine supports the following platforms: 
+* Linux arm64/aarch64
+* Linux ppc64le (little endian)
+* Linux x64
+* Linux x64 for Alpine/musl (since SapMachine 20 and 17.0.7)
+* macOS aarch64 (since SapMachine 17)
+* macOS x64
+* Windows x64
+* AIX (since SapMachine 21.0.2)
 
+## Unsupported Releases
 This table contains an overview of releases that are out of support:
 
 | Release    | General Availability | End of Life |
@@ -33,4 +44,6 @@ This table contains an overview of releases that are out of support:
 | SapMachine 22 | 03/2024 | 09/2024 |
 | SapMachine 23 | 09/2024 | 03/2025 |
 
-Up to SapMachine 16 and SapMachine 11.0.12 (released 7/2021) linux ppc64 be (big endian) was supported.
+## Unsupported Platforms
+SapMachine support for the following platforms ended: 
+* Linux ppc64be (big endian); only supported up to SapMachine 15 and SapMachine 11.0.11 (GA 04/2021) 
