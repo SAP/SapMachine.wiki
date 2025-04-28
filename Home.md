@@ -20,5 +20,6 @@ We want to stress that this is clearly a "*friendly fork*". SAP is committed to 
     * [AP-Loader](https://github.com/jvm-profiling-tools/ap-loader): AsyncProfiler in a single cross-platform JAR
     * [Java JFR Profiler Plugin](https://plugins.jetbrains.com/plugin/20937-java-jfr-profiler): A profiler plugin for IntelliJ
     * Contributing to [async-profiler](https://github.com/jvm-profiling-tools/async-profiler) and [JMC](https://github.com/openjdk/jmc)
+    * [CF Java CLI Plugin](https://github.com/SAP/cf-cli-java-plugin): A plugin for the cf CLI to easily profile Java applications and get heap and thread-dumps in Cloud Foundry
 
 * [Blogging](Blogs) and [Presenting](Presentations) at Java conferences all over the globe
