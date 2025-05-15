@@ -165,7 +165,7 @@ Join us to learn how to craft small eBPF programs in Java that you'll really lik
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 May 7, 2025 | [JUG Karlsruhe](https://jug-karlsruhe.de) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/sounds-of-scheduling/)
-Jan 20, 2025 | [Java Forum Malmö](https://foocafe.org/group/java-forum-malmo) | Malmö, Sweden | [Schedule](https://foocafe.org/event/sound-scheduling-writing-linux-schedulers-java-ebpf)
+Jan 20, 2025 | [Java Forum Malmö](https://foocafe.org/group/java-forum-malmo) | Malmö, Sweden | [Schedule](https://foocafe.org/event/sound-scheduling-writing-linux-schedulers-java-ebpf), [Slides](https://speakerdeck.com/parttimenerd/sound-of-scheduling-writing-linux-schedulers-in-java-with-ebpf)
 
 ### Who Instruments the Instrumenters?
 _Alternative title: Who Instruments the Instrumenters? A Practical Look at Class Generation and Transformation in Java_
@@ -226,7 +226,7 @@ In this talk, we show the technology behind the library, its use, and how to use
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-May 12 - 15, 2025 | [JCon Europe](https://2025.europe.jcon.one/) | Cologne, Germany | [Schedule](https://schedule.jcon.one/session/771555)
+May 12 - 15, 2025 | [JCon Europe](https://2025.europe.jcon.one/) | Cologne, Germany | [Schedule](https://schedule.jcon.one/session/771555), [Slides](https://speakerdeck.com/parttimenerd/hello-ebpf-writing-ebpf-programs-directly-in-java-6e325b19-2c79-45cc-9b88-d938978ff5f2)
 Sep 18 - 20, 2024 | [Linux Plumbers Conference](https://lpc.events/event/18/) | Vienna, Austria | [Recording](https://www.youtube.com/watch?v=bWs5GHYpYxg)
 
 One-off Short Presentations by Johannes Bechberger
