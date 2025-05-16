@@ -164,7 +164,8 @@ Join us to learn how to craft small eBPF programs in Java that you'll really lik
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-May 7, 2025 | [JUG Karlsruhe](https://jug-karlsruhe.de) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/sounds-of-scheduling/)
+Jun 19 - 22, 2025 | [Gulaschprogrammiernacht](https://entropia.de/GPN23) | Karlsruhe, Germany | 
+May 7, 2025 | [JUG Karlsruhe](https://jug-karlsruhe.de) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/sounds-of-scheduling/), joint talk with David Kiefer
 Jan 20, 2025 | [Java Forum Malmö](https://foocafe.org/group/java-forum-malmo) | Malmö, Sweden | [Schedule](https://foocafe.org/event/sound-scheduling-writing-linux-schedulers-java-ebpf), [Slides](https://speakerdeck.com/parttimenerd/sound-of-scheduling-writing-linux-schedulers-in-java-with-ebpf)
 
 ### Who Instruments the Instrumenters?
