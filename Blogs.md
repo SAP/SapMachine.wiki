@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Jun 11, 2025 | [Java 25’s new CPU-Time Profiler (1)](https://mostlynerdless.de/blog/2025/06/11/java-25s-new-cpu-time-profiler-1/) | jfr, java servicability, openjdk, profiling|
 May 20, 2025 | [Taming the Bias: Unbiased* Safepoint-Based Stack Walking in JFR](https://mostlynerdless.de/blog/2025/05/20/taming-the-bias-unbiased-safepoint-based-stack-walking-in-jfr/) | jfr, java servicability, openjdk, profiling|
 May 09, 2025 | [CAP in the pocket: Developing Java Applications on your Phone](https://mostlynerdless.de/blog/2025/05/09/cap-in-the-pocket-developing-java-applications-on-your-phone/) | android, cap, java, openjdk|
 Mar 25, 2025 | [Hello eBPF: A scheduler controlled by sound (20)](https://mostlynerdless.de/blog/2025/03/25/hello-ebpf-a-scheduler-controlled-by-sound-20/) | ebpf, hello-ebpf, sched_ext|
@@ -25,7 +26,6 @@ Feb 25, 2025 | [Hello eBPF: Concurrency Testing using Custom Linux Schedulers (1
 Feb 11, 2025 | [A Glance into JFR Class and Method Tagging](https://mostlynerdless.de/blog/2025/02/11/a-glance-into-jfr-class-and-method-tagging/) | jfr, java servicability, openjdk, profiling|
 Jan 28, 2025 | [Sched-ext Scheduler Contest FOSDEM’25](https://mostlynerdless.de/blog/2025/01/28/sched-ext-scheduler-contest-fosdem25/) | ebpf, sched_ext|
 Jan 14, 2025 | [The eBPF Verifier Errors Project](https://mostlynerdless.de/blog/2025/01/14/the-ebpf-verifier-errors-project/) | ebpf|
-Dec 27, 2024 | [Hello eBPF: Writing a Lottery Scheduler in Pure Java with bpf_for_each Support (18)](https://mostlynerdless.de/blog/2024/12/27/hello-ebpf-writing-a-lottery-scheduler-in-pure-java-with-bpf-for-each-support-18/) | ebpf, hello-ebpf, lottery scheduling, sched_ext|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
