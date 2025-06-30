@@ -49,34 +49,25 @@ apk add sapmachine-21-jdk
 
 ### RPM
 
-On RPM-based systems, you can use our `.rpm` packages.
+On RPM-based systems, e.g. Fedora, CentOS, or OpenSUSE, you can use our `.rpm` packages.
 
-#### Fedora
+#### Using yum
 
-```sh
-sudo bash
-dnf -y install ca-certificates curl
-curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.7/sapmachine-jdk-21.0.7-1.x86_64.rpm
-dnf -y install sapmachine-jdk-21.0.7-1.x86_64.rpm
-```
-
-#### CentOS
+To use SapMachine RPM repositories with the yum package manager, you need to import the public key and add the repository to the system list. E.g. run the following commands:
 
 ```sh
-sudo bash
-yum -y install ca-certificates curl
-curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.7/sapmachine-jdk-21.0.7-1.x86_64.rpm
-yum -y install sapmachine-jdk-21.0.7-1.x86_64.rpm
+sudo rpm --import https://dist.sapmachine.io/rpm/sapmachine.key
+sudo curl -L -o /etc/yum.repos.d/sapmachine.repo https://dist.sapmachine.io/rpm/sapmachine.repo
+sudo yum install -y sapmachine-24-jdk
 ```
 
-#### OpenSUSE
+#### Using zypper
 
 ```sh
-sudo bash
-zypper -n install ca-certificates curl
-curl -L -O https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.7/sapmachine-jdk-21.0.7-1.x86_64.rpm
-zypper -n --no-gpg-checks install ./sapmachine-jdk-21.0.7-1.x86_64.rpm
+sudo zypper addrepo https://dist.sapmachine.io/rpm/sapmachine.repo; sudo zypper refresh
+sudo zypper install sapmachine-24-jdk
 ```
+
 
 ### [](#linux-download) Direct download
 
