@@ -14,14 +14,14 @@ The following table lists the lifecycle dates of the current and some upcoming S
 | SapMachine 17 (LTS) | 09/2021 | 09/2026 |
 | SapMachine 21 (LTS) | 09/2023 | 09/2028 |
 | SapMachine 24 | 03/2025 | 09/2025 |
-| SapMachine 25 (LTS) | 09/2025 | 09/2030 |
+| SapMachine 25 (LTS) | planned for 09/2025 | 09/2030 |
 | ...           | ...     | ...     |
 
 ## Supported Platforms
 SapMachine supports the following platforms: 
 * Linux arm64/aarch64
 * Linux ppc64le (little endian)
-* Linux x64
+* Linux x64 (glibc)
 * Linux x64 for Alpine/musl (since SapMachine 20 and 17.0.7)
 * macOS aarch64 (since SapMachine 17)
 * macOS x64
@@ -45,7 +45,7 @@ This table contains an overview of releases that are out of support:
 | SapMachine 22 | 03/2024 | 09/2024 |
 | SapMachine 23 | 09/2024 | 03/2025 |
 
-\** We stopped our Backporting efforts in 2024 for all platforms on SapMachine 11. Due to SAP-internal reasons we decided _only_for_linux_x64_(glibc)_ to build additional releases and make them available on github.com. 
+\** In 2024, we stopped the backporting efforts for all platforms on SapMachine 11. For SAP-internal reasons, additional releases for **_only Linux x64 (glibc)_** will be built for a limited time and may be discontinued without further notice. We strongly recommend migrating to at least **SapMachine&nbsp;21&nbsp;LTS**.
 
 ## Unsupported Platforms
 SapMachine support for the following platforms ended: 
