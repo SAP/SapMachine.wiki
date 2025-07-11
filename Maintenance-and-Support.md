@@ -33,7 +33,7 @@ This table contains an overview of releases that are out of support:
 
 | Release    | General Availability | End of Life |
 |------------|--------------------|-------------|
-| SapMachine 11 (LTS) | 09/2018 | 12/2024 |
+| SapMachine 11 (LTS) | 09/2018 | 12/2024 ** |
 | SapMachine 12 | 03/2019 | 09/2019 |
 | SapMachine 13 | 09/2019 | 03/2020 |
 | SapMachine 14 | 03/2020 | 09/2020 |
@@ -44,6 +44,8 @@ This table contains an overview of releases that are out of support:
 | SapMachine 20 | 03/2023 | 09/2023 |
 | SapMachine 22 | 03/2024 | 09/2024 |
 | SapMachine 23 | 09/2024 | 03/2025 |
+
+\** We stopped our Backporting efforts in 2024 for all platforms on SapMachine 11. Due to SAP-internal reasons we decided _only_for_linux_x64_(glibc)_ to build additional releases and make them available on github.com. 
 
 ## Unsupported Platforms
 SapMachine support for the following platforms ended: 
