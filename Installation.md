@@ -72,7 +72,7 @@ sudo zypper install sapmachine-24-jdk
 ### [](#linux-download) Direct download
 
 * Download the archive and unpack it to an arbitrary location in the file system 
-* Set environment variable `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-21.0.7`)
+* Set environment variable `JAVA_HOME` to the root directory of the extracted archive (e.g. `/<...>/sapmachine-jdk-21.0.8`)
 * Add `$JAVA_HOME/bin` to the environment variable `PATH` 
 
 ## [](#macOS) macOS
@@ -144,7 +144,7 @@ Alternatively, you can:
 
 ```sh
 ### install SapMachine17
-sdk install java 17.0.15-sapmchn
+sdk install java 17.0.16-sapmchn
 ### install SapMachine21
-sdk install java 21.0.7-sapmchn
+sdk install java 21.0.8-sapmchn
 ```
