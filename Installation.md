@@ -58,14 +58,14 @@ To use SapMachine RPM repositories with the yum package manager, you need to imp
 ```sh
 sudo rpm --import https://dist.sapmachine.io/rpm/sapmachine.key
 sudo curl -L -o /etc/yum.repos.d/sapmachine.repo https://dist.sapmachine.io/rpm/sapmachine.repo
-sudo yum install -y sapmachine-24-jdk
+sudo yum install -y sapmachine-21-jdk
 ```
 
 #### Using zypper
 
 ```sh
 sudo zypper addrepo https://dist.sapmachine.io/rpm/sapmachine.repo; sudo zypper refresh
-sudo zypper install sapmachine-24-jdk
+sudo zypper install sapmachine-21-jdk
 ```
 
 
