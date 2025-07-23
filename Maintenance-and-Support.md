@@ -24,7 +24,7 @@ SapMachine supports the following platforms:
 * Linux x64 (glibc)
 * Linux x64 for Alpine/musl (since SapMachine 20 and 17.0.7)
 * macOS aarch64 (since SapMachine 17)
-* macOS x64
+* macOS x64 (until SapMachine 24)
 * Windows x64
 * AIX (since SapMachine 21.0.2)
 
