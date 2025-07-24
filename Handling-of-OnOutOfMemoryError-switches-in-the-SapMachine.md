@@ -4,11 +4,13 @@ Behaviorial changes to stock OpenJDK *highlighted with italics*:
 
 - `ExitOnOutOfMemoryError`
    - *also works for thread exhaustion OOMs*
+   - *also works for directy memory OOMs with system property -Djdk.nio.reportErrorOnDirectMemoryOom=true. Since 17.0.15/21.0.7*
    - *prints stack to stdout*
    - prints "Terminating due to java.lang.OutOfMemoryError" to stdout
    - Exits the VM
 - `CrashOnOutOfMemoryError`
    - *also works for thread exhaustion OOMs*
+   - *also works for directy memory OOMs with system property -Djdk.nio.reportErrorOnDirectMemoryOom=true. Since 17.0.15/21.0.7*
    - *prints stack to stdout*
    - Writes an error report (hs_err_pid..)
    - prints "Aborting due to java.lang.OutOfMemoryError" to stdout
@@ -16,6 +18,7 @@ Behaviorial changes to stock OpenJDK *highlighted with italics*:
    - *will **NOT** write a core file unless `+CreateCoredumpOnCrash` was explicitly specified on the command line*
 - `HeapDumpOnOutOfMemoryError`
    - *also works for thread exhaustion OOMs*
+   - *also works for directy memory OOMs with system property -Djdk.nio.reportErrorOnDirectMemoryOom=true. Since 17.0.15/21.0.7*
    - *prints stack to stdout*
    - generates heap dump
 - `OnOutOfMemoryError=command`
