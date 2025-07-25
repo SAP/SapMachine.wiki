@@ -19,3 +19,5 @@ or even specifying a concrete version, using the [version syntax](https://github
 ```
 
 For more detailed instructions pleases check out the CF [documentation](https://github.com/cloudfoundry/java-buildpack/blob/master/docs/jre-sap_machine_jre.md).
+
+To profile your application, obtain a heap dump or a thread dump, you can use our [cf java plugin](https://github.com/SAP/cf-cli-java-plugin).
