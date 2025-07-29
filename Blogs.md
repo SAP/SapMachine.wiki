@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Jul 29, 2025 | [Profiling idea (unsorted from March 2025)](https://mostlynerdless.de/blog/2025/07/29/profiling-idea-unsorted-from-march-2025/) | brain dump, jfr, java servicability, openjdk, profiling|
 Jun 25, 2025 | [An Experimental Front-End for JFR Queries](https://mostlynerdless.de/blog/2025/06/25/an-experimental-front-end-for-jfr-queries/) | jfr, java servicability, openjdk, profiling|
 Jun 11, 2025 | [Java 25’s new CPU-Time Profiler (1)](https://mostlynerdless.de/blog/2025/06/11/java-25s-new-cpu-time-profiler-1/) | jfr, java servicability, openjdk, profiling|
 May 20, 2025 | [Taming the Bias: Unbiased* Safepoint-Based Stack Walking in JFR](https://mostlynerdless.de/blog/2025/05/20/taming-the-bias-unbiased-safepoint-based-stack-walking-in-jfr/) | jfr, java servicability, openjdk, profiling|
@@ -25,7 +26,6 @@ Mar 25, 2025 | [Hello eBPF: A scheduler controlled by sound (20)](https://mostly
 Mar 11, 2025 | [Who instruments the instrumenters and has a runtime handler?](https://mostlynerdless.de/blog/2025/03/11/who-instruments-the-instrumenters-and-has-a-runtime-handler/) | java servicability, agent|
 Feb 25, 2025 | [Hello eBPF: Concurrency Testing using Custom Linux Schedulers (19)](https://mostlynerdless.de/blog/2025/02/25/helle-ebpf-concurrency-testing-using-custom-linux-schedulers-19/) | ebpf, hello-ebpf, sched_ext|
 Feb 11, 2025 | [A Glance into JFR Class and Method Tagging](https://mostlynerdless.de/blog/2025/02/11/a-glance-into-jfr-class-and-method-tagging/) | jfr, java servicability, openjdk, profiling|
-Jan 28, 2025 | [Sched-ext Scheduler Contest FOSDEM’25](https://mostlynerdless.de/blog/2025/01/28/sched-ext-scheduler-contest-fosdem25/) | ebpf, sched_ext|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
