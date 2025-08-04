@@ -1,6 +1,6 @@
 The SapMachine MallocTracer facility is a highly specific tool for a single task: to find hot `malloc(3)` sites for allocations happening outside the hotspot VM.
 
-MallocTracer works for the whole process, for every `malloc(3)` call, regardless of where within the code malloc happens. So it works for mallocs from the JDK (which usually does not show up in NMT), third-party JNI libraries, or even system libraries.
+MallocTracer works for the whole process, for every `malloc(3)` call, regardless of where within the code malloc happens. So it works for mallocs from the JDK (which usually do not show up in NMT), third-party JNI libraries, or even system libraries.
 
 It only works on Linux, and not on Alpine (it requires a glibc).
 
