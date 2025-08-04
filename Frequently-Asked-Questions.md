@@ -13,12 +13,12 @@ SapMachine is a build of the OpenJDK, maintained and supported by SAP. It provid
 Read this [nice article](https://web.archive.org/web/20191218204100/https://jaxenter.com/sweet-sapmachine-openjdk-155938.html) if you want to know more about the team behind SapMachine, our development processes, and how it all got started. 
 
 ### What is the release roadmap and maintenance schedule of SapMachine?
-SapMachine follows the release cadence of OpenJDK's long-running [JDK Project](https://openjdk.java.net/projects/jdk/). The project ships a new feature release every six months, update releases every quarter, and a long-term support release every two years. See also SapMachine's [[Maintenance and Support]] roadmap.
+SapMachine follows the release cadence of OpenJDK's long-running [JDK Project](https://openjdk.java.net/projects/jdk/). The project ships a new feature release every six months, update releases every quarter of a year, and a long-term support releases every two years. See also SapMachine's [[Maintenance and Support]] roadmap.
 
 ### What is the process and schedule for security updates of SapMachine?
 SAP is [member](https://openjdk.java.net/census#vulnerability) of the [OpenJDK Vulnerability Group](https://openjdk.java.net/groups/vulnerability/) a secure, private forum in which trusted members of the OpenJDK Community receive reports of vulnerabilities in OpenJDK code bases, review them, collaborate on fixing them, and coordinate the release of such fixes.
 
-Security updates, also known as Critical Patch Updates (CPU), are released every quarter for all active versions of SapMachine. The release is scheduled for the Tuesday closest to the 17th day of January, April, July and October.
+Security updates, also known as Critical Patch Updates (CPU), are released every quarter of a year for all active versions of SapMachine. The release is scheduled for the Tuesday closest to the 17th day of January, April, July and October.
  
 ### What platforms are supported by SapMachine?
 The list of the current supported platforms is available on our [[Maintenance and Support|Maintenance-and-Support]] page.
@@ -34,7 +34,7 @@ Yes. The SapMachine team is actively contributing to the OpenJDK. Team individua
 
 ### Where can I find SapMachine Debug Symbols? 
 SapMachine debug symbols are available as a separate download archive in the release section (e.g. for `SapMachine 21.0.6` on Linux-x64 the correct archive would be [sapmachine-jdk-21.0.6_linux-x64_bin-symbols.tar.gz](https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.6/sapmachine-jdk-21.0.6_linux-x64_bin-symbols.tar.gz)).
-Download the archive matching your architecture, extract it and copy the contents of the `bin` and `lib` folder to the same directory in the root directory of your SapMachine installation. 
+Download the archive matching your architecture, extract it and copy the content of the `bin` and `lib` folder to the same directory in the root directory of your SapMachine installation. 
 
 ### Is there a fix link to download the latest stable version of SapMachine?
 Yes, you can access it with https://sapmachine.io/latest/<jdk-number\>/\<os-name\>-\<cpu-arch\>/[jdk|jre] , for example for SapMachine 21 https://sapmachine.io/latest/21/macos-x64/jdk or https://sapmachine.io/latest/21/linux-x64/jre.
