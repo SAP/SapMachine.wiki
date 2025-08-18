@@ -9,19 +9,14 @@
 ### Debian or Ubuntu
 
 1. Add the SapMachine GPG key
-
 ```
 wget -qO- https://dist.sapmachine.io/debian/sapmachine.key | sudo tee /etc/apt/trusted.gpg.d/sapmachine.asc > /dev/null
 ```
-
 2. Add the SapMachine repository
-
 ```
 echo "deb https://dist.sapmachine.io/debian/$(dpkg --print-architecture)/ ./" | sudo tee /etc/apt/sources.list.d/sapmachine.list >/dev/null
 ```
-
 3. Install the desired SapMachine version(s)
-
 ```
 apt-get update
 apt-get install sapmachine-21-jdk
@@ -30,19 +25,14 @@ apt-get install sapmachine-21-jdk
 ### Alpine
 
 1. Add the SapMachine RSA key
-
 ```
 wget -qO /etc/apk/keys/sapmachine-apk.rsa.pub https://dist.sapmachine.io/alpine/sapmachine-apk.rsa.pub
 ```
-
 2. Add the SapMachine APK repository
-
 ```
 echo "https://dist.sapmachine.io/alpine" >> /etc/apk/repositories
 ```
-
 3. Install the desired SapMachine version(s)
-
 ```
 apk add sapmachine-21-jdk
 ```
@@ -109,13 +99,12 @@ Install a cask by name:
 
 #### Available casks
 
-| Version | JDK | JRE |
-|--|--|--|
-| SapMachine <MAJOR>  Released | `sapmachine<MAJOR>-jdk` | `sapmachine<MAJOR>-jre` |
-| SapMachine <MAJOR> Early Access | `sapmachine<MAJOR>-ea-jdk` | `sapmachine<MAJOR>-ea-jre` |
+| Version                          | JDK                         | JRE                         |
+|----------------------------------|-----------------------------|-----------------------------|
+| SapMachine <MAJOR>  Released     | `sapmachine<MAJOR>-jdk`     | `sapmachine<MAJOR>-jre`     |
+| SapMachine <MAJOR> Early Access  | `sapmachine<MAJOR>-ea-jdk`  | `sapmachine<MAJOR>-ea-jre`  |
 
 Examples:
-
 ```sh
 brew install --cask sapmachine17-jre
 brew install --cask sapmachine21-jre
