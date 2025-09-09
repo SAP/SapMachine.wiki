@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Sep 09, 2025 | [Profiling with the Cloud Foundry CLI Java plugin](https://mostlynerdless.de/blog/2025/09/09/profiling-with-the-cloud-foundry-cli-java-plugin/) | openjdk, profiling|
 Sep 01, 2025 | [Java 25’s new CPU-Time Profiler: Removing Redundant Synchronization (4)](https://mostlynerdless.de/blog/2025/09/01/java-25s-new-cpu-time-profiler-removing-redundant-synchronization-4/) | jfr, openjdk, profiling|
 Aug 25, 2025 | [Java 25’s new CPU-Time Profiler: Queue Sizing (3)](https://mostlynerdless.de/blog/2025/08/25/java-25s-new-cpu-time-profiler-queue-sizing-3/) | jfr, openjdk, profiling|
 Jul 30, 2025 | [Java 25’s new CPU-Time Profiler: The Implementation (2)](https://mostlynerdless.de/blog/2025/07/30/java-25s-new-cpu-time-profiler-the-implementation-2/) | jfr, openjdk, profiling|
@@ -25,7 +26,6 @@ Jun 25, 2025 | [An Experimental Front-End for JFR Queries](https://mostlynerdles
 Jun 11, 2025 | [Java 25’s new CPU-Time Profiler (1)](https://mostlynerdless.de/blog/2025/06/11/java-25s-new-cpu-time-profiler-1/) | jfr, java servicability, openjdk, profiling|
 May 20, 2025 | [Taming the Bias: Unbiased* Safepoint-Based Stack Walking in JFR](https://mostlynerdless.de/blog/2025/05/20/taming-the-bias-unbiased-safepoint-based-stack-walking-in-jfr/) | jfr, java servicability, openjdk, profiling|
 May 09, 2025 | [CAP in the pocket: Developing Java Applications on your Phone](https://mostlynerdless.de/blog/2025/05/09/cap-in-the-pocket-developing-java-applications-on-your-phone/) | android, cap, java, openjdk|
-Mar 25, 2025 | [Hello eBPF: A scheduler controlled by sound (20)](https://mostlynerdless.de/blog/2025/03/25/hello-ebpf-a-scheduler-controlled-by-sound-20/) | ebpf, hello-ebpf, sched_ext|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
