@@ -14,7 +14,7 @@ The following table lists the lifecycle dates of the current and some upcoming S
 | SapMachine 17 (LTS) | 09/2021              | 09/2026     |
 | SapMachine 21 (LTS) | 09/2023              | 09/2028     |
 | SapMachine 24       | 03/2025              | 09/2025     |
-| SapMachine 25 (LTS) | planned for 09/2025  | 09/2030     |
+| SapMachine 25 (LTS) | 09/2025              | 09/2030     |
 | SapMachine 26       | planned for 03/2026  | 09/2026     |
 | SapMachine 27       | planned for 09/2026  | 03/2027     |
 | ...                 | ...                  | ...         |
