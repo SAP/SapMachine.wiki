@@ -1,8 +1,12 @@
 Virtual Threads are a new and exciting feature of Java. They promise performance and compatibility but there are also subtle differences to ordinary threads and even pitfalls which you should be aware of before making use of virtual threads in important systems.
 
-On this page we collect essential information and references to other sources (first and foremost [JEP 444 on Virtual Threads](https://openjdk.org/jeps/444)).
+On this page we collect and summarize essential information [referencing](#references) other sources for more details.
 
 Being JDK and JVM developers we don't have own experience from building systems using virtual threads nevertheless we have gained knowledge [porting VM continuations in the hotspot VM to PPC](https://github.com/openjdk/jdk/pull/10961) and supporting SapMachine users in their endeavors with virtual threads.
+
+## Virtual Threads are Evolving
+
+Below it is indicated when certain characteristics of the implementation depend on JDK versions. New APIs are often introduced as [*preview features*](https://openjdk.org/jeps/12) with JDK releases. They are subject to change with every new JDK release. It is recommended to always use the latest preview version.
 
 ## When to Use Virtual Threads
 
@@ -11,7 +15,7 @@ Replacing *platform threads* with virtual threads alone will probably not improv
 
 So you should use virtual threads if your application:
 
-* Does a significant amount of I/O.  
+* Does a significant amount of I/O.
   It might also help if there are waits for java.util.concurrent locks and conditions if they are not an obstacle themselves for scaling.
 
 * Has at least 10,000 independent tasks at every point in time.
@@ -25,21 +29,21 @@ It is recommended to start a new temporary virtual thread per request. This will
 With virtual threads you will be able to achieve a higher *throughput* of requests since you can have more virtual threads than *platform threads*.
 
 You might also want to improve the *latency* of requests. You can make use of virtual threads for this too if handling a request involves independent I/O operations (e.g. querying other systems) or accessing *java.util.concurrent* data structures that might block. Executing the operations concurrently in new temporary virtual threads will reduce the latency of the request if the system is not yet fully loaded.
-This comes at a cost though: stack traces of the temporary threads won't show the request context they are running in. This problem resembles the issues of asynchronous programming with callbacks.
+This comes at a cost though: stack traces of the temporary threads won't show the request context they are running in. This problem resembles the issues of asynchronous programming with callbacks. [*Structured Concurrency*](#structured-concurrency-5th-preview) can be used to keep the context information.
 
-#### ThreadLocal vs Scoped Values (2nd Preview)
+#### Structured Concurrency (5th Preview)
 
-[Thread local values](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/ThreadLocal.html) have design flaws that can have bigger impact with virtual threads (example is given [here](https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html#GUID-68216B85-7B43-423E-91BA-11489B1ACA61)). [Scoped values (still in preview)](https://openjdk.org/jeps/464) are supposed to reduce complexity and improve security and performance. It is recommended to use scoped values instead of thread local values.
+When splitting a task into subtasks to be executed concurrently in virtual threads it is easy to make mistakes that can cause issues like leaks and you will lose the context (e.g. the request handled by the parent task) which complicates analysis of thread dumps. Since jdk 19 *ExecutorService* can be used in try-with-resources statements which is helpful but [*Structured Concurrency (5th Preview)*](https://openjdk.org/jeps/505) will go beyond. It imposes the static structure of code blocks on dynamically created subtasks thereby forming a tree which is used to control the life time of subtasks. The [structured can be observed](https://openjdk.org/jeps/505#Observability) in thread dumps when selecting json format.
 
-#### Structured Concurrency (2nd Preview)
+#### ThreadLocal vs Scoped Values (since JDK 25)
 
-When splitting a task into subtasks to be executed concurrently in virtual threads it is easy to make mistakes that can cause issues like leaks and you will lose the context (e.g. the request handled by the parent task) which complicates analysis of thread dumps. Since jdk 19 *ExecutorService* can be used in try-with-resources statements which is helpful but [*Structured Concurrency*](https://openjdk.org/jeps/462) will go beyond. It imposes the static structure of code blocks on dynamically created subtasks thereby forming a tree which is used to control the life time of subtasks.
-
-Also, when dumping stacks with `jcmd <pid> Thread.dump_to_file -format=json` subtasks will be grouped and put into the context of their parent (see [JDK 21 Documentation](https://docs.oracle.com/en/java/javase/21/core/structured-concurrency.html#GUID-2EF450F4-58CA-4D30-AF86-8AAB92B2AD16)).
+[Thread local values](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/ThreadLocal.html) have design flaws that can have bigger impact with virtual threads (example is given [here](https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html#GUID-68216B85-7B43-423E-91BA-11489B1ACA61)). [Scoped values](https://openjdk.org/jeps/506) are supposed to reduce complexity and improve security and performance. It is recommended to use scoped values instead of thread local values.
 
 ## What NOT to do
 
 #### Doing I/O while having a Java object locked
+
+*The following is outdated since JDK 24.*
 
 It is in general not optimal to hold a lock while doing I/O because I/O has significant latency which is added to the threads waiting for the lock. With virtual threads it is especially problematic because a virtual thread is *pinned* to its carrier thread while it has Java objects locked (see [limitations](#limitations-and-issues-to-be-aware-of)).
 
@@ -57,7 +61,7 @@ The virtual thread scheduler does not preempt calculations so there is no value 
 
 ## Limitations and Issues to be Aware of
 
-All relevant limitations are related to situations were a virtual thread cannot *unmount* from the *carrier*.
+All relevant limitations are related to situations where a virtual thread cannot *unmount* from the *carrier*.
 
 If this is due to locking of a Java object monitor or due to JNI then the virtual thread is said to be *pinned*. In this case the scheduler **will not compensate**, in all other cases it **will compensate** for the blocked *carrier* by temporarily adding a new one to the pool (see also section ["Executing virtual threads" in JEP 444](https://openjdk.org/jeps/444))
 
@@ -65,7 +69,7 @@ The limitations can become bottlenecks and cause even deadlocks if all *carriers
 
 #### Pinned: Java Object Monitor (*synchronized* Statement)
 
-##### Fixed in JDK 24 by [JEP 491: Synchronize Virtual Threads without Pinning](https://openjdk.org/jeps/491)
+##### Fixed since JDK 24 by [JEP 491: Synchronize Virtual Threads without Pinning](https://openjdk.org/jeps/491)
 
 A thread is *pinned* if a thread is executing inside a *synchronized* block or method or if it is waiting to enter a *synchronized* block or method.
 
@@ -79,7 +83,7 @@ Active JNI calls *pin* a virtual thread to its *carrier*. This, for instance, ca
 
 #### *Object::wait* and Other 'Compensating' Operations
 
-##### Fixed in JDK 24 by [JEP 491: Synchronize Virtual Threads without Pinning](https://openjdk.org/jeps/491)
+##### Fixed since JDK 24 by [JEP 491: Synchronize Virtual Threads without Pinning](https://openjdk.org/jeps/491)
 
 A virtual thread blocked in *Object::wait* cannot unmout. The scheduler compensates for this by adding a temporary *carrier* to the pool if needed (see [*Object::wait*](https://github.com/openjdk/jdk/blob/0b9350e8b619bc556f36652cde6f73211be5b85b/src/java.base/share/classes/java/lang/Object.java#L373) and [*Block::begin*](https://github.com/openjdk/jdk/blob/0b9350e8b619bc556f36652cde6f73211be5b85b/src/java.base/share/classes/jdk/internal/misc/Blocker.java#L74)).
 
@@ -103,7 +107,7 @@ The scheduler does not preempt virtual threads based on CPU time consumption. Th
 
 Due to the compatibility of the new APIs (e.g. `VirtualThread` is a subclass of `java.lang.Thread`), the initial effort might be not too high to change an existing application to make use of virtual threads.
 
-Though chances are that under real load you face issues caused by the [limitations](#limitations-and-issues-to-be-aware-of) of the current implementation (jdk 21).
+Though chances are, especially with JDK 21, that under real load you face deadlock issues caused by the [limitations](#limitations-and-issues-to-be-aware-of) of that version. JDK 25, the most recent LTS version, eliminates problems related to synchronization but still suffers from other limitations. So thorough load testing before release is crucial.
 
 Also it is not unlikely that the existing application requires several tuning cycles before you see performance improvements you hope for if there are bottlenecks that where not yet triggered because of the the limits of *platform threads*.
 
@@ -117,7 +121,7 @@ A [TrivialVthreadMicroBenchmark](https://github.com/reinrich/experiments/blob/ma
 
 * Pooling [*platform threads*](https://github.com/reinrich/experiments/blob/bd69b958ab89b13e41881242955eca64fb2144ac/vthreads/benchmark/TrivialVthreadMicroBenchmark.java#L131) is needed and not needed with [virtual threads](https://github.com/reinrich/experiments/blob/bd69b958ab89b13e41881242955eca64fb2144ac/vthreads/benchmark/TrivialVthreadMicroBenchmark.java#L130)
 
-* [Better performance](https://github.com/reinrich/experiments/blob/bd69b958ab89b13e41881242955eca64fb2144ac/vthreads/benchmark/TrivialVthreadMicroBenchmark.java#L44-L45) with virtual threads than with *platform threads*.  
+* [Better performance](https://github.com/reinrich/experiments/blob/bd69b958ab89b13e41881242955eca64fb2144ac/vthreads/benchmark/TrivialVthreadMicroBenchmark.java#L44-L45) with virtual threads than with *platform threads*.
   First guess would be: better cache performance when using the stack memory of the few carrier threads.
 
 * With thousands of *platform threads* it takes [extremely long until the process has terminated](https://github.com/reinrich/experiments/blob/bd69b958ab89b13e41881242955eca64fb2144ac/vthreads/benchmark/TrivialVthreadMicroBenchmark.java#L47)
@@ -126,7 +130,7 @@ A [TrivialVthreadMicroBenchmark](https://github.com/reinrich/experiments/blob/ma
 
 * [Slowdown](https://github.com/reinrich/experiments/blob/bd69b958ab89b13e41881242955eca64fb2144ac/vthreads/benchmark/TrivialVthreadMicroBenchmark.java#L86-L87) if GC has visited the virtual threads
 
-* The benchmark [uses *java.util.concurrent* synchronization](https://github.com/reinrich/experiments/blob/bd69b958ab89b13e41881242955eca64fb2144ac/vthreads/benchmark/TrivialVthreadMicroBenchmark.java#L109-L112) to avoid issues of java monitors if used with virtual threads.  
+* The benchmark [uses *java.util.concurrent* synchronization](https://github.com/reinrich/experiments/blob/bd69b958ab89b13e41881242955eca64fb2144ac/vthreads/benchmark/TrivialVthreadMicroBenchmark.java#L109-L112) to avoid issues of java monitors if used with virtual threads.
   If you want you can try to write an alternative implementation of *CountDownLatch* that is based on java monitors (i.e. *synchronized*). The benchmark will deadlock then because calling *Object::wait()* will *pin* the virtual thread.
 
 ## Configuration
@@ -147,11 +151,15 @@ Refer to [limitations](#limitations-and-issues-to-be-aware-of) for conditions wh
 
 ## Observing Virtual Threads
 
-#### Stack Dumps
+### Stack Dumps
 
 Only the *jcmd* command *Thread.dump_to_file* will show the stacks of virtual threads.
 
 The *carrier threads* are normally from a ForkJoin thread pool with the name prefix "ForkJoinPool-1".
+
+#### Example: Virtual Threads Pinned with JDK 21 due to Synchronization
+
+*NOTE:* JDK 25 does not suffer anymore from the issues described below.
 
 In this [example](https://github.com/reinrich/experiments/blob/main/vthreads/locking_stackdump/out_synchronized.txt) *carrier threads* that have a virtual thread mounted have stacks with the following frames on top
 
@@ -166,11 +174,11 @@ The *carriers* are blocked running virtual threads. From looking at their stacks
 
 If you select `-format=json` then tasks created with the *Structured Concurrent API* will be grouped according to the scopes (an example is given [here](https://docs.oracle.com/en/java/javase/21/core/structured-concurrency.html#GUID-2EF450F4-58CA-4D30-AF86-8AAB92B2AD16))
 
-#### Tracing
+### Tracing
 
 By setting *jdk.tracePinnedThreads* you will get a stack trace if a virtual thread cannot be *unmounted* because it is pinned. For a shorter trace you can specify *-Djdk.tracePinnedThreads=short*. Each stack will be printed at most once.
 
-#### JFR
+### JFR
 
 There are a bunch of events related to virtual threads.
 
@@ -210,10 +218,10 @@ A *carrier* is blocked while a virtual thread is *mounted*. A virtual thread is 
 
 A virtual thread is said to be *pinned* to its *carrier thread* if
 
-* it is executing in a *synchronized* method or block  
-  (fixed in JDK 24 by [JEP 491](https://openjdk.org/jeps/491))
-* waiting to enter a *synchronized* method or block  
-  (fixed in JDK 24 by [JEP 491](https://openjdk.org/jeps/491))
+* it is executing in a *synchronized* method or block
+  (fixed since JDK 24 by [JEP 491](https://openjdk.org/jeps/491))
+* waiting to enter a *synchronized* method or block
+  (fixed since JDK 24 by [JEP 491](https://openjdk.org/jeps/491))
 * or has a JNI call on stack.
 
 The virtual thread cannot *unmount* when executing a blocking operation while *pinned*, i.e. it blocks its *carrier*.
@@ -232,12 +240,20 @@ A Java thread handled entirely by the Java runtime in user mode. For execution i
 #### JEP 444: Virtual Threads
 https://openjdk.org/jeps/444
 
-#### JEP 462: Structured Concurrency (Second Preview)
-https://openjdk.org/jeps/462
+#### JEP 462: Structured Concurrency (5th Preview)
+https://openjdk.org/jeps/505
 
-#### JEP 464: Scoped Values (Second Preview)
-https://openjdk.org/jeps/464
+#### JEP 464: Scoped Values (since JDK 25)
+https://openjdk.org/jeps/506
 
 #### JDK 21 Documentation: Java Core Libraries, Concurrency
-Covers *Virtual Threads*, *Structured Concurrency*, and *Thread-Local Variables*.  
+Covers *Virtual Threads*, *Structured Concurrency*, and *Thread-Local Variables*.
 https://docs.oracle.com/en/java/javase/21/core/concurrency.html
+
+#### JDK 25 Documentation: Java Core Libraries, Concurrency
+Covers *Virtual Threads*, *Structured Concurrency*, and *Thread-Local Variables*.
+https://docs.oracle.com/en/java/javase/25/core/concurrency.html
+
+#### JDK 25 API Documentation: ScopedValue
+Covers the class *java.lang.ScopedValue*.
+https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html
