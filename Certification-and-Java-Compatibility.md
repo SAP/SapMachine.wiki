@@ -2,6 +2,8 @@
 
 SapMachine LTS releases pass the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). We've certified on the following platform/OS combinations:
 
+This does not mean that the mentioned OS release versions are the only versions supported for a specific SapMachine release. More information about precise Operating System support of SapMachine for your SAP Product can be found in official SAP information regarding your product [see Product Availability Matrix](https://userapps.support.sap.com/sap/support/pam).
+
 ## SapMachine 21
 
 * x86 (64bit) / Ubuntu 22
@@ -30,4 +32,4 @@ SapMachine LTS releases pass the [Java Compatibility Kit (JCK)](http://openjdk.j
 * ppc64le     / RHEL 7.3
 * ppc64       / SLES 11.04
 
-This, however, does not mean that the mentioned OS release versions are the only versions supported for a specific SapMachine release. More information about precise Operating System support of SapMachine for your SAP Product can be found in official SAP information regarding your product [see Product Availability Matrix](https://userapps.support.sap.com/sap/support/pam).
+
