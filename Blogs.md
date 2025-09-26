@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Sep 26, 2025 | [Silencing JFR’s Startup Message](https://mostlynerdless.de/blog/2025/09/26/silencing-jfrs-startup-message/) | jfr, java servicability, openjdk, profiling|
 Sep 19, 2025 | [How to waste CPU like a Professional](https://mostlynerdless.de/blog/2025/09/19/how-to-waste-cpu-like-a-professional/) | computer science, java servicability, openjdk, fun|
 Sep 09, 2025 | [Profiling with the Cloud Foundry CLI Java plugin](https://mostlynerdless.de/blog/2025/09/09/profiling-with-the-cloud-foundry-cli-java-plugin/) | openjdk, profiling|
 Sep 01, 2025 | [Java 25’s new CPU-Time Profiler: Removing Redundant Synchronization (4)](https://mostlynerdless.de/blog/2025/09/01/java-25s-new-cpu-time-profiler-removing-redundant-synchronization-4/) | jfr, openjdk, profiling|
@@ -25,7 +26,6 @@ Jul 30, 2025 | [Java 25’s new CPU-Time Profiler: The Implementation (2)](https
 Jul 29, 2025 | [Profiling idea (unsorted from March 2025)](https://mostlynerdless.de/blog/2025/07/29/profiling-idea-unsorted-from-march-2025/) | brain dump, jfr, java servicability, openjdk, profiling|
 Jun 25, 2025 | [An Experimental Front-End for JFR Queries](https://mostlynerdless.de/blog/2025/06/25/an-experimental-front-end-for-jfr-queries/) | jfr, java servicability, openjdk, profiling|
 Jun 11, 2025 | [Java 25’s new CPU-Time Profiler (1)](https://mostlynerdless.de/blog/2025/06/11/java-25s-new-cpu-time-profiler-1/) | jfr, java servicability, openjdk, profiling|
-May 20, 2025 | [Taming the Bias: Unbiased* Safepoint-Based Stack Walking in JFR](https://mostlynerdless.de/blog/2025/05/20/taming-the-bias-unbiased-safepoint-based-stack-walking-in-jfr/) | jfr, java servicability, openjdk, profiling|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
