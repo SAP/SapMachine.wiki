@@ -1,6 +1,8 @@
 # Quickstart Guide
 
-The [old, Linux only malloc trace](SapMachine-MallocTracer) will be [discontinued](New-Malloc-Trace-Details). The new malloc trace allows to track all native memory allocations in the JVM process on **Linux** and **MacOSX**. To be able to use the trace, the VM has to be started with the `-XX:+UseMallocHooks` flag. Then the malloc trace can be enabled via the following `jcmd` (`<pid>` is the process id of the VM process):
+The SapMachine malloc trace is a tool for either finding memory leaks in native memory or getting an overview of the native memory usage (how much is allocated by whom). It tracks all memory allocations via malloc(), calloc(), realloc() and similar methods in the whole JVM process. Optionally by tracking free() calls too, it knows the currently live memory and the methods which allocated it.
+
+To be able to use the trace, the VM has to be started with the `-XX:+UseMallocHooks` flag. Then the malloc trace can be enabled via the following `jcmd` (`<pid>` is the process id of the VM process):
 
 `jcmd <pid> MallocTrace.enable`
 
@@ -25,3 +27,5 @@ To get a list of all the jcmd options supported by the VM use
 `jcmd <pid> help MallocTrace.dump`.
 
 For more information see [this page](New-Malloc-Trace-Details).
+
+The [old, Linux only malloc trace](SapMachine-MallocTracer) will be discontinued.
