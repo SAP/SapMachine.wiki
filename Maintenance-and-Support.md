@@ -13,10 +13,9 @@ The following table lists the lifecycle dates of the current and some upcoming S
 |---------------------|----------------------|-------------|
 | SapMachine 17 (LTS) | 09/2021              | 09/2026     |
 | SapMachine 21 (LTS) | 09/2023              | 09/2028     |
-| SapMachine 24       | 03/2025              | 09/2025     |
 | SapMachine 25 (LTS) | 09/2025              | 09/2030     |
-| SapMachine 26       | planned for 03/2026  | 09/2026     |
-| SapMachine 27       | planned for 09/2026  | 03/2027     |
+| SapMachine 26       | planned for 03/2026, aligned with OpenJDK  | 09/2026     |
+| SapMachine 27       | planned for 09/2026, aligned with OpenJDK  | 03/2027     |
 | ...                 | ...                  | ...         |
 
 ## Supported Platforms
@@ -46,6 +45,7 @@ This table contains an overview of releases that are out of support:
 | SapMachine 20       | 03/2023              | 09/2023     |
 | SapMachine 22       | 03/2024              | 09/2024     |
 | SapMachine 23       | 09/2024              | 03/2025     |
+| SapMachine 24       | 03/2025              | 09/2025     |
 
 \** In 2024, we stopped the backporting efforts for all platforms on SapMachine 11. For SAP-internal reasons, additional releases for **_only Linux x64 (glibc)_** will be built for a limited time and may be discontinued without further notice. We strongly recommend migrating to at least **SapMachine&nbsp;21&nbsp;LTS**.
 
