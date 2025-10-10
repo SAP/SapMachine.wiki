@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Oct 10, 2025 | [JFR and Equality: A tale of many objects](https://mostlynerdless.de/blog/2025/10/10/jfr-and-equality-a-tale-of-many-objects/) | jfr, java servicability, openjdk, profiling|
 Sep 26, 2025 | [Silencing JFR’s Startup Message](https://mostlynerdless.de/blog/2025/09/26/silencing-jfrs-startup-message/) | jfr, java servicability, openjdk, profiling|
 Sep 19, 2025 | [How to waste CPU like a Professional](https://mostlynerdless.de/blog/2025/09/19/how-to-waste-cpu-like-a-professional/) | computer science, java servicability, openjdk, fun|
 Sep 09, 2025 | [Profiling with the Cloud Foundry CLI Java plugin](https://mostlynerdless.de/blog/2025/09/09/profiling-with-the-cloud-foundry-cli-java-plugin/) | openjdk, profiling|
