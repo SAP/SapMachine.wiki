@@ -15,7 +15,7 @@ We want to stress that this is clearly a "*friendly fork*". SAP is committed to 
 * Contributing as many of our features as possible to the OpenJDK project and keep the diff of this project as small as possible.
 
 * Creating tools for developers
-    * [Malloc Tracer](https://github.com/SAP/SapMachine/wiki/New-Malloc-Trace) to look into native allocations
+    * [Malloc Tracer](https://github.com/SAP/SapMachine/wiki/Malloc-Trace) to look into native allocations
     * [JFR Event Collection](https://sapmachine.io/jfrevents/): Information on all JFR events for a specific JDK
     * [AP-Loader](https://github.com/jvm-profiling-tools/ap-loader): AsyncProfiler in a single cross-platform JAR
     * [Java JFR Profiler Plugin](https://plugins.jetbrains.com/plugin/20937-java-jfr-profiler): A profiler plugin for IntelliJ
