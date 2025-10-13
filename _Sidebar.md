@@ -12,7 +12,7 @@
 * [OpenJDK Features contributed by SAP till 2020](Features-Contributed-by-SAP)
 * [OnOutOfMemoryError switches](Handling-of-OnOutOfMemoryError-switches-in-the-SapMachine)
 * [High Memory Reports](SapMachine-High-Memory-Reports)
-* [Malloc Trace](New-Malloc-Trace)
+* [Malloc Trace](Malloc-Trace)
 * [Vitals](SapMachine-Vitals)
 
 # [Advocacy](Presentations)
