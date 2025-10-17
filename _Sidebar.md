@@ -1,6 +1,5 @@
 # [General](Home)
 * [Maintenance and Support](Maintenance-and-Support)
-* [Certification and Java Compatibility](Certification-and-Java-Compatibility)
 * [FAQ](Frequently-Asked-Questions)
 
 # [Consumability](Installation)
