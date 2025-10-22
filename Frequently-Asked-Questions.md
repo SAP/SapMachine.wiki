@@ -1,3 +1,5 @@
+<!-- Do not update here anymore. Use the new location -->
+
 1. [What is SapMachine?](#what-is-sapmachine)
 2. [What is the release roadmap and maintenance schedule of SapMachine?](#What-is-the-release-roadmap-and-maintenance-schedule-of-SapMachine)
 3. [What is the process and schedule for security updates of SapMachine?](#What-is-the-process-and-schedule-for-security-updates-of-SapMachine)
@@ -33,7 +35,7 @@ All known differences are detailed in this [[article|Differences between SapMach
 Yes. The SapMachine team is actively contributing to the OpenJDK. Team individuals are holding different project and group related roles, such as Project Lead, Reviewer or Committer. We contribute new features, but also provide bug fixes and are maintainers of the JDK updates projects. 
 
 ### Where can I find SapMachine Debug Symbols? 
-SapMachine debug symbols are available as a separate download archive in the release section (e.g. for `SapMachine 21.0.6` on Linux-x64 the correct archive would be [sapmachine-jdk-21.0.6_linux-x64_bin-symbols.tar.gz](https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.6/sapmachine-jdk-21.0.6_linux-x64_bin-symbols.tar.gz)).
+SapMachine debug symbols are available as a separate download archive in the release section (e.g. for `SapMachine 21.0.9` on Linux-x64 the correct archive would be [sapmachine-jdk-21.0.9_linux-x64_bin-symbols.tar.gz](https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.9/sapmachine-jdk-21.0.9_linux-x64_bin-symbols.tar.gz)).
 Download the archive matching your architecture, extract it and copy the content of the `bin` and `lib` folder to the same directory in the root directory of your SapMachine installation. 
 
 ### Is there a fix link to download the latest stable version of SapMachine?
