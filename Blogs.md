@@ -17,6 +17,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Oct 24, 2025 | [Making JFR Quack: Importing JFR files into DuckDB](https://mostlynerdless.de/blog/2025/10/24/making-jfr-quack-importing-jfr-files-into-duckdb/) | jfr, java servicability, openjdk, profiling, make-jfr-quack|
 Oct 10, 2025 | [JFR and Equality: A tale of many objects](https://mostlynerdless.de/blog/2025/10/10/jfr-and-equality-a-tale-of-many-objects/) | jfr, java servicability, openjdk, profiling|
 Sep 26, 2025 | [Silencing JFR’s Startup Message](https://mostlynerdless.de/blog/2025/09/26/silencing-jfrs-startup-message/) | jfr, java servicability, openjdk, profiling|
 Sep 19, 2025 | [How to waste CPU like a Professional](https://mostlynerdless.de/blog/2025/09/19/how-to-waste-cpu-like-a-professional/) | computer science, java servicability, openjdk, fun|
@@ -26,7 +27,6 @@ Aug 25, 2025 | [Java 25’s new CPU-Time Profiler: Queue Sizing (3)](https://mos
 Jul 30, 2025 | [Java 25’s new CPU-Time Profiler: The Implementation (2)](https://mostlynerdless.de/blog/2025/07/30/java-25s-new-cpu-time-profiler-the-implementation-2/) | jfr, openjdk, profiling|
 Jul 29, 2025 | [Profiling idea (unsorted from March 2025)](https://mostlynerdless.de/blog/2025/07/29/profiling-idea-unsorted-from-march-2025/) | brain dump, jfr, java servicability, openjdk, profiling|
 Jun 25, 2025 | [An Experimental Front-End for JFR Queries](https://mostlynerdless.de/blog/2025/06/25/an-experimental-front-end-for-jfr-queries/) | jfr, java servicability, openjdk, profiling|
-Jun 11, 2025 | [Java 25’s new CPU-Time Profiler (1)](https://mostlynerdless.de/blog/2025/06/11/java-25s-new-cpu-time-profiler-1/) | jfr, java servicability, openjdk, profiling|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
