@@ -26,7 +26,6 @@ Sep 01, 2025 | [Java 25’s new CPU-Time Profiler: Removing Redundant Synchroniz
 Aug 25, 2025 | [Java 25’s new CPU-Time Profiler: Queue Sizing (3)](https://mostlynerdless.de/blog/2025/08/25/java-25s-new-cpu-time-profiler-queue-sizing-3/) | jfr, openjdk, profiling|
 Jul 30, 2025 | [Java 25’s new CPU-Time Profiler: The Implementation (2)](https://mostlynerdless.de/blog/2025/07/30/java-25s-new-cpu-time-profiler-the-implementation-2/) | jfr, openjdk, profiling|
 Jul 29, 2025 | [Profiling idea (unsorted from March 2025)](https://mostlynerdless.de/blog/2025/07/29/profiling-idea-unsorted-from-march-2025/) | brain dump, jfr, java servicability, openjdk, profiling|
-Jun 25, 2025 | [An Experimental Front-End for JFR Queries](https://mostlynerdless.de/blog/2025/06/25/an-experimental-front-end-for-jfr-queries/) | jfr, java servicability, openjdk, profiling|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
