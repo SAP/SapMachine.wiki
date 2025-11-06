@@ -17,7 +17,7 @@ You can easily identify SapMachine from the output of the `java -version` comman
 ### SapMachine version information
 
 ```shell
-$ ./sapmachine-21/bin/java -version
+$ ./sapmachine-25/bin/java -version
 openjdk version "25.0.1" 2025-10-21 LTS
 OpenJDK Runtime Environment SapMachine (build 25.0.1+8-LTS)
 OpenJDK 64-Bit Server VM SapMachine (build 25.0.1+8-LTS, mixed mode, sharing)
