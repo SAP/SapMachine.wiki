@@ -79,7 +79,17 @@ Work has been done to overcome this limitation. It is still experimental but you
 
 #### Pinned: JNI
 
-Active JNI calls *pin* a virtual thread to its *carrier*. This, for instance, can happen with classloading. If the loading class has a static initializer then the vm will call it with active JNI calls on the stack. The thread will be pinned while the static initializer is running.
+Active JNI calls *pin* a virtual thread to its *carrier*. The associated native frames are not under control of the vm and therefore cannot be relocated which is required for *mounting* and *unmounting*.
+
+#### Pinned: Class Initialization
+
+##### Fixed(*) since JDK 26 by [8369238](https://bugs.openjdk.org/browse/JDK-8369238): Allow virtual thread preemption on some common class initialization paths
+
+A class needs to be initialized before it can be used. The initialization code is defined in a special *static block* which is called implicitly by the vm just-in-time when a thread makes use of a reference to a class in a static field access, method call or if a new instance is created. The call is performed within the context of the thread that is using the reference. In the case of a virtual thread it will be pinned for the duration of the call. Other threads referencing the same class are blocked until initialization has completed. Blocked virtual threads are again pinned.
+
+[TestClassInit.java](https://github.com/reinrich/experiments/blob/main/vthreads/clinit/TestClassInit.java) demonstrates the deadlock. The thread dump shows [thread #29 blocked executing the class initializer](https://github.com/reinrich/experiments/blob/e056cb8617750cd3e1d013afca1041a26906ee4a/vthreads/clinit/TestClassInit_thread_dump.txt#L95) ("&lt;clinit&gt;"). Many other [threads are blocked waiting for class initialization to complete](https://github.com/reinrich/experiments/blob/e056cb8617750cd3e1d013afca1041a26906ee4a/vthreads/clinit/TestClassInit_thread_dump.txt#L100-L143). Thread #29 waits for the unmounted thread #27 which cannot return from its sleep because the threads aforemetioned are pinned occupying all carriers.
+
+(*) In extremely unlikely cases the deadlock can still occur. This requires that the class reference is made from a c1 jitted method. This is so unlikely because normally bytecode is only jitted after it has been executed at least a couple of times. And first execution causes initialization of the referenced class.
 
 #### *Object::wait* and Other 'Compensating' Operations
 
@@ -101,7 +111,8 @@ If, e.g., virtual threads v1 and v2 are waiting for a lock that is released and 
 
 #### No Time Slice Based Preemption
 
-The scheduler does not preempt virtual threads based on CPU time consumption. This can become an issue if there are too many virtual threads doing long computations.
+The scheduler does not preempt virtual threads based on CPU time consumption. This can become an issue if there are too many virtual threads doing
+long computations.
 
 ## Porting Existing Applications and Libraries to Virtual Threads
 
