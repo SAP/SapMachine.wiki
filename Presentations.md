@@ -168,7 +168,8 @@ Jun 19 - 22, 2025 | [Gulaschprogrammiernacht](https://entropia.de/GPN23) | Karls
 May 7, 2025 | [JUG Karlsruhe](https://jug-karlsruhe.de) | Karlsruhe, Germany | [Schedule](https://jug-karlsruhe.de/content/sounds-of-scheduling/), joint talk with David Kiefer
 Jan 20, 2025 | [Java Forum Malmö](https://foocafe.org/group/java-forum-malmo) | Malmö, Sweden | [Schedule](https://foocafe.org/event/sound-scheduling-writing-linux-schedulers-java-ebpf), [Slides](https://speakerdeck.com/parttimenerd/sound-of-scheduling-writing-linux-schedulers-in-java-with-ebpf)
 
-### Who Instruments the Instrumenters?
+Who Instruments the Instrumenters?
+-----
 _Alternative title: Who Instruments the Instrumenters? A Practical Look at Class Generation and Transformation in Java_
 
 Ever wonder how libraries like Spring, Mockito, and JaCoCo add arbitrary behavior to existing objects or even modify them altogether? We'll demystify class generation and transformation in Java and explore how the JVM allows us to dynamically generate and modify code for instrumentation.
@@ -181,12 +182,26 @@ By the end of this session, you'll see how Java agents and instrumentation can s
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+Mar 10 - 12, 2026 | [JavaLand](https://www.javaland.eu/) | Rust, Germany | [Schedule](https://meine.doag.org/events/javaland/2026/agenda), German version of the talk
+Dec 8 - 11, 2025 | [Frankfurter IT-Tage](https://www.ittage.informatik-aktuell.de) | Frankfurt, Germany | [Schedule](https://www.ittage.informatik-aktuell.de/programm/2025/code-transformation-und-instrumentierung-in-java-wer-instrumentiert-die-instrumentierer.html), German version of the talk
 Apr 3, 2025 | [VoxxedDays Amsterdam](https://amsterdam.voxxeddays.com/) | Amsterdam, Netherlands | [Schedule](https://amsterdam.voxxeddays.com/talk/?id=4340), [Recording](https://www.youtube.com/watch?v=Xex0-qG_bVA), [Slides](https://speakerdeck.com/parttimenerd/who-instruments-the-instrumenters)
+
+JDK 25's new CPU-Time Profiler
+------
+When your Java application is slow, you need to use a Java profiler. Before JDK 25, the built-in Java profiler only allowed you to profile based on execution time, not CPU-time, and those aren’t the same. A method blocked on I/O and a method doing tight computation can look identical… unless you have CPU-time profiling, which lets you focus on what’s truly burning your CPU.
+
+In this talk, I’ll introduce you to the new CPU-time profiler in JDK 25 (JEP 509). You’ll learn why the traditional JFR execution profiles can mislead, how CPU-time sampling works under the hood, and how you can now profile your application more accurately without relying on potentially unsafe, external tools.
+
+Whether you care about performance or just want to understand your app’s throughput bottlenecks, this talk by one of the minds behind the profiler will give the foundations of profiling and show you why it’s easier than ever with JDK 25.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Feb 2 - 4, 2026 | [JFokus](https://www.jfokus.se/) | Stockholm, Sweden | [Schedule](https://www.jfokus.se/schedule.html)
 
 Non-Java Presentations
 -----------
 
-## Python 3.12's new monitoring and debugging API
+### Python 3.12's new monitoring and debugging API
 
 Python 3.12 introduced a new low impact monitoring API with [PEP669](https://peps.python.org/pep-0669/) which can be used to implement far faster debuggers than ever before. This talk will give you an introduction to the new API and show you how it can be used to write a simple debugger from scratch.
 
@@ -197,7 +212,7 @@ Sep 25 - 26, 2024 | [PyData Paris](https://pydata.org/paris2024/) | Paris, Franc
 Apr 22 - 24, 2024 | [PyCon.DE](https://2024.pycon.de/) | Berlin, Germany | [Schedule](https://pretalx.com/pyconde-pydata-2024/talk/P7AG9A/) [Slides](https://speakerdeck.com/parttimenerd/python-3-dot-12-s-new-monitoring-and-debugging-api-pyconde-2024)
 Feb 3 - 4, 2024 | [FOSDEM](https://fosdem.org/2024/) | Brussels, Belgium | [Schedule with Recording](https://fosdem.org/2024/schedule/event/fosdem-2024-1678-python-3-12-s-new-monitoring-and-debugging-api/), [Slides](https://speakerdeck.com/parttimenerd/python-3-dot-12-s-new-monitoring-and-debugging-api)
 
-## Let’s create a Python Debugger together
+### Let’s create a Python Debugger together
 
 Python long lagged a good monitoring and profiling API. It had only the simplistic sys.settrace API, which had a high overhead and couldn't be configured appropriately. The new API, released in October 2023, will change this by offering a proper fine-grained and well-designed monitoring API while also making the commonly used operations fast.
 
@@ -210,7 +225,7 @@ May 31, 2024 | [Gulaschprogrammiernacht](https://entropia.de/GPN22) | Karlsruhe,
 May 2, 2024 | [budapest.py](https://www.meetup.com/budapest-py) | Budapest, Hungary | [Event](https://www.linkedin.com/feed/update/urn:li:activity:7189168308217139201/), [Interview](https://www.linkedin.com/feed/update/urn:li:activity:7193147113516523520/)
 Apr 4, 2024 | [PyCon Lithuania](https://pycon.lt/2024/talks/KPAPX8) | Vilnius, Lithuania | [Schedule](https://pycon.lt/2024/talks/KPAPX8), [Slides](https://speakerdeck.com/parttimenerd/lets-create-a-python-debugger-together-pyconlt-2024), [Recording](https://www.youtube.com/watch?v=2AWZuFPoIpI) 
 
-## Writing a Minimal Scheduler with eBPF, sched_ext, and C
+### Writing a Minimal Scheduler with eBPF, sched_ext, and C
 
 Today, eBPF is used for software-defined networking, observability, monitoring tools, and more. Previously, creating these was labor-intensive and had a high barrier to entry. With the new scheduler extensions, we can now add custom schedulers to this list. Sched_ext allows us to write schedulers with custom policies directly in eBPF. In this talk, we’ll develop a basic FIFO (First-In-First-Out) scheduler in C to show you how to get started with writing your own. If you’re interested in diving deeper into eBPF, join us for a quick hands-on intro to custom scheduling!
 
