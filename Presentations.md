@@ -181,7 +181,7 @@ By the end of this session, you'll see how Java agents and instrumentation can s
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-Apr 3, 2025 | [VoxxedDays Amsterdam](https://amsterdam.voxxeddays.com/) | Amsterdam, Netherlands | [Schedule](https://amsterdam.voxxeddays.com/talk/?id=4340)
+Apr 3, 2025 | [VoxxedDays Amsterdam](https://amsterdam.voxxeddays.com/) | Amsterdam, Netherlands | [Schedule](https://amsterdam.voxxeddays.com/talk/?id=4340), [Recording](https://www.youtube.com/watch?v=Xex0-qG_bVA), [Slides](https://speakerdeck.com/parttimenerd/who-instruments-the-instrumenters)
 
 Non-Java Presentations
 -----------
@@ -217,7 +217,7 @@ Today, eBPF is used for software-defined networking, observability, monitoring t
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 Mar 22 - 23, 2025 | [Chemnitz Linux Days](https://chemnitzer.linux-tage.de/2025/en) | Chemnitz, Germany | [Schedule](https://chemnitzer.linux-tage.de/2025/en/programm/beitrag/221), [Recording](https://media.ccc.de/v/clt25-221-writing-a-minimal-scheduler-with-ebpf-sched_ext-and-c), [Slides](https://speakerdeck.com/parttimenerd/writing-a-minimal-scheduler-with-ebpf-sched-ext-and-c)
-Feb 1 - 2, 2025 | [FOSDEM](https://archive.fosdem.org/2025/) | Brussels, Germany | [Schedule and Recording](https://fosdem.org/2025/schedule/event/fosdem-2025-4458-writing-a-minimal-scheduler-with-ebpf-schedext-and-c/)
+Feb 1 - 2, 2025 | [FOSDEM](https://archive.fosdem.org/2025/) | Brussels, Belgium | [Schedule and Recording](https://fosdem.org/2025/schedule/event/fosdem-2025-4458-writing-a-minimal-scheduler-with-ebpf-schedext-and-c/)
 
 ### hello-ebpf: Writing eBPF programs directly in Java
 
@@ -227,8 +227,22 @@ In this talk, we show the technology behind the library, its use, and how to use
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
-May 12 - 15, 2025 | [JCon Europe](https://2025.europe.jcon.one/) | Cologne, Germany | [Schedule](https://schedule.jcon.one/session/771555), [Slides](https://speakerdeck.com/parttimenerd/hello-ebpf-writing-ebpf-programs-directly-in-java-6e325b19-2c79-45cc-9b88-d938978ff5f2)
+May 12 - 15, 2025 | [JCon Europe](https://2025.europe.jcon.one/) | Cologne, Germany | [Schedule](https://schedule.jcon.one/session/771555), [Slides](https://speakerdeck.com/parttimenerd/hello-ebpf-writing-ebpf-programs-directly-in-java-6e325b19-2c79-45cc-9b88-d938978ff5f2), [Recording](https://www.youtube.com/watch?v=j1KoSaA-6PI)
 Sep 18 - 20, 2024 | [Linux Plumbers Conference](https://lpc.events/event/18/) | Vienna, Austria | [Recording](https://www.youtube.com/watch?v=bWs5GHYpYxg)
+
+### [Concurrency Testing using Custom Linux Schedulers]
+_Feb 1 - 2, 2025; [FOSDEM](https://archive.fosdem.org/2025/); Joint talk with Jake Hillion; Brussels, Belgium_
+
+Consider you have a concurrency bug that requires threads to run in a specific order. Wouldn't it be great if you could stop and start threads at random? Prevent them from being scheduled onto the CPU? And the best part: Without the application being able to prevent this, like it could do with POSIX STOP and START signals? In come the scheduler extensions for the Linux Kernel. Introduced in version 6.12, they allow you to quickly write your own schedulers with eBPF, and can be the base for simple libraries that enable you to start and stop threads directly in the Linux kernel. This opens the possibility of creating complex scheduler scenarios at a whim.
+
+In this talk, we'll show you a prototypical sched_ext-based library for concurrency testing.
+
+__Short Abstract (p99conf)__: New features of the Linux kernel allow us to develop our own Linux schedulers. This talk shows how anyone can write a basic Linux scheduler and use it, for example, to fuzz for concurrency bugs or optimize for specific workloads.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Oct 22, 23 | [p99conf](https://www.p99conf.io/) | Virtual | [Schedule and Recording](https://www.p99conf.io/session/concurrency-testing-using-custom-linux-schedulers/), [Slides](https://speakerdeck.com/parttimenerd/concurrency-testing-using-custom-linux-schedulers-p99conf)
+Feb 1 - 2, 2025 | [FOSDEM](https://archive.fosdem.org/2025/) | Brussels, Belgium | [Schedule, Recording and Slides](https://fosdem.org/2025/schedule/event/fosdem-2025-4489-concurrency-testing-using-custom-linux-schedulers/), joint talk with Jake Hillion
 
 One-off Short Presentations by Johannes Bechberger
 ------------
@@ -271,13 +285,6 @@ Sched_ext allows you to write a Linux scheduler with eBPF. Now that it finally c
 Join me in learning about sched_ext and how to write a basic scheduler implementation in "pure" Java.
 
 <a href="https://speakerdeck.com/parttimenerd/writing-a-linux-scheduler-in-java-with-ebpf"><img width="960" alt="image" src="https://github.com/user-attachments/assets/d78aeb7e-c554-419f-9d59-964cb3198f23"></a>
-
-### [Concurrency Testing using Custom Linux Schedulers](https://fosdem.org/2025/schedule/event/fosdem-2025-4489-concurrency-testing-using-custom-linux-schedulers/)
-_Feb 1 - 2, 2025; [FOSDEM](https://archive.fosdem.org/2025/); Joint talk with Jake Hillion; Brussels, Belgium_
-
-Consider you have a concurrency bug that requires threads to run in a specific order. Wouldn't it be great if you could stop and start threads at random? Prevent them from being scheduled onto the CPU? And the best part: Without the application being able to prevent this, like it could do with POSIX STOP and START signals? In come the scheduler extensions for the Linux Kernel. Introduced in version 6.12, they allow you to quickly write your own schedulers with eBPF, and can be the base for simple libraries that enable you to start and stop threads directly in the Linux kernel. This opens the possibility of creating complex scheduler scenarios at a whim.
-
-In this talk, we'll show you a prototypical sched_ext-based library for concurrency testing.
 
 ### [Advancing Java Profiling: Achieving Precision and Stability with JFR , eBPF and user context](https://fosdem.org/2025/schedule/event/fosdem-2025-4848-advancing-java-profiling-achieving-precision-and-stability-with-jfr-ebpf-and-user-context/)
 _Feb 1 - 2, 2025; [FOSDEM](https://archive.fosdem.org/2025/); Joint talk with Jaroslav Bachorik; Brussels, Belgium_
