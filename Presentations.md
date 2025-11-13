@@ -247,6 +247,17 @@ Feb 1 - 2, 2025 | [FOSDEM](https://archive.fosdem.org/2025/) | Brussels, Belgium
 One-off Short Presentations by Johannes Bechberger
 ------------
 
+### [Lightning Talk: Java 25’s neuer CPU-Time Profiler mit Johannes Bechberger](https://jug-karlsruhe.de/content/dukes-day/)
+_Oct 16, 2025; [Duke's Day: Java 25 Release Party](https://jug-karlsruhe.de/content/dukes-day/) at JUG Karlsruhe; Karlsruhe, Germany_
+
+Wenn deine Java-Anwendung langsam ist, solltest du einen Java-Profiler einsetzen. Vor JDK 25 erlaubte der eingebaute Java-Profiler allerdings nur Profiling basierend auf der Ausführungszeit, nicht auf der CPU-Zeit, und das ist nicht dasselbe. Eine Methode, die auf I/O blockiert, und eine, die rechenintensiv arbeitet, können gleich aussehen … es sei denn, du nutzt CPU-time profiling, das dir zeigt, was deine CPU wirklich auslastet.
+
+In diesem kurzen Talk stelle ich dir den neuen CPU-time Profiler in JDK 25 (JEP 509) vor. Du erfährst, warum traditionelle JFR-Execution-Time- Profile in die Irre führen können, wie CPU-time sampling unter der Haube funktioniert und wie du deine Anwendung jetzt präziser profilen kannst, ohne auf unsichere oder externe Tools angewiesen zu sein.
+
+Egal, ob dir Performance wichtig ist oder du einfach die Durchsatz- Bottlenecks deiner App besser verstehen willst; dieser Talk vermittelt dir die Grundlagen des Profilings und zeigt, warum es mit JDK 25 einfacher ist als je zuvor.
+
+[Slides](https://speakerdeck.com/parttimenerd/javas-neuer-cpu-time-profiler-jug-karlsruhe)
+
 ### [Inner Workings of Safepoints](https://fosdem.org/2024/schedule/event/fosdem-2024-1675-inner-workings-of-safepoints/)
 _Feb 3 - 4, 2024; [FOSDEM](https://fosdem.org/2024/); Brussels, Belgium_
 
