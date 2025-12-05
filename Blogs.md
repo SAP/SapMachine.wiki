@@ -2,7 +2,6 @@ Our team members are blogging actively on different platforms, sharing their kno
 
 - Johannes Bechberger
    - [Personal Blog](https://mostlynerdless.de) on which he publishes all articles and some more (on Python, ...)
-   - [Friends of OpenJDK](https://foojay.io/today/author/johannes-bechberger/) on which he cross-publishes all Java articles
 
 - Andreas Steiner
    - [SAP Blogs](https://community.sap.com/t5/user/viewprofilepage/user-id/179729)
