@@ -24,7 +24,6 @@ Sep 19, 2025 | [How to waste CPU like a Professional](https://mostlynerdless.de/
 Sep 09, 2025 | [Profiling with the Cloud Foundry CLI Java plugin](https://mostlynerdless.de/blog/2025/09/09/profiling-with-the-cloud-foundry-cli-java-plugin/) | openjdk, profiling|
 Sep 01, 2025 | [Java 25’s new CPU-Time Profiler: Removing Redundant Synchronization (4)](https://mostlynerdless.de/blog/2025/09/01/java-25s-new-cpu-time-profiler-removing-redundant-synchronization-4/) | jfr, openjdk, profiling|
 Aug 25, 2025 | [Java 25’s new CPU-Time Profiler: Queue Sizing (3)](https://mostlynerdless.de/blog/2025/08/25/java-25s-new-cpu-time-profiler-queue-sizing-3/) | jfr, openjdk, profiling|
-Jul 30, 2025 | [Java 25’s new CPU-Time Profiler: The Implementation (2)](https://mostlynerdless.de/blog/2025/07/30/java-25s-new-cpu-time-profiler-the-implementation-2/) | jfr, openjdk, profiling|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
