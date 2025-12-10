@@ -40,6 +40,10 @@ Since they are so low-cost, they are enabled in the SapMachine by default.
      cgroup-slim: cgroup memory soft limit [cgrp]
       cgroup-usg: cgroup memory usage [cgrp]
      cgroup-kusg: cgroup kernel memory usage (cgroup v1 only) [cgrp]
+           mload: percentage of physical memory in use [windows]
+      avail-phys: physical memory available [windows]
+            wset: working set size [windows]
+           comch: Commit charge [windows]
 -----------process------------
             virt: Virtual size
          rss-all: Resident set size, total
@@ -87,6 +91,7 @@ Since they are so low-cost, they are enabled in the SapMachine by default.
     [nmt]: only shown if NMT is available and activated
      [cs]: only shown on 64-bit if class space is active
   [linux]: only on Linux
+[windows]: only on Windows
 (Vitals version 220600, pid: 18158)
 
 Last 60 minutes:
@@ -204,3 +209,7 @@ The columns are grouped into three (Linux) categories: "system" (host- or contai
 | cgroup-lim, cgroup-slim | The memory limit and the soft limit of the cgroup the process lives in. For cgroups v1, this is `memory.limit_in_bytes` and `memory.soft_limit_in_bytes`. For cgroups v2, this is "memory.max" and "memory.low". |
 | cgroup-usg | Current memory usage (v1: "memory.usage_in_bytes", v2: "memory.current") of the containing cgroup. |
 | cgroup-kusg | Current kernel memory usage of the cgroup. Only shown for v1. |
+| mload | Approximate percentage of physical memory that is in use on the computer. |
+| avail-phys | Amount of physical memory currently available. More specific it is the memory directly available for use without having to be written to disk first. |
+| wset | Working set size. |
+| comch | The commit charge, which is the total amount of private memory that the memory manager has committed for a running process. | 
