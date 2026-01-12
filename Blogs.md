@@ -16,6 +16,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Jan 12, 2026 | [The Fastest Way to get the Version of a Java Installation](https://mostlynerdless.de/blog/2026/01/12/the-fastest-way-to-get-the-version-of-a-java-installation/) | java servicability, openjdk|
 Jan 09, 2026 | [OpenJDK is faster than GraalVM Java*](https://mostlynerdless.de/blog/2026/01/09/openjdk-is-faster-than-graalvm-java/) | openjdk|
 Jan 05, 2026 | [How to Build an Executable from a JAR using ExecJAR](https://mostlynerdless.de/blog/2026/01/05/how-to-build-an-executable-from-a-jar-using-execjar/) | computer science, openjdk|
 Dec 30, 2025 | [Quickly Inspect your Java Application with JStall](https://mostlynerdless.de/blog/2025/12/30/quickly-inspect-your-java-application-with-jstall/) | jfr, java servicability, openjdk, profiling|
@@ -23,7 +24,6 @@ Dec 12, 2025 | [Don’t use Arrays or other Complex Types in Custom JFR Events](
 Nov 20, 2025 | [Who instruments the native instrumenters?](https://mostlynerdless.de/blog/2025/11/20/who-instruments-the-native-instrumenters/) | jvmti, java servicability, openjdk, agent|
 Oct 24, 2025 | [Making JFR Quack: Importing JFR files into DuckDB](https://mostlynerdless.de/blog/2025/10/24/making-jfr-quack-importing-jfr-files-into-duckdb/) | jfr, java servicability, openjdk, profiling, make-jfr-quack|
 Oct 10, 2025 | [JFR and Equality: A tale of many objects](https://mostlynerdless.de/blog/2025/10/10/jfr-and-equality-a-tale-of-many-objects/) | jfr, java servicability, openjdk, profiling|
-Sep 26, 2025 | [Silencing JFR’s Startup Message](https://mostlynerdless.de/blog/2025/09/26/silencing-jfrs-startup-message/) | jfr, java servicability, openjdk, profiling|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
