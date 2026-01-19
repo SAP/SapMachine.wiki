@@ -1,20 +1,4 @@
-# [General](Home)
-* [Maintenance and Support](Maintenance-and-Support)
-* [FAQ](Frequently-Asked-Questions)
-
-# [Consumability](Installation)
-* [Installation](Installation)
-* [Docker Images](Docker-Images)
-* [Cloud Foundry Java Buildpack](Cloud-Foundry-Java-Buildpack)
-
-# [Features](Differences-between-SapMachine-and-OpenJDK)
-* [OnOutOfMemoryError switches](Handling-of-OnOutOfMemoryError-switches-in-the-SapMachine)
-* [High Memory Reports](SapMachine-High-Memory-Reports)
-* [Malloc Trace](Malloc-Trace)
-* [Vitals](SapMachine-Vitals)
-
 # [Advocacy](Presentations)
 * [Presentations](Presentations)
 * [Blogs](Blogs)
 * [Twitter](https://twitter.com/SweetSapMachine)
-* [Essential Information about Virtual Threads](Essential-Information-on-Virtual-Threads)
