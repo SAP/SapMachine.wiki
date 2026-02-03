@@ -16,6 +16,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Feb 03, 2026 | [The Java Version Quiz](https://mostlynerdless.de/blog/2026/02/03/the-java-version-quiz/) | java, openjdk, game|
 Jan 26, 2026 | [Reproducing a Tricky Bug in Minutes With a Custom Linux Scheduler Written in Java](https://mostlynerdless.de/blog/2026/01/26/reproducing-a-tricky-bug-in-minutes-with-a-custom-linux-scheduler-written-in-java/) | openjdk, ebpf, hello-ebpf, sched_ext|
 Jan 19, 2026 | [Reading and Writing JFR Files Programmatically](https://mostlynerdless.de/blog/2026/01/19/reading-and-writing-jfr-files-programmatically/) | jfr, openjdk, profiling|
 Jan 12, 2026 | [The Fastest Way to get the Version of a Java Installation](https://mostlynerdless.de/blog/2026/01/12/the-fastest-way-to-get-the-version-of-a-java-installation/) | java servicability, openjdk|
