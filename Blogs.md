@@ -24,7 +24,6 @@ Jan 09, 2026 | [OpenJDK is faster than GraalVM Java*](https://mostlynerdless.de/
 Jan 05, 2026 | [How to Build an Executable from a JAR using ExecJAR](https://mostlynerdless.de/blog/2026/01/05/how-to-build-an-executable-from-a-jar-using-execjar/) | computer science, openjdk|
 Dec 30, 2025 | [Quickly Inspect your Java Application with JStall](https://mostlynerdless.de/blog/2025/12/30/quickly-inspect-your-java-application-with-jstall/) | jfr, java servicability, openjdk, profiling|
 Dec 12, 2025 | [Don’t use Arrays or other Complex Types in Custom JFR Events](https://mostlynerdless.de/blog/2025/12/12/dont-use-arrays-or-other-complex-types-in-custom-jfr-events/) | custom events, jfr, java servicability, openjdk, profiling|
-Nov 20, 2025 | [Who instruments the native instrumenters?](https://mostlynerdless.de/blog/2025/11/20/who-instruments-the-native-instrumenters/) | jvmti, java servicability, openjdk, agent|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
