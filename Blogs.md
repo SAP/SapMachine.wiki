@@ -16,6 +16,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Feb 13, 2026 | [Redacting Sensitive Data from Java Flight Recorder Files](https://mostlynerdless.de/blog/2026/02/13/redacting-sensitive-data-from-java-flight-recorder-files/) | jfr, java servicability, openjdk, profiling|
 Feb 03, 2026 | [The Java Version Quiz](https://mostlynerdless.de/blog/2026/02/03/the-java-version-quiz/) | java, openjdk, game|
 Jan 26, 2026 | [Reproducing a Tricky Bug in Minutes With a Custom Linux Scheduler Written in Java](https://mostlynerdless.de/blog/2026/01/26/reproducing-a-tricky-bug-in-minutes-with-a-custom-linux-scheduler-written-in-java/) | openjdk, ebpf, hello-ebpf, sched_ext|
 Jan 19, 2026 | [Reading and Writing JFR Files Programmatically](https://mostlynerdless.de/blog/2026/01/19/reading-and-writing-jfr-files-programmatically/) | jfr, openjdk, profiling|
