@@ -16,6 +16,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Feb 24, 2026 | [Redacting Data from Heap Dumps via hprof-redact](https://mostlynerdless.de/blog/2026/02/24/redacting-data-from-heap-dumps-via-hprof-redact/) | computer science, openjdk, heap-dump|
 Feb 16, 2026 | [Femtocli: A small but mighty CLI library for small CLI tools in < 45KB](https://mostlynerdless.de/blog/2026/02/16/femtocli-a-small-but-mighty-cli-library-for-small-cli-tools-in-45kb/) | computer science, java|
 Feb 13, 2026 | [Redacting Sensitive Data from Java Flight Recorder Files](https://mostlynerdless.de/blog/2026/02/13/redacting-sensitive-data-from-java-flight-recorder-files/) | jfr, java servicability, openjdk, profiling|
 Feb 03, 2026 | [The Java Version Quiz](https://mostlynerdless.de/blog/2026/02/03/the-java-version-quiz/) | java, openjdk, game|
@@ -24,7 +25,6 @@ Jan 19, 2026 | [Reading and Writing JFR Files Programmatically](https://mostlyne
 Jan 12, 2026 | [The Fastest Way to get the Version of a Java Installation](https://mostlynerdless.de/blog/2026/01/12/the-fastest-way-to-get-the-version-of-a-java-installation/) | java servicability, openjdk|
 Jan 09, 2026 | [OpenJDK is faster than GraalVM Java*](https://mostlynerdless.de/blog/2026/01/09/openjdk-is-faster-than-graalvm-java/) | openjdk|
 Jan 05, 2026 | [How to Build an Executable from a JAR using ExecJAR](https://mostlynerdless.de/blog/2026/01/05/how-to-build-an-executable-from-a-jar-using-execjar/) | computer science, openjdk|
-Dec 30, 2025 | [Quickly Inspect your Java Application with JStall](https://mostlynerdless.de/blog/2025/12/30/quickly-inspect-your-java-application-with-jstall/) | jfr, java servicability, openjdk, profiling|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
