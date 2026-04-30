@@ -16,6 +16,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Apr 30, 2026 | [Honey, I shrank the JARs](https://mostlynerdless.de/blog/2026/04/30/honey-i-shrank-the-jars/) | computer science, java|
 Apr 20, 2026 | [Calling jcmd Commands Programmatically](https://mostlynerdless.de/blog/2026/04/20/calling-jcmd-commands-programmatically/) | java servicability, openjdk, jcmd|
 Apr 16, 2026 | [On HotSpot Error Files and Useful Tools](https://mostlynerdless.de/blog/2026/04/16/on-hotspot-error-files-and-useful-tools/) | openjdk|
 Mar 17, 2026 | [Java 26 is boring, and that’s a good thing](https://mostlynerdless.de/blog/2026/03/17/java-26-is-boring-and-thats-a-good-thing/) | computer science, java, openjdk|
@@ -24,7 +25,6 @@ Feb 24, 2026 | [Redacting Data from Heap Dumps via hprof-redact](https://mostlyn
 Feb 16, 2026 | [Femtocli: A small but mighty CLI library for small CLI tools in < 45KB](https://mostlynerdless.de/blog/2026/02/16/femtocli-a-small-but-mighty-cli-library-for-small-cli-tools-in-45kb/) | computer science, java|
 Feb 13, 2026 | [Redacting Sensitive Data from Java Flight Recorder Files](https://mostlynerdless.de/blog/2026/02/13/redacting-sensitive-data-from-java-flight-recorder-files/) | jfr, java servicability, openjdk, profiling|
 Feb 03, 2026 | [The Java Version Quiz](https://mostlynerdless.de/blog/2026/02/03/the-java-version-quiz/) | java, openjdk, game|
-Jan 26, 2026 | [Reproducing a Tricky Bug in Minutes With a Custom Linux Scheduler Written in Java](https://mostlynerdless.de/blog/2026/01/26/reproducing-a-tricky-bug-in-minutes-with-a-custom-linux-scheduler-written-in-java/) | openjdk, ebpf, hello-ebpf, sched_ext|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
