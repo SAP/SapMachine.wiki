@@ -196,10 +196,38 @@ Whether you care about performance or just want to understand your app’s throu
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+May 28 - 30, 2026 | [GeeCON](https://2026.geecon.org) | Kraków, Poland | [Schedule](https://2026.geecon.org/speakers/info.html?id=1084)
+May 22 - 25, 2026 | [Gulaschprogrammiernacht](https://entropia.de/GPN26) | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn24/speaker/YELCZM/), _title: From Idea to JEP: An OpenJDK Developer's Journey to Improve Profiling_
+May 13 - 14, 2026 | [jPrime](https://jprime.io/) | Sofia, Bulgaria | [Schedule](https://jprime.io/agenda/255)
 Feb 2 - 4, 2026 | [JFokus](https://www.jfokus.se/) | Stockholm, Sweden | [Schedule](https://www.jfokus.se/schedule.html)
 
+Das große Java Quiz / Guess the Java Version
+------
+An interactive Java quiz: look at Java code snippets from Java 1.0 to Java 25 and try to guess which version introduced them. It's harder than you might think.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Jun 3 - 5, 2026 | [Karlsruher Entwicklertag](https://entwicklertage.de/) | Karlsruhe, Germany |
+Apr 23, 2026 | [JCon Europe](https://2026.europe.jcon.one/) | Cologne, Germany | [Schedule](https://schedule.jcon.one/2026/session/1152882)
+
+Java 26 is boring, Which is why it is brilliant
+------
+Java's predictable release cycle avoids big surprises — and that's a strength. While some platforms introduce dramatic changes or break existing code, JDK 26 delivers a set of small, practical improvements that are easy to adopt. This talk covers key updates in JDK 26: faster G1 GC throughput, ahead-of-time class data sharing enhancements, built-in HTTP/3 support, and ongoing previews for primitive patterns, lazy constants, structured concurrency, and the Vector API.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Apr 2, 2026 | [Voxxed Days Amsterdam](https://amsterdam.voxxeddays.com/) | Amsterdam, Netherlands | [Schedule](https://amsterdam.voxxeddays.com/speaker/?id=2824)
+
+Let's create a tiny AI library together
+------
+When you want to integrate AI into your tools, you often reach for LangChain4j or Spring AI — but do you know how these libraries interact with AI service providers or your local Ollama instance? These libraries aren't magic, so let's peek behind the curtain and write a tiny AI library together, discovering the REST APIs that power it all.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+May 12, 2026 | [JUG Berlin-Brandenburg / GitHub Copilot Dev Day](https://www.meetup.com/jug-bb/events/314679589/) | Berlin, Germany | [Schedule](https://www.meetup.com/jug-bb/events/314679589/)
+Mar 19, 2026 | [JUG Darmstadt](https://www.jug-da.de/) | Darmstadt, Germany | [Schedule](https://www.jug-da.de/2026/03/Tiny-AI-Library/)
+
 Non-Java Presentations
------------
 
 ### Python 3.12's new monitoring and debugging API
 
