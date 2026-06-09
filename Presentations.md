@@ -199,6 +199,7 @@ Date    | Event    |  Location   | Links
 May 28 - 30, 2026 | [GeeCON](https://2026.geecon.org) | Kraków, Poland | [Schedule](https://2026.geecon.org/speakers/info.html?id=1084)
 May 22 - 25, 2026 | [Gulaschprogrammiernacht](https://entropia.de/GPN26) | Karlsruhe, Germany | [Schedule](https://cfp.gulas.ch/gpn24/speaker/YELCZM/), _title: From Idea to JEP: An OpenJDK Developer's Journey to Improve Profiling_
 May 13 - 14, 2026 | [jPrime](https://jprime.io/) | Sofia, Bulgaria | [Schedule](https://jprime.io/agenda/255)
+Feb 27, 2026 | [ConFoo](https://confoo.ca/en/2026) | Montreal, Canada | [Schedule](https://confoo.ca/en/2026/session/jdk-25-s-new-cpu-time-profiler)
 Feb 2 - 4, 2026 | [JFokus](https://www.jfokus.se/) | Stockholm, Sweden | [Schedule](https://www.jfokus.se/schedule.html)
 
 Das große Java Quiz / Guess the Java Version
