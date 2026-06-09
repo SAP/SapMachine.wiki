@@ -230,6 +230,14 @@ Mar 19, 2026 | [JUG Darmstadt](https://www.jug-da.de/) | Darmstadt, Germany | [S
 
 Non-Java Presentations
 
+### Running Kubernetes on a Phone
+
+As smartphones become more and more powerful, can you use them as Kubernetes nodes and leverage their AI capabilities in your application? This talk shows how — using Android 16 and a few bash scripts. _(French session)_
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Feb 26, 2026 | [ConFoo](https://confoo.ca/en/2026) | Montreal, Canada | [Schedule](https://confoo.ca/en/2026/session/running-kubernetes-on-a-phone)
+
 ### Python 3.12's new monitoring and debugging API
 
 Python 3.12 introduced a new low impact monitoring API with [PEP669](https://peps.python.org/pep-0669/) which can be used to implement far faster debuggers than ever before. This talk will give you an introduction to the new API and show you how it can be used to write a simple debugger from scratch.
