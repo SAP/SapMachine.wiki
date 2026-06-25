@@ -16,6 +16,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+May 11, 2026 | [Vegan Waffle Recipe](https://mostlynerdless.de/blog/2026/05/11/vegan-waffle-recipe/) | java servicability|
 Apr 30, 2026 | [Honey, I shrank the JARs](https://mostlynerdless.de/blog/2026/04/30/honey-i-shrank-the-jars/) | computer science, java|
 Apr 20, 2026 | [Calling jcmd Commands Programmatically](https://mostlynerdless.de/blog/2026/04/20/calling-jcmd-commands-programmatically/) | java servicability, openjdk, jcmd|
 Apr 16, 2026 | [On HotSpot Error Files and Useful Tools](https://mostlynerdless.de/blog/2026/04/16/on-hotspot-error-files-and-useful-tools/) | openjdk|
@@ -24,7 +25,6 @@ Mar 10, 2026 | [Writing a tiny JSON Parser](https://mostlynerdless.de/blog/2026/
 Feb 24, 2026 | [Redacting Data from Heap Dumps via hprof-redact](https://mostlynerdless.de/blog/2026/02/24/redacting-data-from-heap-dumps-via-hprof-redact/) | computer science, openjdk, heap-dump|
 Feb 16, 2026 | [Femtocli: A small but mighty CLI library for small CLI tools in < 45KB](https://mostlynerdless.de/blog/2026/02/16/femtocli-a-small-but-mighty-cli-library-for-small-cli-tools-in-45kb/) | computer science, java|
 Feb 13, 2026 | [Redacting Sensitive Data from Java Flight Recorder Files](https://mostlynerdless.de/blog/2026/02/13/redacting-sensitive-data-from-java-flight-recorder-files/) | jfr, java servicability, openjdk, profiling|
-Feb 03, 2026 | [The Java Version Quiz](https://mostlynerdless.de/blog/2026/02/03/the-java-version-quiz/) | java, openjdk, game|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
