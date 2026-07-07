@@ -16,6 +16,7 @@ In the following an updated list of the last blog posts:
 <!-- start Johannes -->
 Date | Title | Categories and Tags|
 -----|-------|-------|
+Jul 07, 2026 | [Celebrating 15 years of SAP’s involvement in the OpenJDK](https://mostlynerdless.de/blog/2026/07/07/celebrating-15-years-of-saps-involvement-in-the-openjdk/) | openjdk|
 May 11, 2026 | [Vegan Waffle Recipe](https://mostlynerdless.de/blog/2026/05/11/vegan-waffle-recipe/) | java servicability|
 Apr 30, 2026 | [Honey, I shrank the JARs](https://mostlynerdless.de/blog/2026/04/30/honey-i-shrank-the-jars/) | computer science, java|
 Apr 20, 2026 | [Calling jcmd Commands Programmatically](https://mostlynerdless.de/blog/2026/04/20/calling-jcmd-commands-programmatically/) | java servicability, openjdk, jcmd|
