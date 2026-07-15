@@ -225,8 +225,27 @@ When you want to integrate AI into your tools, you often reach for LangChain4j o
 
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
+Sep 23 - 24, 2026 | [Berlin Expert Days](https://www.bed-con.org) | Berlin, Germany |
+Sep 8 - 9, 2026 | [JavaZone](https://javazone.no) | Oslo, Norway |
 May 12, 2026 | [JUG Berlin-Brandenburg / GitHub Copilot Dev Day](https://www.meetup.com/jug-bb/events/314679589/) | Berlin, Germany | [Schedule](https://www.meetup.com/jug-bb/events/314679589/)
 Mar 19, 2026 | [JUG Darmstadt](https://www.jug-da.de/) | Darmstadt, Germany | [Schedule](https://www.jug-da.de/2026/03/Tiny-AI-Library/)
+
+You Are Running the Wrong Tests First
+------
+_Alternative title: Stop Wasting Time on Tests That Never Fail_
+
+Having lots of tests is great, but it also takes a long time to run them on every change. While this gives us confidence, it also slows down feedback loops, sometimes dramatically. But what if we could fail faster?
+
+Instead of blindly executing the entire test suite, we identify which tests actually exercise the modified classes, using bytecode instrumentation. These tests are executed first, giving you relevant feedback as quickly as possible.
+
+We'll introduce an experimental open-source tool that integrates with Maven and JUnit that brings this idea to life. Along the way, we'll also look at how this works under the hood, using instrumentation techniques to track which classes are actually used during tests.
+
+If you care about developer productivity, fast feedback, and smarter CI pipelines, this talk is for you.
+
+Date    | Event    |  Location   | Links
+--------|----------|-------------|--------
+Dec 7 - 10, 2026 | [Frankfurter IT-Tage](https://www.ittage.informatik-aktuell.de) | Frankfurt, Germany |
+Oct 21 - 22, 2026 | [Hello Stavanger](https://www.hellostavanger.no/) | Stavanger, Norway | joint talk with Jake Hillion
 
 Non-Java Presentations
 
