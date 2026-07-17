@@ -25,7 +25,6 @@ Mar 17, 2026 | [Java 26 is boring, and that’s a good thing](https://mostlynerd
 Mar 10, 2026 | [Writing a tiny JSON Parser](https://mostlynerdless.de/blog/2026/03/10/writing-a-tiny-json-parser/) | computer science, json, java|
 Feb 24, 2026 | [Redacting Data from Heap Dumps via hprof-redact](https://mostlynerdless.de/blog/2026/02/24/redacting-data-from-heap-dumps-via-hprof-redact/) | computer science, openjdk, heap-dump|
 Feb 16, 2026 | [Femtocli: A small but mighty CLI library for small CLI tools in < 45KB](https://mostlynerdless.de/blog/2026/02/16/femtocli-a-small-but-mighty-cli-library-for-small-cli-tools-in-45kb/) | computer science, java|
-Feb 13, 2026 | [Redacting Sensitive Data from Java Flight Recorder Files](https://mostlynerdless.de/blog/2026/02/13/redacting-sensitive-data-from-java-flight-recorder-files/) | jfr, java servicability, openjdk, profiling|
 <!-- end -->
 
 ... and many more on his [personal blog](https://mostlynerdless.de).
