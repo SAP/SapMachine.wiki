@@ -246,6 +246,7 @@ Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 Dec 7 - 10, 2026 | [Frankfurter IT-Tage](https://www.ittage.informatik-aktuell.de) | Frankfurt, Germany |
 Oct 21 - 22, 2026 | [Hello Stavanger](https://www.hellostavanger.no/) | Stavanger, Norway | joint talk with Jake Hillion
+Sep 23 - 24, 2026 | [BaselOne](https://baselone.org/) | Basel, Switzerland | [Schedule](https://sessionize.com/s/johannes-bechberger/stop-wasting-hours-on-tests-that-never-fail/1177854)
 
 Non-Java Presentations
 
