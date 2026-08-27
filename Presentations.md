@@ -226,7 +226,7 @@ When you want to integrate AI into your tools, you often reach for LangChain4j o
 Date    | Event    |  Location   | Links
 --------|----------|-------------|--------
 Sep 23 - 24, 2026 | [Berlin Expert Days](https://www.bed-con.org) | Berlin, Germany |
-Sep 8 - 9, 2026 | [JavaZone](https://javazone.no) | Oslo, Norway |
+Sep 2 - 3, 2026 | [JavaZone](https://javazone.no) | Oslo, Norway |
 May 12, 2026 | [JUG Berlin-Brandenburg / GitHub Copilot Dev Day](https://www.meetup.com/jug-bb/events/314679589/) | Berlin, Germany | [Schedule](https://www.meetup.com/jug-bb/events/314679589/)
 Mar 19, 2026 | [JUG Darmstadt](https://www.jug-da.de/) | Darmstadt, Germany | [Schedule](https://www.jug-da.de/2026/03/Tiny-AI-Library/)
 
